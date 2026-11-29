@@ -1,0 +1,523 @@
+=== BAGLAM (cevirme) ===
+0826 [2.7s|54] K1 Ona aşık olduğunu söyleyeceksin.
+0827 [2.6s|53] K15>K1 Hülya Hanım ne olur. Bitirmedim. Konuşuyorum ya.
+0828 [3.2s|64] K1 Sana yüz vermediği için hesap da soracaksın.
+0829 [3.4s|68] K1 Ama öyle karşısına çıkıp iki laf edip kaçmak yok.
+0830 [4.6s|84] K1 Öyle bir konuşacaksın ki seni o evden kovacak.
+0831 [1.8s|35] K14>K1 Yapamam ben bunu. Hıh.
+0832 [3.6s|72] K1 Sevgili basın mensupları, öncelikle geldiğiniz için çok teşekkür ederim.
+0833 [4.6s|84] K1 İçinde bulunduğum durum her ne kadar korkunç olsa da halkla bunu paylaşmak
+0834 [2.0s|39] K1 istiyorum. Evet,
+0835 [2.9s|57] K1 belki ben çok güçlü, çok zengin bir adamın karısıyım.
+0836 [1.8s|35] K1 Ama bu benim de başıma geldi.
+0837 [1.7s|33] K1 Hem de şoförüm tarafından.
+0838 [1.1s|22] K1 Buradan
+0839 [3.8s|75] K1 beni taciz eden Orhan Yüksel'i emniyet birimlerine ihbar ediyorum.
+0840 [1.4s|27] K1 Lütfen gereğini yapın.
+0841 [1.0s|20] K1 Anlaştık mı?
+0842 [1.1s|22] K1 Sıkılı mı artık?
+0843 [1.0s|20] K5 Mediha
+0844 [1.3s|26] K5 ve Salih.
+0845 [1.7s|34] K1 Kapat ağzını Gülizar.
+0846 [3.5s|69] K5 Ay kızım bu nasıl bir kombinasyon ya?
+0847 [3.6s|72] K5 Bir şey diyeceğim, bunlar manita olmasın?
+0848 [1.1s|22] K1 Ay
+0849 [1.5s|29] K1 ne diyorsun Gülizar ya?
+0850 [1.2s|24] K1 Üf kusacağım şimdi.
+0851 [3.2s|64] K1 Ya asıl Salih'in bu işten çıkarı ne onu anlamadım ben.
+0852 [1.6s|31] K5 Doğru söylüyorsun.
+0853 [3.1s|63] K5 Yaralı parmağa işemez o. İlla bir çıkarı olacak.
+0854 [1.2s|23] K5 Kız.
+0855 [3.2s|63] K1>K5 Hı? Medişkonun elinde Salih'e karşı bir koz olmasın?
+0856 [2.5s|50] K1 Yani onu ben de düşündüm de
+0857 [2.9s|57] K1 ne kadardır tanıyor da ne kozu olacak Allah aşkına?
+0858 [2.2s|43] K1 Hülyazede olarak bulmuşlar birbirlerini işte.
+0859 [3.0s|59] K5 Hülyazede dayanışma ağı kurmuşlar diyorsun yani.
+0860 [1.4s|28] K5 Mantıklı.
+0861 [1.5s|29] K5 Ee ne yapacaksın peki?
+0862 [2.0s|40] K1>K5 Üf. Gene mi gelecek kolçak [mama?] matmazel buraya?
+0863 [3.4s|68] K5>K1 O kadar uğraştık ya. Beni Sarp'la tehdit ediyor Gülizar.
+0864 [1.0s|20] K5 Ne yapabilirim?
+0865 [1.2s|25] K5 Doğru. Tamam.
+=== CEVIR: 0866-1325 ===
+0866 [1.0s|20] K14 Neslihan Hanım.
+0867 [1.6s|31] K14 Benim sizinle konuşmam lazım.
+0868 [1.1s|21] K1 Söyle Orhan.
+0869 [1.0s|20] K14 Ben
+0870 [1.0s|20] K14 size aşığım.
+0871 [1.1s|22] K1 Efendim?
+0872 [1.1s|21] K14 Uzun zamandır.
+0873 [1.6s|31] K14 Hiç fark etmediniz
+0874 [2.2s|43] K14 ama ben sizin için neler yaptım.
+0875 [1.7s|34] K1 Orhan ne diyorsun sen?
+0876 [3.0s|59] K14 Ben sizi Sarp Bey'den çok daha fazla seviyorum.
+0877 [2.7s|53] K1>K14 Ne diyorsun sen be? Sarp Bey'in benden ne fazlası var?
+0878 [1.1s|22] K4 Ne oluyor burada?
+0879 [3.8s|75] K1 Bir şey-- bir şey yok hayatım. Saçma sapan konuşuyor Orhan. Boş ver.
+0880 [2.5s|49] K14 Ben Neslihan Hanım'ı seviyorum.
+0881 [2.6s|52] K4>K14 Buyur. Sizden önce de bu böyleydi.
+0882 [1.6s|32] K14 Siz geldiniz diye vazgeçmek zorunda mıyım?
+0883 [3.5s|69] K4>K1 Oğlum, sen kiminle konuştuğunun farkında mısın, ha? Tamam, tamam.
+0884 [1.7s|34] K4>K1 Oğlum. Ne diyorsun sen? Tamam, tamam.
+0885 [3.0s|60] K4>K1 Ağzını burnunu kırarım lan senin. Hayatım tamam. Gidelim. Lütfen, lütfen boş ver.
+0886 [1.2s|24] K1 Gerçekten.
+0887 [1.4s|27] K5 Ne oluyor be?
+0888 [1.1s|22] K14 Ne bileyim canım.
+0889 [1.8s|36] K4 Tamam tamam bırak [dur.?]
+0890 [3.3s|66] K4 Bırakın ben hallediyorum. Bak buradan pılını pırtını toplayıp defolup gidiyorsun
+0891 [1.2s|24] K4 şimdi tamam mı?
+0892 [1.0s|20] K14 Neslihan Hanım
+0893 [1.1s|22] K14 [beni?] dinleyin.
+0894 [1.4s|28] K14 Bu adam sizi tanımıyor.
+0895 [1.2s|23] K14 Ama ben tanıyorum.
+0896 [3.0s|59] K14 Her sabah arka bahçede kuşları beslediğinizi,
+0897 [3.4s|67] K14 annenizin o sevdiği çiçekler solduğunda bahçıvana bir şey söylemeyip gidip yeniden
+0898 [1.2s|24] K14 aldığınızı,
+0899 [3.0s|60] K14 çayınız soğuduğunda yenisini istemeyip öylece içtiğinizi,
+0900 [3.8s|75] K14 üzgün olduğunuz günlerde arabada müzik açtırmadığınızı ama sevdiğiniz şarkıları
+0901 [3.7s|74] K14 tekrar tekrar dinlediğinizi, en çok limonlu keki sevdiğinizi,
+0902 [2.6s|51] K14 aceleniz varsa mutlaka bir şeyinizi unuttuğunuzu,
+0903 [1.9s|37] K14 eski Türk filmlerini sevdiğinizi...
+0904 [1.6s|33] K14 Bu adam hiçbirini bilmiyor.
+0905 [1.1s|22] K14 Ama ben biliyorum.
+0906 [1.0s|20] K14 Çünkü ben
+0907 [1.1s|21] K14 sizi seviyorum.
+0908 [1.5s|30] K4>K1 Sarp Bey! Orhan!
+0909 [1.0s|20] K1 Orhan.
+0910 [1.0s|20] K4 Hadi kalk,
+0911 [1.6s|32] K4 kalk. Hadi yürü. Kalk.
+0912 [1.0s|20] K1 Orhan.
+0913 [1.8s|35] K1 O nasıl bir şey oldu ya öyle?
+0914 [2.9s|58] K1 Ben bile beklemiyordum bu kadarını senden.
+0915 [2.3s|45] K14 Söylediklerimin hepsi doğruydu.
+0916 [1.0s|20] K1 Vay be!
+0917 [2.3s|46] K1 Bu kadar seviyorsun Neslihan'ı,
+0918 [2.9s|57] K1 ha? Çok yazık bu aşkın karşılıksız kalması.
+0919 [2.0s|39] K14 Senin gibi sevmediğim biriyle olacağıma...
+0920 [2.1s|42] K14 Karşılıksız sevmeyi tercih ederim Hülya.
+0921 [1.2s|23] K14 Ama
+0922 [2.2s|43] K14 sen bu duyguyu anlayabilecek bir insan değilsin.
+0923 [1.0s|20] K2 Gitti.
+0924 [1.5s|29] K4 İyi, yoksa elimde kalacaktı.
+0925 [1.0s|20] K2 Çok acıyor mu?
+0926 [1.1s|22] K4 Yok, geçer şimdi.
+0927 [1.4s|28] K2 Çok garip, değil mi?
+0928 [4.1s|81] K4 Herifin haddini bilmemesini kastediyorsan evet, garip.
+0929 [2.6s|52] K2 Benimle ilgili söylediği her şey doğruydu.
+0930 [2.5s|50] K2 Ve senin bunların hiçbirini bilmediğin de.
+0931 [1.6s|33] K2 Ben buz getireyim eline.
+0932 [1.7s|34] K1 Yeni mi geliyorsun?
+0933 [1.0s|20] K0 Evet.
+0934 [1.5s|29] K1 Bu saate kadar neredeydin?
+0935 [1.7s|34] K0 Şirkette işlerim vardı.
+0936 [1.0s|20] K1 Peki.
+0937 [1.4s|28] K1 Yemek yedin mi?
+0938 [1.5s|29] K0 Yedim. Yedim.
+0939 [1.0s|20] K0 Sağ ol.
+0940 [1.0s|20] K0 Ben yatıyorum.
+0941 [1.0s|20] K1 Fikret.
+0942 [1.0s|20] K1 İyi geceler.
+0943 [1.0s|20] K0 Sana da.
+0944 [1.8s|36] K0 Çünkü Nisan yaşıyor.
+0945 [2.0s|39] K1 Madem Nisan yaşıyordu,
+0946 [5.2s|84] K1>K0 sen benimle neden evlendin Fikret? Yeni bir hayat kurabileceğime inandım. Seninle.
+0947 [1.1s|22] K1 Ama hâlâ
+0948 [3.2s|64] K1>K0 arıyorsun onu, değil mi? Evet.
+0949 [3.5s|69] K1>K0 Neden? Ne demek neden? O benim karım.
+0950 [2.3s|45] K1 O kadın bu eve geri dönecek [Rıza.?]
+0951 [5.0s|84] K1 O zaman her şey elimizden uçup gidecek. Benim Nisan'dan bile daha Nisan olmam lazım.
+0952 [3.3s|66] K1 Sadece benzemem yetmez. Onun gibi düşünmem, onun gibi yemem içmem,
+0953 [1.6s|31] K1 öyle davranmam lazım.
+0954 [6.1s|84] K1 O bir gün bu eve çıkıp geldiğinde onun daha genç, daha güzel versiyonu olmam lazım.
+0955 [2.6s|52] K1 Fikret'in beni seçmesi lazım.
+0956 [3.7s|73] K2 Şu an yapabileceğin tek şey evliliğine sahip çıkmak.
+0957 [1.0s|20] K0 Bir şey mi oldu?
+0958 [1.0s|20] K1 Yok.
+0959 [1.2s|24] K1 Konuşmak istedin.
+0960 [1.6s|32] K1 Rahatsız mı ettim?
+0961 [1.0s|20] K0 Etmedin.
+0962 [1.7s|33] K1 Hâlâ kızgınsın bana.
+0963 [1.5s|29] K1 Yüzüme bile bakmıyorsun.
+0964 [1.8s|36] K0 Ne yapmamı bekliyorsun ki?
+0965 [1.9s|39] K0 Hiçbir şey olmamış gibi mi davranayım?
+0966 [2.2s|43] K0 Hülya Ben seni zorlamak istemiyorum ama.
+0967 [3.8s|76] K0 Ama kendimi istenmeyen bir adam olarak hissetmekten yoruldum.
+0968 [3.6s|71] K1>K0 Ama ben seni istemiyorum demedim ki. Demene gerek kalmıyor ki.
+0969 [1.1s|21] K0 Tamam.
+0970 [1.0s|20] K0 Geç oldu.
+0971 [2.1s|42] K0 Geç oldu. Hadi sen de dinlen artık.
+0972 [1.9s|37] K1 Ben de böyle olsun istemiyorum.
+0973 [1.0s|20] K1 Biliyorum...
+0974 [1.3s|25] K16 Seni çok kırdım.
+0975 [2.1s|41] K16 Ama her şeyi düzeltmek istiyorum.
+0976 [2.2s|45] K16 Biz seninle hiç baş başa vakit geçirmedik.
+0977 [1.5s|30] K16 Aynı filmi izlemedik.
+0978 [1.4s|29] K16 Aynı şeye gülmedik.
+0979 [1.6s|32] K16 Aynı denize girmedik mesela.
+0980 [3.1s|61] K16 Birlikte bir şehrin sokaklarında kaybolmadık.
+0981 [2.2s|45] K16 En sevdiğimiz yemekleri pişirmedik.
+0982 [1.7s|34] K16 Yaralarımızı sarmadık.
+0983 [2.0s|39] K16 Çocukluk anılarımızı anlatmadık.
+0984 [1.8s|36] K16 Değdi mi tüm bunları kaçırdığımıza?
+0985 [1.1s|21] K16 Değdi mi hiç?
+0986 [1.6s|31] (?) K16 Az [yep?] demiş olmamıza,
+0987 [1.9s|38] K16 birlikte kafaları çekemememize.
+0988 [2.3s|45] K16 Şöyle okkalı bir kavga edemeyişimize.
+0989 [1.7s|33] K16 Sana çiçek alamayışıma.
+0990 [1.4s|29] K16 Seni güldüremeyişime.
+0991 [1.8s|35] K16 Saçlarına dokunamayışıma.
+0992 [1.0s|20] K16 O gün
+0993 [2.7s|54] K16 Aklıma komik bir şey geldiğinde sana anlatamayışıma.
+0994 [2.7s|53] K16 Bir pazar sabahı hiçbir şey yapmadan.
+0995 [1.8s|35] K16 Yan yana yatamayışımıza.
+0996 [1.1s|22] K16 Bir gün olsun.
+0997 [2.1s|43] K16 Bir gün olsun kapıyı açıp
+0998 [1.9s|39] K16 hoş geldin diyemeyişine.
+0999 [1.5s|29] K16 Sadece
+1000 [1.6s|31] K16 sesini özlediğim için
+1001 [2.2s|43] K16 telefonu alıp seni arayamayışıma.
+1002 [2.2s|44] K16 Değdi mi tüm bunlardan mahrum kaldığımıza?
+1003 [1.0s|20] K16 Şimdi,
+1004 [1.0s|20] K16 şimdi evin,
+1005 [2.4s|48] K16 araban, mücevherlerin, her şeyin var.
+1006 [1.6s|31] K16 Tuttu mu bunların yerine?
+1007 [1.0s|20] K16 Birlikte
+1008 [3.1s|61] K16 geçirebileceğimiz tek bir günü yerine tuttu mu?
+1009 [2.0s|41] K16 Bugün onun odasına giderken gördüm seni.
+1010 [1.6s|32] K16 Daha çok mutsuz olacaksın.
+1011 [1.0s|20] K16 Ve ben
+1012 [3.2s|64] K16 kendine bunu yaptığım için sana çok kızgınım.
+1013 [1.0s|20] K9 Bu neymiş?
+1014 [1.8s|36] K9 Bitmedi bunun da kremleri.
+1015 [2.4s|47] K9>K17 Alo? Jale Hanım. Kalk.
+1016 [1.0s|20] K9 Hı?
+1017 [4.6s|84] K17>K9 Uyan diyorum Jale Hanım. Kalk hadi, kalk. Ay ne oldu? Haciz mi geldi?
+1018 [0.9s|18] K17 Ne?
+1019 [4.0s|80] K17>K9 Ne diyorsun sen? Pardon, ben kiminle görüşüyorum?
+1020 [6.5s|84] K17>K9 Nermin ben. Ay Nermin Hanım ya sabah sabah nereden çıktın sen?
+1021 [3.1s|61] K17 Gel. Kremlerinden bir tanesi kalmış burada.
+1022 [4.3s|84] K9>K17 Ne kremi? Hani evimi bile satsam alamayacağım var ya, o.
+1023 [1.9s|39] K9>K17 Aaa! Hadi gel al.
+1024 [1.0s|19] K9 Şey,
+1025 [0.9s|18] K9 ee,
+1026 [2.1s|41] K9 siz onu bir kenara koyun,
+1027 [3.1s|61] K9>K17 ben aldırırım onu. Gel kendin al.
+1028 [3.5s|69] K17>K9 Zaten seninle konuşacaklarım var. Ne konuşacağız?
+1029 [2.4s|47] K17 Geldiğinde anlarsın. Hadi bekliyorum.
+1030 [2.9s|58] K9>K17 Nermin Hanım, benim şimdi- Jale Hanım.
+1031 [4.0s|79] K17>K9 İstemiyorsan kremini çöpe atabilirim. A yok, yok sakın.
+1032 [0.8s|16] K17 Tamam.
+1033 [1.5s|29] K17 Hadi çabuk gel. Bekliyorum.
+1034 [1.0s|20] K9 Tamam.
+1035 [1.4s|27] K9 Neymiş ayol bu krem?
+1036 [1.0s|20] K9 Bakayım.
+1037 [2.0s|39] K9 Şöyle bol bol süreyim bakayım.
+1038 [1.1s|21] K9 Ne oldu şimdi?
+1039 [1.2s|23] K9 O kadar da sürdüm.
+1040 [1.0s|20] K9 Aynı.
+1041 [2.3s|45] K9 Ay bir de bu kadar para veriyorlar kreme.
+1042 [2.8s|56] K0 Neden kaçtın yanımdan sen, hı?
+1043 [1.5s|30] K1 Hazırlanmak için hayatım.
+1044 [1.0s|20] K0 Bir daha yapma.
+1045 [2.4s|48] K0 Uyandığımda yanımda görmek istiyorum seni.
+1046 [1.0s|20] K1 Anlaştık.
+1047 [0.9s|18] K0 Peki,
+1048 [1.2s|23] K0 aşağı iniyorum ben.
+1049 [1.4s|27] K1 Fikret, bir konuşalım mı?
+1050 [1.6s|32] K0 Olur. Ne oldu ki?
+1051 [1.1s|23] K1 Konu ben değilim.
+1052 [1.1s|23] K1 Konu Mediha Hanım.
+1053 [2.5s|50] K0 Ne olmuş Mediha Hanım'a?
+1054 [2.7s|54] K1 Neslihan'ı ne zaman görsem içim parçalanıyor.
+1055 [3.7s|73] K1 Kadıncağızın adını da anmıyor ama ne kadar özlediği çok belli.
+1056 [2.1s|41] K0 Biliyorum, farkındayım.
+1057 [3.8s|75] K0 Ama sana ve kızıma yaptıklarından sonra o kadının yüzünü bile görmek istemiyorum
+1058 [1.8s|35] K0>K1 ben. Biliyorum,
+1059 [3.6s|72] K1 hem de çok iyi biliyorum. Bana yaptıklarını unutmuş da değilim.
+1060 [2.7s|54] K1 Ama Mediha onun için sadece bir çalışan değil ki.
+1061 [2.2s|45] K1 Annesinden kalan tek şey olarak görüyor onu.
+1062 [2.5s|50] K1 Düşünüyorum da acaba yanlış mı yaptık?
+1063 [4.4s|84] K0>K1 Yanlış yapan biz değildik Hülya. Evet ama cezasını Neslihan çekiyor.
+1064 [2.3s|46] K1 Bak, ben Mediha'yı sevmek zorunda değilim.
+1065 [2.1s|42] K1 O da beni sevmek zorunda değil.
+1066 [4.1s|82] K1 Ama Neslihan'ın yüzü gülsün diye aynı çatı altında yaşamaya katlanabilirim herhalde.
+1067 [2.8s|55] K0 Bu senin için hiç kolay olmayacak.
+1068 [1.0s|20] K0 Hiç.
+1069 [1.0s|20] K1 Olmasın.
+1070 [2.1s|41] K1 Her şey benim için kolay olmak zorunda mı?
+1071 [2.9s|57] K1 Fikret ben Neslihan'la aramız düzelsin istiyorum.
+1072 [2.5s|50] K1 Bu evde artık kavga gürültü olsun istemiyorum.
+1073 [2.9s|57] K1 Belki Mediha'nın gelmesi bunun için iyi bir başlangıç olur.
+1074 [2.8s|55] K0 Onca şeyden sonra böyle düşünebiliyor olman...
+1075 [1.6s|31] K0 O kadar iyi kalplisin ki.
+1076 [1.2s|24] K0 Üstelik
+1077 [2.7s|53] K0 bu genç yaşında bu kadar olgun davranman.
+1078 [1.4s|29] K0 Hayranım sana.
+1079 [1.0s|20] K0 Hayranım.
+1080 [3.5s|70] K0 Peki, tamam, gelsin. Ama bir şartım var.
+1081 [3.8s|76] K0 Sana saygısızlık yaparsa bu kez kesin gider
+1082 [2.4s|48] K0 ve bir daha bu konu açılmamak üzere kapanır.
+1083 [1.0s|20] K0 Aşağıdayım.
+1084 [1.2s|25] K1 Günaydın babacığım.
+1085 [1.0s|20] K0 Günaydın.
+1086 [1.0s|20] K0 Neslihan.
+1087 [2.2s|43] K0 Hülya'nın sana söylemek istediği bir şey var.
+1088 [1.7s|34] K1 Neslihan ben çok düşündüm.
+1089 [2.5s|50] K1 Mediha Hanım'a haksızlık ettiğimize karar verdim.
+1090 [1.6s|33] K1 Sonuçta onun da evi burası.
+1091 [2.1s|42] K1 İstersen bir konuşalım,
+1092 [1.8s|35] K1 o da isterse geri dönsün.
+1093 [1.7s|33] K3 Ne çıkacak bunun altından?
+1094 [1.5s|29] K1 Ne çıkabilir altından?
+1095 [2.3s|45] K1 Benim ne işim olabilir ki Mediha Hanım'la Neslihan?
+1096 [1.3s|25] K0 Kızım.
+1097 [3.4s|68] K0 Hülya sana büyük bir jest yapıyor, farkında değil misin yoksa?
+1098 [3.3s|65] K0 Ya da Mediha Hanım'ın dönmesini istemiyor musun?
+1099 [1.2s|24] K3 İstiyorum babacığım.
+1100 [3.5s|70] K3 Ama böyle iyi niyetli şeyler pek Hülya'nın tarzı değil ya.
+1101 [3.0s|60] K1 Fikret elimden geleni yapıyorum, görüyorsun ama.
+1102 [4.1s|81] K0 Peki, peki, tamam. Zor ikna olmuştum zaten. Tamam.
+1103 [1.1s|21] K3 Babacığım dur.
+1104 [1.0s|20] K3 Tamam.
+1105 [1.1s|21] K3 Kusura bakma.
+1106 [1.1s|21] K3 Ve sağ ol.
+1107 [1.0s|20] K1 Ne demek.
+1108 [2.9s|57] K1 E ara o zaman kahvaltıdan sonra Mediha Hanım'ı.
+1109 [1.5s|29] K1 Ver müjdeyi.
+1110 [1.0s|20] K0 Güzel.
+1111 [1.0s|20] K0 Peki. Bu arada
+1112 [4.1s|82] K0>K1 sana yeni bir şoför bulmamız lazım. Ay evet, çok iyi olur.
+1113 [1.3s|25] K1 Haklısın.
+1114 [3.4s|67] K1 Aslında Mediha Hanım Orhan konusunda beni uyarmıştı ama dinlemedim.
+1115 [2.7s|54] K1 İyi ki o rezalet çıktığında evde yoktun Fikret.
+1116 [2.4s|47] K1 Gerçi Sarp çok güzel dersini verdi,
+1117 [1.6s|32] K1>K4 değil mi Sarp? Efendim?
+1118 [2.0s|40] K1 Karını nasıl savunduğunu anlatıyorum.
+1119 [1.3s|26] K1 Orhan'a yaptıklarını.
+1120 [1.9s|37] K0 Bravo delikanlı. Bravo!
+1121 [3.9s|78] K0 Karısını seven bir erkeğe yakışır davranışlar bunlar. Bravo.
+1122 [3.7s|73] K4>K1 Yani kim olsa aynı şeyi yapardı. Aa, olur mu canım?
+1123 [2.2s|44] K1 İnsan sadece sevdiği için kavga eder.
+1124 [1.0s|20] K0 Mediha Hanım.
+1125 [1.6s|31] K0 Bak senin kız arıyor ha.
+1126 [1.1s|22] K0 Ya açsana şunu.
+1127 [2.8s|55] K1>K3 Neslicim, yavru kuşum. Alo.
+1128 [3.4s|68] K3>K1 Medi sana harika bir haberim var. Hayırdır canım, ne oldu?
+1129 [3.1s|62] K3 Babam seni affetti. Eve dönebilirsin artık.
+1130 [2.8s|56] K1>K3 Emin misin canım benim? Eminim. Az önce konuştuk.
+1131 [3.6s|71] K1>K3 Ay hadi çok sevindim vallahi. Şükürler olsun. E sen neredesin?
+1132 [2.6s|51] K3 Ben Nihat Bey'i arıyorum hemen. Gelip alsın seni.
+1133 [3.2s|64] K1 Yok, yok canım. Ben gelirim kendim. Şimdi çıkıyorum zaten. Merak etme.
+1134 [4.7s|84] K3>K1 E ama bavulların var. Olsun canım, hallederim ben. Sen bekle beni, tamam mı?
+1135 [0.8s|16] K3 Tamam.
+1136 [3.6s|71] K3>K7 Çabuk gel. Tamam canım. Hadi, hadi öptüm çok.
+1137 [1.1s|23] K6 Bak gördün mü?
+1138 [2.4s|47] K6 Sayemde senin sürgün iki günde bitti.
+1139 [3.3s|66] K7 Ay valla bu kadar çabuk olmasını tahmin etmiyordum gerçekten.
+1140 [2.1s|42] K6 Hiç teşekkür etme zaten.
+1141 [2.7s|53] K6 Neyse neyse ben sana demiştim bak,
+1142 [1.7s|33] K6 o ev sensiz olmaz.
+1143 [1.0s|20] K6 Mediha.
+1144 [3.7s|74] K6 Yani sen gitmeden bir meseleyi netleştirmemiz lazım.
+1145 [3.0s|59] K6 Ben seni sokakta bırakmadım. Evimi açtım,
+1146 [1.9s|37] K6 başını sokacak yer verdim,
+1147 [1.3s|26] K6 istediğini de yaptım.
+1148 [1.9s|38] K6 Malikaneye gidebiliyorsun.
+1149 [1.5s|30] K6 Tamam, teşekkür etme de
+1150 [2.5s|49] K6 şu aramızdaki meseleyi kapatalım artık.
+1151 [2.4s|48] K6 Benim sana borcum yok.
+1152 [1.0s|20] K6 Anlaştık mı?
+1153 [1.0s|20] K7 Salih.
+1154 [2.5s|50] K7 Sen ne yapsan o borcu kapatamazsın.
+1155 [4.2s|83] K7 Şansını fazla zorlama. Bu kadarla paçayı kurtardığına şükret.
+1156 [2.6s|52] K7 Şimdi bana bir taksi çağır. Hadi çabuk.
+1157 [1.8s|35] K7 Merhaba Nermin Hanım.
+1158 [4.1s|82] K17>K7 Hoş geldin Jale Hanım. Kremimi almaya geldim ben.
+1159 [3.6s|71] K17>K7 Geç içeri. Yok, hiç girmeyeyim.
+1160 [3.5s|70] K7>K17 Kremi alayım gideyim. İçeride vereceğim ben sana kremi.
+1161 [3.4s|68] K7>K17 Pek vaktim de yok. Yalnız ayakkabıları çıkarmana gerek yok bu sefer.
+1162 [1.4s|28] K17 Kalsın ayağında.
+1163 [1.0s|20] K17 Gel.
+1164 [1.0s|20] K17 Zehra.
+1165 [3.3s|65] K17>K18 Peki kurşunlar hazır mı? Hazır hazır.
+1166 [2.3s|45] K18>K17 Bugün icabına bakacağım ben. Tamam.
+1167 [4.5s|84] K17 Allah aşkına gözünü seveyim bak yani geçen seferki gibi yarım kalmasın işimiz.
+1168 [1.4s|27] K18 Merak etme.
+1169 [2.8s|56] K18 Ya Sema'yla Erim'den mi başlayacağız önce?
+1170 [2.4s|48] K17 Valla mecburen onlardan başlayacağız.
+1171 [2.7s|54] K17 Sonra artık geri kalan kim varsa hepsini temizleyeceğiz.
+1172 [2.4s|47] K18>K7 Yani. Nermin Hanım.
+1173 [1.6s|32] K7 Delirdiniz mi siz?
+1174 [3.0s|61] K7 Bak sakın bir şey yapmaya kalkışmayın. Vallahi polise giderim.
+1175 [2.3s|46] K17>K7 Ne diyorsunuz siz Jale Hanım? [Ay?] sen ne anlatıyorsun?
+1176 [3.6s|72] K7 Ağzından ne çıkıyor duyuyor musun? Oğlumu kurşunlayacakmışsınız ya.
+1177 [2.9s|58] K17 Kurşun dökeceğiz. Onu söylüyoruz biz.
+1178 [2.0s|40] K18 Kem gözler için ayol.
+1179 [2.7s|54] K18 Sema'yla Erim'in işi kolaylıkla olsun diye.
+1180 [3.1s|62] K7>K17 Hıı. Aslında senden başlamak lazım. Valla.
+1181 [3.5s|69] K17 Zehra biz buna da dökelim ya. Belli bu cinlenmiş biraz gitmiş kafalar.
+1182 [1.6s|32] K7 Yok istemem.
+1183 [2.7s|53] K7>K17 Cinlenmedim. Ay tamam hadi Zehra hadi, hadi canım.
+1184 [1.7s|34] K18 Tamam ben şimdi gidiyorum.
+1185 [1.9s|39] K18 Kurşunları da alır giderim.
+1186 [1.3s|25] K17 Hadi geç otur geç.
+1187 [4.3s|84] K7>K17 Ben kremi alayım. Jale Hanım geç vereceğim kremini. Yemedik kremini. Otur geç.
+1188 [1.6s|31] K17 Konuşacaklarım var seninle.
+1189 [1.0s|20] K7 Evet,
+1190 [2.0s|40] K7 telefonda da söylemiştiniz.
+1191 [1.0s|20] K7 Neymiş?
+1192 [1.9s|39] K17 Ne yapacağız bu çocukların halini?
+1193 [1.0s|20] K7 Ne yapacağız?
+1194 [2.3s|45] K17 Aynı evde yaşıyorlar şimdi, değil mi?
+1195 [1.4s|28] K7 Evet
+1196 [1.1s|21] K7 Nermin Hanım.
+1197 [0.9s|18] K7 Ama
+1198 [4.3s|84] K7 ikisi de yetişkin insanlar. Yani kendi kararlarını vermişler.
+1199 [1.3s|26] K17 Vermişler,
+1200 [1.7s|33] K17 vermişler de öyle olmaz.
+1201 [2.1s|41] K17 Her şeyin bir usulü var.
+1202 [1.6s|32] K7 Neyin usulü?
+1203 [1.9s|37] K17 Aynı evde yaşamanın Jale Hanım.
+1204 [3.5s|69] K17 Benim kızım kimsenin evinde nikahsız oturamaz yani.
+1205 [1.2s|23] K7 Peki
+1206 [1.0s|20] K7 ne yapacağız?
+1207 [1.1s|21] K17 Evlenecekler.
+1208 [2.4s|48] K7 Delirdiniz herhalde siz.
+1209 [2.0s|40] K7 Ne evlenmesi canım?
+1210 [6.0s|84] K7 Nermin Hanım, daha dün bizi apar topar sokağa attınız burada.
+1211 [4.1s|82] K7 Ay şimdi de benim oğlumla kızınızı evlendirmeye mi kalkıyorsunuz?
+1212 [3.9s|78] K17 Jale Hanım, ben kimseyi kimseyle evlendirmeye kalkmıyorum.
+1213 [2.3s|46] K17 Madem aynı evde yaşıyorlar, böyle icap eder.
+1214 [3.0s|60] K7>K17 Neye göre icap ediyor pardon? Usulümüze göre efendim.
+1215 [2.1s|43] K17 Geleneğimize göre, adetlerimize göre.
+1216 [4.5s|84] K17 Senin oğlun için nikah gerekmiyor olabilir ama benim kızım için nikah gerekli.
+1217 [1.4s|28] K17>K7 O kadar. Hımm.
+1218 [3.2s|63] K7 O zaman kızınız oğlumdan ayrılsın.
+1219 [1.2s|24] K17 Ayrılmıyor.
+1220 [4.7s|84] K17 Ne yapayım? Ayrılmıyor işte. Tutturdu ben Erim'i seviyorum, o da beni seviyor diye.
+1221 [4.0s|79] K17 Yani yoksa ben de çok meraklı değilim o senin şapşal oğlunu damat diye almaya.
+1222 [3.1s|62] K7>K17 Benim oğlum evlenmek istemiyor. Nereden biliyorsun?
+1223 [1.5s|29] K17>K7 Konuştun mu? Ay konuşmama gerek yok.
+1224 [3.3s|66] K7>K17 Ben tanıyorum çocuğumu. Ben de kendi kızımı tanıyorum.
+1225 [3.6s|72] K17 Benim kızım kimsenin gönül eğlendireceği bir çocuk değil.
+1226 [3.9s|77] K7 Benim oğlum da kimsenin gönlünü eğlendirmek zorunda değil.
+1227 [0.9s|17] K17 İyi,
+1228 [1.0s|20] K17 çok iyi.
+1229 [4.6s|84] K17 [Senin?] oğlunun gönlü olsun. Onun gönlü kıymetli. Benim çocuğumunki değil, öyle mi?
+1230 [2.0s|40] K7>K17 Ay ben öyle mi dedim? Evet.
+1231 [4.6s|84] K17 Almış kızını evine. Nikah yok, düğün yok. Oh kafalarına göre ha?
+1232 [2.0s|41] K17 Çok şükür benim hâlâ utanmam var.
+1233 [2.7s|53] K7 Siz bana utanmaz mı diyorsunuz?
+1234 [1.0s|19] K17 Aaa!
+1235 [2.3s|46] K17 Ama öyle mi dedim ben Jale?
+1236 [1.0s|20] K7 Yani
+1237 [5.2s|84] K7 ben bunları konuşacağımızı bilseydim vallahi adımımı atmazdım Nermin Hanım.
+1238 [4.4s|84] K17>K7 Otur Jale Hanım, daha konuşacaklarım bitmedi. Yok, ben ayakta iyiyim.
+1239 [1.0s|20] K17 Bana bak.
+1240 [1.6s|33] K19 Oğlunla konuşacaksın.
+1241 [2.7s|54] K19 Eğer Erim'in niyeti ciddiyse
+1242 [3.2s|63] K19 gelecek, çocuğumu isteyecek.
+1243 [1.1s|22] K11 Kimden?
+1244 [5.3s|84] K19 Mahallenin muhtarından. Kimden olacak? Benden isteyecek tabii. Fazla da uzatmayız.
+1245 [2.8s|55] K19 Gelirsiniz, bir kahve içersiniz.
+1246 [3.2s|64] K19>K11 Çok da tantanaya gerek yok zaten. Nermin Hanım,
+1247 [4.8s|84] K11 ben deminden beri söylüyorum, söylüyorum ama anlatamıyorum.
+1248 [2.8s|56] K11 Benim oğlum sizin kızınızla
+1249 [6.5s|84] K11>K19 evlenmeyecek. Ben de diyorum ki sen buna karar veremezsin.
+1250 [1.8s|35] K11>K19 Sen de veremezsin! Ben veririm efendim.
+1251 [1.9s|38] K19>K11 Ben o çocuğun annesiyim. A ben neyim ayol?
+1252 [1.9s|38] K11>K19 Ben de annesiyim. İyi.
+1253 [5.2s|84] K19 Demek ki ikimizin de istediği aynı şey. Çocuklarımızın iyiliğini istiyoruz.
+1254 [2.8s|55] K11>K19 Öyle mi dedik biz şimdi? Evet.
+1255 [1.0s|20] K19 Uzatma.
+1256 [2.2s|44] K19 Al çiçeğini, çikolatanı [gel,?]
+1257 [1.0s|20] K19 bekliyorum.
+1258 [1.4s|27] K11 Krem alabilir miyim?
+1259 [2.2s|43] K19 Aklı hâlâ kremde kadının.
+1260 [1.3s|26] K19 Oğlunla konuş,
+1261 [1.4s|27] K19 günü bana haber ver.
+1262 [1.0s|20] K11 Hı hı.
+1263 [1.0s|20] K19 Jale!
+1264 [1.7s|33] K19 Arayı açma.
+1265 [1.0s|20] K19 Bekliyorum.
+1266 [1.3s|25] K11 Uçuk değil mi?
+1267 [1.6s|31] K11 Çok dert ediyorsun.
+1268 [1.0s|20] K11 Erim.
+1269 [1.0s|20] K10 Hı?
+1270 [2.0s|40] K11 Biraz dışarı çıkalım mı? Hava alırız.
+1271 [1.6s|32] K10 Olur, olur.
+1272 [3.0s|60] K10 Yani sen öyle istiyorsan olur tabii.
+1273 [1.2s|24] K11 Tamam.
+1274 [1.0s|20] K10 Bekliyorum.
+1275 [3.6s|72] K11 Evden atkını almadan çıkmışım. En çok da ona üzülüyorum.
+1276 [1.3s|26] K10 Alırsın dönünce.
+1277 [2.2s|44] K11>K10 Gitmemi istiyorsun, değil mi? Hayır.
+1278 [2.6s|51] K10 Sema sonsuza kadar Yusuf'un evinde kalamazsın ama.
+1279 [1.1s|21] K10 Biraz oturalım mı?
+1280 [1.8s|36] K10 Sadece senin için söylemiyorum.
+1281 [1.6s|32] K10 Ya biz de kalamayız o evde.
+1282 [1.3s|26] K10 Hem sen
+1283 [1.0s|20] K10 çalışmıyor musun?
+1284 [1.6s|32] K10 İstifa mı ettin?
+1285 [1.0s|20] K11 Yok,
+1286 [3.0s|60] K11 şu vakıf işine evden çalışmak için izin aldım bu hafta.
+1287 [1.0s|20] K10 Anladım.
+1288 [1.0s|20] K11 Erim,
+1289 [1.5s|29] K11 sen de bir işe mi girsen?
+1290 [1.8s|35] K10>K11 Ben? Evet.
+1291 [3.0s|60] K11 Çok iyi bir eğitimin var. Başarılısın, zekisin.
+1292 [3.6s|71] K10>K11 Başarı konusu biraz tartışmalı. Niye öyle diyorsun?
+1293 [2.8s|56] K11 Senin gibi birisini bütün şirketler havada kapar.
+1294 [1.0s|20] K10 Sema ben...
+1295 [2.2s|44] K10 Öyle senin gibi birinin yanında çalışamam.
+1296 [4.4s|84] K10 Yani öyle patrona "evet efendim, sepet efendim" çekemem.
+1297 [1.0s|20] K10 Yapıma aykırı.
+1298 [1.5s|29] K10 Ama ben düşüneceğim bir şey.
+1299 [3.4s|67] K11 İstersen beraber düşünürüz. Ben de sana yardım ederim.
+1300 [2.1s|42] K11 Erim, ben seninle sıfırdan da başlarım.
+1301 [1.3s|25] K7 Metiş!
+1302 [1.0s|20] K11 Gülit!
+1303 [1.5s|29] K7>K11 Ay canım. Yaa!
+1304 [3.4s|68] K7>K11>K7 Canım benim. Sonunda geldin. Evet, çok özledim seni.
+1305 [2.7s|53] K11>K7 Bir daha gitmek yok, tamam mı? Buradayım, merak etme.
+1306 [0.8s|16] K19 Ooo,
+1307 [2.5s|49] K19 Mediha, Mediha!
+1308 [2.6s|53] K19 Sensiz bu evin hiç tadı tuzu yoktu.
+1309 [1.4s|27] K19 Hoş geldin Mediha Hanım.
+1310 [1.6s|33] K7 Hoş bulduk Hülya Hanım.
+1311 [2.8s|55] K11>K19 Hadi gel yerleştirelim seni. A bir saniye canım.
+1312 [2.5s|50] K19 Önce biz Mediha Hanım'la bir konuşalım.
+1313 [3.1s|62] K7>K19 Ne konuşacaktınız acaba? Genel Mediha Hanım.
+1314 [2.7s|54] K19 Bundan sonraki hal ve hareketlerin hakkında.
+1315 [2.5s|50] K19 O kadar da lay lay lom olmasın her şey, değil mi?
+1316 [2.6s|51] K19 Bir bakalım, her şeyin üstünden geçelim beraber.
+1317 [2.0s|40] K19 Ne de olsa seni bu eve ben getirdim.
+1318 [1.0s|20] K7 Peki.
+1319 [1.0s|20] K19 Gülİ!
+1320 [1.0s|20] K19 Gel canım, gel.
+1321 [3.4s|67] K19 Eh, alıyorum o zaman Mediha Hanım'ı birazcık Mesiciğim senden.
+1322 [1.8s|35] K19 Gelir birazdan.
+1323 [1.0s|20] K19 Hadi bakalım.
+1324 [1.0s|20] K19 Buyurun.
+1325 [1.1s|21] K7 Geliyorum canım.
+=== BAGLAM (cevirme) ===
+1326 [1.3s|26] K1 Otur.
+1327 [1.1s|21] K1 Ayakta kalma.
+1328 [1.8s|35] K7 Ne istiyorsunuz?
+1329 [1.7s|33] K1 Senin Salih'le ne işin var?
+1330 [1.0s|20] K7 Hiç.
+1331 [1.9s|37] K1 Yorma Mediha.
+1332 [3.3s|65] K7 Kalacak yerim yoktu. Sağ olsun kapısını açtı.
+1333 [2.5s|50] K1>K7 Bu ne samimiyet? Samimiyet falan yok.
+1334 [1.6s|32] K7 Her şey tesadüfen gelişti.
+1335 [1.5s|30] K1 Ben de bunu yedim.
+1336 [2.3s|45] K7>K1 Yani olan bu. Bak
+1337 [1.8s|35] K1 ben aptal değilim,
+1338 [1.5s|29] K1 sen de değilsin.
+1339 [1.7s|34] K1 Birbirimizi yormayalım.
+1340 [3.1s|62] K1 Senin Salih'le ne işin olduğunu bilmiyorum ama öğreneceğim.
+1341 [2.6s|53] K1 Şimdilik başka işlerimiz var. Tamam.
+1342 [3.5s|69] K1 Bu eve döndün çünkü bana lazımsın.
+1343 [1.7s|34] K7 Ben Neslihan için döndüm.
+1344 [2.5s|50] K1 Sen ne için döndüğünü sanıyorsan san.
+1345 [2.2s|43] K1 Seni bu eve geri getiren benim.
