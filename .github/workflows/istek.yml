@@ -39,7 +39,7 @@ jobs:
             ad="${AD[$dizi]:-}"
             echo "::group::$dizi '$arg'"
             git rm -q --ignore-unmatch "istek/ret_$dizi.md"
-            red() { echo "::warning::Reddedildi: $1"; echo "$1" > "istek/ret_$dizi.md"; git add "istek/ret_$dizi.md"; }
+            red() { echo "::warning::Reddedildi: $1"; mkdir -p istek; echo "$1" > "istek/ret_$dizi.md"; git add "istek/ret_$dizi.md"; }
             if [ -z "$ad" ]; then red "Bilinmeyen dizi: $dizi"
             elif ! [[ "$arg" =~ ^([0-9]{1,3}|bekle|kontrol)?$ ]]; then red "Gecersiz istek: '$arg'"
             elif [ "$arg" = kontrol ]; then gh workflow run bolum.yml -f is=kontrol -f dizi="$dizi" && echo "kontrol baslatildi"
