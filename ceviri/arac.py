@@ -2,7 +2,8 @@
   python3 arac.py bol <bolumler/dizi/SxxEyy> <is klasoru> [parca basina satir=450]
   python3 arac.py birlestir <is klasoru>
   python3 arac.py uygula <is klasoru> <duzeltme dosyasi>
-  python3 arac.py codex <bolumler/dizi/SxxEyy>   (ChatGPT Codex cevirmen yolu: parcalar ve CODEX.md repoya)"""
+  python3 arac.py codex <bolumler/dizi/SxxEyy>   (ChatGPT Codex cevirmen yolu: parcalar ve CODEX.md repoya)
+  python3 arac.py teslim <bolumler/dizi/SxxEyy> <is klasoru>   (Codex tam akis: ceviri.txt + ozet.md commit ve main'e push)"""
 import json, re, shutil, subprocess, sys
 from pathlib import Path
 
@@ -120,6 +121,32 @@ def codex(bolum: Path):
     print(f'Codex promptu: {d}/CODEX.md dosyasini oku ve aynen uygula.')
 
 
+ADLAR = {'muhtemel_ask': 'Muhtemel Aşk', 'yeralti': 'Yeraltı', 'baskalarinin_hayati': 'Başkalarının Hayatı'}
+
+
+def teslim(bolum: Path, d: Path):
+    """Codex tam akis sonu: dogrulanmis ceviri_tum.txt -> <bolum>/ceviri.txt, ozet.md ile tek commit, main'e push.
+    Push yakmayi ve Telegram'i kendiliginden baslatir; bu yuzden ceviri.txt zaten varsa durur."""
+    if (bolum / 'ceviri.txt').exists():
+        raise SystemExit(f'{bolum}/ceviri.txt zaten var, teslim edilmis. Tekrar push yakmayi tekrar baslatir; durdum.')
+    ozet = bolum / 'ozet.md'
+    if not ozet.exists() or len(ozet.read_text(encoding='utf-8').strip().splitlines()) < 6:
+        raise SystemExit(f'{ozet} yok ya da cok kisa (8-15 madde yazilmali).')
+    n = max(oku(d / 'ceviri_girdi.txt'))
+    if not check(d, 'ceviri_tum.txt', 1, n):
+        raise SystemExit('ceviri_tum.txt hatali, push yok.')
+    shutil.copyfile(d / 'ceviri_tum.txt', bolum / 'ceviri.txt')
+    git = ['git', 'add', str(bolum / 'ceviri.txt'), str(ozet)]
+    subprocess.run(git, check=True)
+    msg = f'{ADLAR.get(bolum.parent.name, bolum.parent.name)} {bolum.name} - çeviri ({n} satır)'
+    subprocess.run(['git', 'commit', '-q', '-m', msg], check=True)
+    subprocess.run(['git', 'pull', '-q', '--rebase', 'origin', 'main'], check=True)
+    r = subprocess.run(['git', 'push', 'origin', 'HEAD:main'])
+    print(msg, '- main\'e push edildi, yakma kendiliginden baslar.' if r.returncode == 0 else
+          '- PUSH BASARISIZ. Commit yerel kaldi; Ismail\'e soyle (branch push yakmayi baslatmaz).')
+    sys.exit(r.returncode)
+
+
 if __name__ == '__main__':
     is_, *a = sys.argv[1:]
     if is_ == 'bol':
@@ -128,6 +155,8 @@ if __name__ == '__main__':
         birlestir(Path(a[0]))
     elif is_ == 'codex':
         codex(Path(a[0]))
+    elif is_ == 'teslim':
+        teslim(Path(a[0]), Path(a[1]))
     elif is_ == 'uygula':
         uygula(Path(a[0]), Path(a[1]))
     else:

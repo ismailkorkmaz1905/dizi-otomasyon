@@ -1,0 +1,62 @@
+name: 0 - Bölüm isteği
+run-name: ${{ format('{0} | bölüm isteği', github.event.head_commit.message) }}
+
+# Codex'in (ya da elle) bölüm hazırlatma yolu: main'e istek/<dizi>.txt koyulunca "1 - Bölüm hazırla" başlar.
+# Reddedilirse nedeni istek/ret_<dizi>.md'ye yazılır (Codex bakar). Dosyanın ilk satırı: boş = sıradaki bölüm, bir sayı (ör. 9), bekle (YouTube'a düşene kadar ~100 dk bakar)
+# ya da kontrol (kurulum denemesi, kredi harcamaz). İş başlayınca dosya silinir ([skip ci]).
+# Aynı dizide hazırlık sürüyorsa ya da bekleyen (çevrilmemiş) bölüm varsa istek reddedilir: Scribe'a çift para gitmesin.
+on:
+  push:
+    branches: [main]
+    paths: ['istek/*.txt']
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: istek
+  cancel-in-progress: false
+
+jobs:
+  istek:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+      - run: |
+          set -u
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          declare -A AD=([muhtemel_ask]='Muhtemel Aşk' [yeralti]='Yeraltı' [baskalarinin_hayati]='Başkalarının Hayatı')
+          for f in $(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'istek/*.txt'); do
+            dizi=$(basename "$f" .txt)
+            arg=$(head -n1 "$f" | tr -d '[:space:]' | tr 'A-Z' 'a-z')
+            ad="${AD[$dizi]:-}"
+            echo "::group::$dizi '$arg'"
+            git rm -q --ignore-unmatch "istek/ret_$dizi.md"
+            red() { echo "::warning::Reddedildi: $1"; echo "$1" > "istek/ret_$dizi.md"; git add "istek/ret_$dizi.md"; }
+            if [ -z "$ad" ]; then red "Bilinmeyen dizi: $dizi"
+            elif ! [[ "$arg" =~ ^([0-9]{1,3}|bekle|kontrol)?$ ]]; then red "Gecersiz istek: '$arg'"
+            elif [ "$arg" = kontrol ]; then gh workflow run bolum.yml -f is=kontrol -f dizi="$dizi" && echo "kontrol baslatildi"
+            else
+              ret=""
+              if [ "$(gh run list -w bolum.yml -s in_progress --json displayTitle -q "[.[]|select(.displayTitle|startswith(\"$ad\"))]|length")" != 0 ] ||
+                 [ "$(gh run list -w bolum.yml -s queued --json displayTitle -q "[.[]|select(.displayTitle|startswith(\"$ad\"))]|length")" != 0 ]; then
+                ret="$ad icin hazirlik zaten suruyor."
+              fi
+              for d in bolumler/$dizi/S*E*/; do
+                [ -f "$d/ceviri_girdi.txt" ] && [ ! -f "$d/ceviri.txt" ] && ret="Bekleyen bolum var: $d (ceviri_girdi.txt var, ceviri.txt yok)."
+                if [[ "$arg" =~ ^[0-9]+$ ]] && [ -f "$d/ceviri_girdi.txt" ] && [ "$((10#${d: -3:2}))" = "$((10#$arg))" ]; then ret="Bu bolum zaten hazirlanmis: $d"; fi
+              done
+              if [ -n "$ret" ]; then red "$ret"
+              else gh workflow run bolum.yml -f is=hazirla -f dizi="$dizi" -f bolum="$arg" && echo "hazirla baslatildi: $ad ${arg:-siradaki}"; fi
+            fi
+            echo "::endgroup::"
+            git rm -q "$f"
+          done
+          git commit -q -m "Bölüm isteği işlendi [skip ci]" && git pull -q --rebase && git push -q || true
