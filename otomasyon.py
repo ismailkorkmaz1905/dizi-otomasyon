@@ -214,9 +214,11 @@ def folder(w, parent: str, name: str) -> str:
 
 
 def upload(w, parent: str, path: Path, name: str = ''):
-    """Dosyayi Drive klasorune yukler (256 MB'lik parcalarla). Ayni adla dosya varsa dokunmaz."""
+    """Dosyayi Drive klasorune yukler (256 MB'lik parcalarla). Ayni adla dosya varsa dokunmaz;
+    DRIVE_YENILE=1 ise yenisi yuklenir, eskisi cop kutusuna atilir."""
     name = name or path.name
-    if name in ls(w, parent):
+    eski = ls(w, parent).get(name)
+    if eski and not os.environ.get('DRIVE_YENILE'):
         print("Drive'da zaten var, dokunulmadi:", name)
         return
     size = path.stat().st_size
@@ -234,6 +236,9 @@ def upload(w, parent: str, path: Path, name: str = ''):
             pos += len(chunk)
     r.raise_for_status()
     print(f"Drive'a yazildi: {name} ({size / 1e6:.1f} MB)", flush=True)
+    if eski:
+        w.patch(f"{API}/{eski['id']}", json={'trashed': True}, timeout=30).raise_for_status()
+        print("Eski surum cop kutusuna atildi:", name, flush=True)
 
 
 def season_folder(bolum: str) -> str:

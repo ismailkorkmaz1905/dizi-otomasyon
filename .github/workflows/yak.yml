@@ -30,6 +30,10 @@ on:
         description: "Telegram'a gonder"
         type: boolean
         default: true
+      drive_yenile:
+        description: "Drive'da ayni video varsa yenisiyle degistir"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # temizlik: bolumun gecici dosyalari repodan silinir
@@ -204,4 +208,5 @@ jobs:
           GDRIVE_SA: ${{ secrets.GDRIVE_SA }}
           GDRIVE_OAUTH: ${{ secrets.GDRIVE_OAUTH }}
           TELEGRAM: ${{ (github.event_name == 'push' || inputs.telegram) && '1' || '' }}
+          DRIVE_YENILE: ${{ inputs.drive_yenile && '1' || '' }}
           GITHUB_TOKEN: ${{ github.token }}
