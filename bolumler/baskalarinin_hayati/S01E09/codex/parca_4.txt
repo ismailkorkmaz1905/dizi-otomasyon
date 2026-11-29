@@ -1,0 +1,442 @@
+1326 Duduk.
+1327 Jangan berdiri aja.
+1328 Nona mau apa?
+1329 Ada urusan apa sama Salih?
+1330 Nggak ada.
+1331 Jangan bikin repot, Mediha.
+1332 Saya nggak punya tempat tinggal. Untung dia mau bantu.
+1333 - Kok bisa akrab?|- Kami nggak akrab.
+1334 Semua kebetulan aja.
+1335 Iya, percaya banget.
+1336 - Memang begitu.|- Dengar.
+1337 Aku nggak bodoh.
+1338 Kamu juga nggak.
+1339 Jangan saling bikin repot.
+1340 Aku belum tahu urusanmu sama Salih, tapi bakal kucari tahu.
+1341 Sekarang ada urusan lain. Oke.
+1342 Kamu pulang karena aku butuh kamu.
+1343 Saya balik demi Neslihan.
+1344 Terserah kamu mau pikir apa.
+1345 Aku yang bawa kamu pulang.
+1346 Kalau nggak mau diusir lagi, jangan cari masalah sama aku.
+1347 Nona Hülya mau apa dari saya?
+1348 Ceritain soal Nisan.
+1349 Bu Nisan?
+1350 Iya.
+1351 Dia orangnya gimana? Suka apa?
+1352 Nggak suka apa?
+1353 Makan dan minum apa? Gimana cara dia ngomong dan berpakaian?
+1354 Ceritain semuanya satu per satu.
+1355 Buat apa?
+1356 Bukan urusanmu.
+1357 Lakuin aja yang diminta.
+1358 - Bukannya lebih baik tanya Pak Fikret?|- Ah.
+1359 Kok kami nggak kepikiran itu, ya? Pintar banget kamu.
+1360 Iya, kan?
+1361 Jangan banyak gaya.
+1362 Mulai.
+1363 Ceritain.
+1364 Ayo, aku dengerin.
+1365 Gülizar, catat.
+1366 Aku nggak mau apa-apa!
+1367 Udah, aku cuma mau pulang.
+1368 Aku nggak tahan.
+1369 Aku nggak tahan.
+1370 Cukup.
+1371 Cukup, sialan!
+1372 Cukup!
+1373 Cukup, aku udah nggak tahan lagi!
+1374 Selamat datang.
+1375 Makasih.
+1376 Apa kabar, Hande?
+1377 Sebentar lagi kamu tahu kabarnya.
+1378 Sema, Sayang.
+1379 Aku boleh ngobrol berdua sama anakku?
+1380 Tentu.
+1381 Duduk.
+1382 Ada apa lagi?
+1383 - Mama tadi ke rumah Bu Nermin.|- Apa?
+1384 Ngapain Mama ke rumah dia?
+1385 Dia yang manggil Mama.
+1386 Katanya kamu sama Sema harus nikah.
+1387 A-apa?
+1388 Nikah apaan? Jangan ngawur.
+1389 - Dia udah gila?|- Iya, Nak. Itu yang Mama bilang.
+1390 - Dia nunggu jawaban kita.|- Ya udah, telepon.
+1391 - Bilang aku nggak mau nikah.|- Udah.
+1392 Udah Mama bilang berkali-kali.
+1393 Dia nggak paham.
+1394 Harusnya kamu lihat sendiri dia tadi.
+1395 Mama gemetar tiap ingat.
+1396 Oke, terus gimana?
+1397 Kamu yang bilang.
+1398 - Aku?|- Iya.
+1399 Kamu yang bikin ulah.
+1400 Tanggung sendiri.
+1401 Datang dan bilang sendiri ke dia. Jangan bawa-bawa Mama.
+1402 Oke, kubilang.
+1403 Bagus.
+1404 - Bagus. Syukurlah.|- Tapi Mama ikut.
+1405 Nggak, nggak, nggak.
+1406 Nggak bisa. Mama ikut. Jangan tinggalin aku berdua sama dia.
+1407 Ya Allah, cobaan apa lagi ini?
+1408 - Ya, Bu Jale?|- Gimana? Udah ngomong sama anakmu?
+1409 Nah, Bu Nermin.
+1410 Kami mau mampir besok kalau kamu ada waktu.
+1411 I-iya.
+1412 - Ada waktu. Kami tunggu, ya.|- Baik.
+1413 Selamat siang.
+1414 Aduh, Nak.
+1415 Alhamdulillah. Ya Allah.
+1416 - Ya, Mama?|- Nak, besok...
+1417 - Mereka datang melamar kakakmu.|- Apa?
+1418 Siapa?
+1419 Sama siapa?
+1420 Siapa lagi? Si Erim itu.
+1421 Mamanya baru telepon. Katanya mau ke sini besok kalau kita bisa.
+1422 Mama ngomong apa? Nggak bisa. Dia pembohong besar.
+1423 Entahlah, Nak. Mama juga nggak ngerti.
+1424 Kayaknya mereka saling cinta.
+1425 Hülya, Nak, jangan biarin Mama sendiri, ya.
+1426 - Besok temani Mama, ya?|- Mama cari gara-gara, sih.
+1427 Apa, Nak?
+1428 Jangan di rumah kita. Ke sini aja.
+1429 Ke situ?
+1430 Iya, ke sini aja.
+1431 Bagus kalau Fikret ikut. Kita ngobrol sekeluarga.
+1432 - Menurutmu begitu?|- Iya. Ke sini aja.
+1433 Baiklah, Nak. Kami datang.
+1434 Besok aku suruh orang jemput Mama, ya. Cium jauh.
+1435 Cium juga, Nak.
+1436 Katanya mau lamar Kak Sema.
+1437 Iya, percaya banget.
+1438 Tunggu aja besok. Kubikin kamu nyesel udah lahir.
+1439 - Halo, Hülya?|- Selamat, Kolonel.
+1440 Cepat juga kamu. Rupanya ini yang kamu tunggu.
+1441 - Ada apa? Selamat buat apa?|- Katanya kamu dilamar besok.
+1442 Halo?
+1443 Halo?
+1444 Erim.
+1445 - Erim yang bilang?|- Mamanya udah ngomong sama Mama.
+1446 Aku juga udah ngomong sama Mama. Besok acaranya di rumahku.
+1447 - Ya? Serahin semuanya ke aku.|- Iya, iya.
+1448 Dah.
+1449 Aku juga bakal bikin Kakak sadar.
+1450 Biar matamu kebuka.
+1451 - Aduh, berat! Taruh di mana?|- Tunggu.
+1452 - Udah bilang ke semua orang?|- Udah.
+1453 Kubilang Nona Hülya dan Pak Fikret mau berdua di kamar malam ini.
+1454 Oke.
+1455 Ayo pilih gaunnya.
+1456 Saat acara khusus, pakai warna apa?
+1457 Putih.
+1458 Dia pakai putih.
+1459 Yang mana?
+1460 Yang kiri.
+1461 Dia pakai mutiara.
+1462 Dia punya kalung batu biru.
+1463 Terutama dipakai pas makan berdua sama Pak Fikret.
+1464 Rambutnya dibelah tengah, disanggul rendah.
+1465 - Dia suka putih.|- Pelan-pelan.
+1466 Satu-satu.
+1467 Putih.
+1468 Dia suka putih.
+1469 - Harus ada salmon.|- Dipanggang atau digoreng?
+1470 Panggang oven.
+1471 Dia sukanya dioven.
+1472 Kan udah kubilang, Dek, beli tablet aja.
+1473 Bagus.
+1474 Masuk.
+1475 Ada apa, Sema?
+1476 Kamu mau kasih aku kejutan?
+1477 - Kejutan apa?|- Ayolah, bilang aja.
+1478 - Bilang apa?|- Kalian mau datang melamar aku.
+1479 - Apa?|- Mama kamu udah ngomong sama Mama.
+1480 Oh.
+1481 Ih, Erim. Aku beneran nggak nyangka.
+1482 Sema, kamu nggak apa-apa?
+1483 Aku baik.
+1484 Deg-degan. Aku bahagia.
+1485 Ya ampun.
+1486 Oh!
+1487 Iya, tadinya kejutan.
+1488 Tapi gagal.
+1489 Jadi...
+1490 Aku ngobrol sama Mama dulu, ya.
+1491 -
+1492 Iya...
+1493 Mama.
+1494 Ada apa?
+1495 Sema...
+1496 - Dia pikir kita mau melamarnya besok.|- Apa?
+1497 - Mama bilang apa ke Bu Nermin?|- Kamu dengar sendiri.
+1498 Makanya dia pikir kita mau melamar.
+1499 - Kalau ngomongnya nggak jelas, ya gini.|- Terus?
+1500 Masa Mama bilang, "Besok kami datang buat nolak"?
+1501 - Terus gimana?|- Mana Mama tahu.
+1502 Ya udah.
+1503 Biarin mereka pikir begitu.
+1504 Kita datang terus bilang nggak mau. Biar dia berhenti ngejar aku.
+1505 Kalau nggak, dia nggak pergi.
+1506 Nak...
+1507 Kok kamu tega?
+1508 Apa hubungannya, Ma?
+1509 Dia ngejar terus. Aku bisa apa?
+1510 Erim.
+1511 Aduh, Erim! Ini udah cewek ke berapa? Udah berapa kali?
+1512 Sema.
+1513 Sayang.
+1514 Mungkin Erim udah bilang.
+1515 Aku udah tahu.
+1516 Oh...
+1517 Iya, begitu.
+1518 Ya mau gimana.
+1519 Besok kamu ikut, ya.
+1520 Kita datang buat melamar kamu.
+1521 - Halo.|- Ya, Pak?
+1522 Yusuf.
+1523 - Gimana situasinya?|- Semua sesuai perintah Anda.
+1524 - Bagus. Nggak ada yang tahu?|- Tentu, Pak Fikret.
+1525 - Tenang saja.|- Baiklah.
+1526 - Selamat malam.|- Selamat malam.
+1527 Masuk.
+1528 Hülya.
+1529 Ini apa?
+1530 Kejutan.
+1531 Kenapa?
+1532 Nggak suka?
+1533 Kamu cantik banget.
+1534 Makasih.
+1535 Gaunnya cocok banget buat kamu.
+1536 Kamu ini...
+1537 Kamu...
+1538 Untung kamu hadir di hidupku.
+1539 Syukurlah.
+1540 Kamu tahu?
+1541 Aku nggak pernah nyangka bisa sebahagia ini lagi. Nggak pernah.
+1542 Beneran?
+1543 Beneran.
+1544 Kamu satu-satunya
+1545 yang bikin aku lupa dia, Hülya.
+1546 Buatku hidupku dimulai sejak ada kamu.
+1547 Enyah!
+1548 Tolong!
+1549 - Tolong!|- Kamu kenapa, Nak?
+1550 - Tolong!|- Tenang dulu.
+1551 - Tenang dulu.|- Tolong aku.
+1552 - Sini.|- Tenang, istirahat dulu.
+1553 - Nggak!|- Sini.
+1554 - Nggak!|- Tunggu. Coba tenang.
+1555 Tenang. Tenang dulu.
+1556 Coba tenang.
+1557 - Tenang.|- Anakku...
+1558 - Dia bawa anakku. Dia bawa anakku!|- Coba tenang...
+1559 Gimana sih, Hülya?
+1560 Aku udah bilang si penipu Erim itu nggak boleh masuk lagi.
+1561 Kamu malah undang dia, sama mamanya juga.
+1562 - Sayang, dengerin dulu.|- Apa lagi yang mesti kudengar?
+1563 - Kamu lupa ulah si brengsek itu?|- Tentu aja nggak. Mana bisa lupa?
+1564 - Makanya aku undang mereka.|- Maksudmu?
+1565 Nanti pas dia lamar kakakku, kamu harus nolak.
+1566 Kalau aku yang nolak, nggak ada yang bakal terima.
+1567 Tapi nggak ada yang berani nolak kamu.
+1568 Tolonglah.
+1569 Demi kebaikan Kakak.
+1570 Kakak nggak boleh terjebak sama Erim.
+1571 Kok baru bilang sekarang?
+1572 Fikret, Mama udah berharap. Kakak juga senang banget.
+1573 Kalau dia bikin ulah di sini, kamu yang pertama
+1574 bisa hadapin dia.
+1575 Tolong. Aku nggak bisa tinggalin Mama dan Kakak.
+1576 Ada apa, Pa?
+1577 Siapa nggak bisa ninggalin siapa?
+1578 Neslihan, aku mau bilang sesuatu. Jangan heboh.
+1579 - Erim sama mamanya datang hari ini.|- Apa?
+1580 Ini nggak ada hubungannya sama kamu. Mereka mau lamar kakakku.
+1581 E-Erim mau lamar Sema? Aku nggak salah dengar?
+1582 Sayangnya, iya.
+1583 Entah gimana awalnya, tapi aku nggak bisa ninggalin Kakak hari ini.
+1584 Aku nggak percaya. Kok kamu bisa seenaknya gini?
+1585 Pa, kok Papa biarin?
+1586 Iya.
+1587 Karena ini urusan keluarga Hülya.
+1588 Papa juga nggak mau Sema salah langkah.
+1589 Nah, Mama datang.
+1590 Mama!
+1591 Nak.
+1592 - Selamat datang.|- Makasih, Nak. Apa kabar?
+1593 Baik, Ma. Mama?
+1594 - Baik, alhamdulillah.|- Mama cantik banget.
+1595 Nggak ngapa-ngapain, kok. Cuma pakai krim.
+1596 Ayo.
+1597 Selamat datang, Bu Nermin.
+1598 - Apa kabar, Pak Fikret?|- Baik, terima kasih. Ibu?
+1599 Baik, terima kasih.
+1600 Terima kasih banyak sudah menerima kami di rumah Anda.
+1601 Ah, tidak apa-apa. Anggap rumah sendiri. Silakan.
+1602 Neslihan.
+1603 Apa kabar, Nak?
+1604 Sehat, Nak?
+1605 Selamat datang.
+1606 - Sarp, sehat?|- Sehat, Tante?
+1607 - Sehat?|- Lihat nanti.
+1608 - Apa kabar?|- Terima kasih.
+1609 - Tante anggun sekali.|- Makasih, Nak.
+1610 Silakan.
+1611 Aduh.
+1612 Ya ampun.
+1613 Nah.
+1614 Kawan sekampung.
+1615 Hei, Kawan.
+1616 Kamu kenapa, Kawan?
+1617 Sema, tunggu, ya? Aku mau ngomong sama Mama.
+1618 Iya.
+1619 - Mama.|- Ya?
+1620 Udah. Ayo.
+1621 Kok kita malah ke rumah ini? Gimana sih, Ma?
+1622 Kan udah Mama bilang, dia maksa. Mama bisa apa?
+1623 Nggak nyangka kita ke rumah Fikret buat lamaran.
+1624 Berkat kamu kita malah muter-muter, Erim. Mama juga nggak nyangka.
+1625 Gimana caranya aku bisa lolos?
+1626 Serahin ke Mama. Nanti Mama urus.
+1627 Erim.
+1628 Semua baik-baik aja?
+1629 Nggak.
+1630 Nggak ada apa-apa, Sema.
+1631 Dia agak tegang. Mau bilang belum biasa, tapi bohong.
+1632 Dia memang tegang tiap ngelakuin ini.
+1633 Ayo.
+1634 Nah.
+1635 Mereka datang.
+1636 - Selamat datang.|- Terima kasih.
+1637 - Selamat datang.|- Terima kasih.
+1638 Fikret.
+1639 - Jadi agak canggung, ya.|- Iya, sayangnya. Mau gimana lagi, Jale?
+1640 Selamat datang.
+1641 - Terima kasih.|- Selamat datang.
+1642 Terima kasih.
+1643 Mama.
+1644 Mama nggak marah, kan?
+1645 Marah.
+1646 Mama memang marah.
+1647 Ya udah, semoga lancar. Insyaallah.
+1648 Selamat datang, Kak.
+1649 Tuan Erim.
+1650 Ternyata susah juga nyingkirin kamu, ya.
+1651 Tapi bersyukurlah ada Hülya.
+1652 Ini demi dia.
+1653 Ih, Fikret.
+1654 Baru masuk, kok disambut begini?
+1655 Silakan.
+1656 Silakan duduk.
+1657 Silakan.
+1658 Sini, Mama.
+1659 Fikret, duduk juga.
+1660 Ayo, Mama, sini.
+1661 Duduk, ya.
+1662 Bagus banget bisa kumpul semua begini. Jujur aja, aku lega.
+1663 Oh, ya?
+1664 Jadi kamu lega?
+1665 Wah.
+1666 Wah, bagus deh.
+1667 Kayaknya Bu Jale lupa bawa cokelat.
+1668 Cokelat?
+1669 Cokelat buat lamaran.
+1670 Bu Jale pasti tahu soal beginian.
+1671 Kan udah pernah. Udah pengalaman.
+1672 Tadi agak buru-buru, Hülya.
+1673 - Maaf, ya.|- Jujur aja, Bu Jale...
+1674 Aku lihat.
+1675 Dan aku tersinggung.
+1676 Dulu pas ngelamar Neslihan, heboh banget.
+1677 Oh iya, Haluk.
+1678 Ada kabar dari Haluk?
+1679 - Dia nggak pernah tanya kabar anaknya?|- Hülya.
+1680 Ada apa, Sayang?
+1681 Kita ngobrol sesama keluarga.
+1682 Kita keluarga besar.
+1683 Erim muter terus, tiap hari ngelamar cewek lain. Kami udah biasa.
+1684 - Hülya, udah.|- Ma, apa sih yang perlu dibikin malu?
+1685 Bu Jale juga udah biasa, kan, Bu?
+1686 Dua keluarga ini selalu ketemu lagi dan lagi. Masyaallah.
+1687 Iya.
+1688 Iya. Luar biasa.
+1689 Misalnya, Hülya, mungkin kamu belum tahu.
+1690 Aku udah lama kenal Fikret.
+1691 Iya, Bu Jale udah cerita. Dulu temenan, ya?
+1692 Bukan, Sayang.
+1693 - Kami pacaran.|- Apa?
+1694 Itu...
+1695 Itu udah lama, Nak. Udah lama banget.
+1696 Oh, ternyata benar.
+1697 Mama ngomong apa, sih?
+1698 Kenapa? Udah bertahun-tahun berlalu.
+1699 Iya, kan, Fikret?
+1700 Papamu cinta pertamaku, Neslihan.
+1701 - Pa!|- Jale.
+1702 Harus bahas itu sekarang?
+1703 Tadi kebetulan nyambung.
+1704 - Jadi keceplosan.|- Andai Bu Jale pilih Fikret, bukan Haluk.
+1705 Setidaknya dia nggak bakal kabur ninggalin Ibu.
+1706 Iya.
+1707 Andai aja.
+1708 Mama.
+1709 Cuma celetukan, Nak.
+1710 Ya udah, cukup bahas itu. Baiklah.
+1711 Kita berkumpul di sini
+1712 untuk bahas langkah Erim dan Sema selanjutnya.
+1713 Mereka udah saling kenal.
+1714 Saling cinta, kan?
+1715 Fikret.
+1716 Ya?
+1717 Kita lagi bahas, kan?
+1718 Ini harus dibahas.
+1719 Erim.
+1720 Mama terpaksa
+1721 melamar dia.
+1722 - Mama ngawur!|- Udah nggak bisa mundur, Nak.
+1723 Mama.
+1724 - Harusnya kamu pikirin sebelum berulah.|- Berbuat apa?
+1725 Maaf.
+1726 - Berbuat apa?|- Ya ampun, yang di rumah Bu Nermin itu.
+1727 Yang begitu-begitu.
+1728 Kak.
+1729 Ya ampun! Kok kita bahas ini?
+1730 - Emang perlu bahas begituan?|- Oke, aku luruskan.
+1731 Kalian udah tahu alasan kami datang.
+1732 Tahu apa?
+1733 Erim, diam.
+1734 Bu Nermin.
+1735 Kami datang
+1736 untuk melamar
+1737 - putri Ibu buat anak kami.|- Apa?
+1738 Ya.
+1739 Gimana, Bu Nermin?
+1740 Baik.
+1741 Kalau anak saya mau, saya setuju.
+1742 Nggak. Nggak ada yang mau. Aku nggak mau!
+1743 - Erim, diam!|- Aku nggak mau diam. Aku nggak mau nikah!
+1744 - Erim, ngomong apa kamu?|- Nah, kan. Aku udah tahu bakal begini.
+1745 - Tuh.|- Bu Jale, dia ngomong apa?
+1746 Kubilang...
+1747 Aku nggak mau nikah.
+1748 Gitu aja.
+1749 - Tapi kamu bilang...|- Bilang apa?
+1750 Aku bilang apa? Nggak pernah bilang mau nikah.
+1751 - Hei!|- Apa?
+1752 - Kamu pikir anakku siapa?|- Udah, Bu Nermin, tenang.
+1753 Sayang. Jale, sebentar. Tunggu, Nak.
+1754 Kemarin kamu telepon dan bilang mau berkunjung, kan?
+1755 Iya, tapi kami rencananya datang buat nolak.
+1756 - Apa katamu?|- Sebentar, Bu Nermin.
+1757 Sebentar, diam dulu. Ada apa ini?
+1758 - Pak Fikret.|- Apa?
+1759 - Pak Fikret.|- Ada apa?
+1760 Itu...
+1761 Ada apa?
+1762 Pak Fikret? Ada wanita yang mau bertemu dengan Anda.
+1763 - Wanita apa?|- Siapa?
+1764 Nisan. Nisan.
+1765 Nisan. Nisan.
+1766 Lihat aku.
+1767 Lihat aku.
