@@ -1,0 +1,416 @@
+0430 Bilang semoga cepat sembuh aja susah?
+0431 Sini.
+0432 Sini dulu.
+0433 Aku bisa mati kalau harus melawan sifatku sendiri, Ceylan.
+0434 Kalau orang nggak nurut sama aku, jangan harap aku bilang cepat sembuh.
+0435 Nggak bakal.
+0436 Bozo.
+0437 Kamu bisa bilang.
+0438 Kamu harus bilang.
+0439 Iya, Sayang.
+0440 Iya.
+0441 Biar aku urus dulu.
+0442 Habis itu aku bilang cepat sembuh.
+0443 Oke.
+0444 Kalau mau urus sesuatu, buruan.
+0445 Aku nggak mau ini berlarut-larut.
+0446 Aku juga nggak mau, Sayang.
+0447 Bakal cepat beres.
+0448 Makasih.
+0449 Semoga kamu masih mau bilang makasih habis aku bertindak.
+0450 Kamu ngomong sesuatu?
+0451 Aku bilang "Sayangku".
+0452 Tiap hari kami kerjain itu gratis. Lo belagu sama siapa, İsmail?
+0453 Gue nggak belagu, Yavuz. Gue masih orang yang sama.
+0454 Sekarang lo salah satu orang terkaya di Turki. Beda sama kemarin, kan, Om?
+0455 Ngitung duit orang lagi. Ada apa sih, Yavuz?
+0456 İsmail ngitung duit dari Bozo, bukan duitnya sendiri.
+0457 Lagi pula jumlahnya nggak habis-habis dihitung.
+0458 Bang İsmail, kalau perlu mesin hitung duit, kami punya.
+0459 Bozo mau kirim duitnya pakai kontainer. Langsung ke lahan.
+0460 Buat apa dihitung?
+0461 Gini aja, İsmail. Duit segitu nggak bisa lo taruh di bank.
+0462 Kebanyakan. Mau taruh di mana pun, siapa yang bisa dipercaya? Makanya,
+0463 kapan pun lo butuh,
+0464 lo bisa ambil duitnya berdrum-drum
+0465 dari sini.
+0466 Yavuz.
+0467 Itu duitnya sendiri.
+0468 Terserah dia mau simpan di mana.
+0469 Kenapa lo yang stres mikirin duit orang?
+0470 Ini bukan duit yang cukup buat bangun apartemen, Om.
+0471 Duitnya segede gedung apartemen.
+0472 Duit lo juga bukan. Udah, jangan dibahas.
+0473 Susah amat mau bantu orang.
+0474 Yavuz.
+0475 Salah satu pulau buat lo.
+0476 Jatah yang lihat dan dengar.
+0477 Lo nggak perlu kasih apa-apa.
+0478 Makasih banyak.
+0479 Efraim.
+0480 Pas Bozo keluar, gue pikir Merdan habis. Kok bisa dimaafin?
+0481 Namanya juga Bozo. Susah ditebak.
+0482 Kata orang di wilayah, Derman bilang Don Çiçi turun tangan.
+0483 Habis ini bakal diungkit terus.
+0484 "Kalian utang nyawa. Gue yang selamatin kalian."
+0485 Mampus mereka.
+0486 Ngapain kerja sama si Hamburglu?
+0487 Hülya.
+0488 Semalaman aku cemas setengah mati. Susah amat bilang kamu baik-baik aja?
+0489 Aku juga hampir mati, Hülya.
+0490 Malah,
+0491 mikirin cara cerita ke kamu lebih berat dari mati.
+0492 - Sini, duduk. Cerita.|- Nggak.
+0493 Aku nggak mau cerita.
+0494 Bozo mau ketemu kamu.
+0495 Bozo?
+0496 Ngapain Bozo mau ketemu aku?
+0497 Entah.
+0498 Karena semuanya udah ketahuan,
+0499 dia suruh aku bawa kamu.
+0500 Aku tunggu di mobil.
+0501 Kata Merdan apa?
+0502 Bozo mau ketemu aku.
+0503 Mau bahas apa sama kamu?
+0504 Entah, Bang.
+0505 Suruh Merdan ke sini.
+0506 Biar dia jelasin semuanya baik-baik.
+0507 Dia nggak mau ketemu Abang.
+0508 Kak.
+0509 Aku pergi.
+0510 Apa pun yang dia bilang, jangan jawab iya.
+0511 Jangan jawab nggak juga.
+0512 Dengerin aja.
+0513 Iya, Kak.
+0514 Oke.
+0515 Kenapa Kakak biarin dia pergi?
+0516 Kalau mau ngomong, suruh Bozo datang ke sini,
+0517 kalau berani.
+0518 Sekarang kamu udah bukan lawan yang berat.
+0519 Jangan asal ngomong, Sezai.
+0520 Apa kataku tadi?
+0521 Jangan ikut campur urusanku.
+0522 Kamu bahayain adik sendiri.
+0523 Pas kamu begitu, boleh?
+0524 Bekir.
+0525 Ke rumah.
+0526 Kita perlu bicara.
+0527 - Ma.|- Ya, Bozo?
+0528 Telepon Şadiye.
+0529 Kasih kabar baiknya.
+0530 Suaminya mau mati? Kabar baik apa?
+0531 Suaminya bakal kubur kita semua.
+0532 Soal putrinya itu.
+0533 Tolong jangan kejam sama Paşa-ku.
+0534 - Dia masih terbaring sakit.|- Iya, dia sakit.
+0535 Udah jelas cara bikin dia sembuh.
+0536 Dia nggak bakal bahagia sama Çiğdem.
+0537 Ma, bahagia itu apa sih?
+0538 Mending mati merana daripada ditembak.
+0539 Kalau Şadiye tahu, kita udah nggak bisa mundur.
+0540 Kita sama-sama kenal Paşa. Dia bakal terus nyebut Pınar
+0541 - sampai celaka sendiri.|- Pınar biar aku urus.
+0542 Caranya?
+0543 Aku bilang Pınar agen yang mau nyusup ke kelompok kita.
+0544 Paşa bakal jauhi dia.
+0545 Itu beneran?
+0546 Sebagian.
+0547 Aku aja nggak ngerti. Gimana Paşa bisa ngerti?
+0548 Dia ngerti kok, Ma.
+0549 Tinggal pakai kata "agen" atau "cepu", dia langsung paham.
+0550 Paşa, kamu perlu ritual tuang timah.
+0551 Aku baru kena peluru timah, Yıldız. Malah mau dituangin.
+0552 Kata Tante, kamu kena begini karena nggak percaya perlindungan.
+0553 Lihat Bang Bozo. Dia pernah kenapa-kenapa?
+0554 Dari sisi kamu, dia baik-baik aja.
+0555 Adiknya kena tembak.
+0556 Menurutmu Abang nggak lebih rela dia yang ditembak?
+0557 Benar, Sultan. Tapi dia bisa tahu sebelumnya. Itu maksudku.
+0558 Semua orang bakal mati, Yıldız.
+0559 Santai aja.
+0560 Nah.
+0561 Ma, udah bicara sama Abang?
+0562 - Udah, Paşa.|- Katanya apa?
+0563 Kapan aku diampuni?
+0564 Jangan terlalu berharap.
+0565 Sekarang hukumannya masih seumur hidup,
+0566 tapi jangan putus harapan pada Allah.
+0567 - Yıldız, ayo pergi, Nak.|- Ke mana, Tante? Kita baru sampai.
+0568 Ada urusan.
+0569 - Urusan apa?|- Biar dia istirahat dulu.
+0570 Iya.
+0571 - Cepat sembuh. Nanti kami mampir.|- Makasih, Yıldız.
+0572 - Sultan.|- Ya, Ma?
+0573 Ikut Ma sebentar, Nak.
+0574 Jaga diri, ya.
+0575 Tunanganmu mana?
+0576 Ke peternakan. Kenapa?
+0577 Yah, masa?
+0578 Sayang sekali.
+0579 - Siapa yang kasihan?|- Paşa-ku.
+0580 Cuma tunanganmu yang bisa bujuk Bozo. Tapi dia nggak ada.
+0581 - Aku udah lepas tangan.|- Ada apa, Tante?
+0582 Bozo mau tunangkan Çiğdem sama Paşa.
+0583 Tunangan apa? Paşa masih begini.
+0584 Udah kucoba, tapi dia nggak bisa dibujuk.
+0585 - Aku nggak mau ikut urusan ini, Tante.|- Yıldız.
+0586 Ikut aku ke mana pun aku suruh.
+0587 Telepon Ayşen. Suruh bilang ke Şadiye kita lagi ke sana. Anak manis.
+0588 Oh, Sayang.
+0589 - Nanti aku telepon, ya.|- Iya, Nak.
+0590 Damla.
+0591 Bawain mantel kami, ya.
+0592 - Nanti saling kabari.|- Iya.
+0593 Makasih, Nak.
+0594 Tante Şadiye, Yıldız baru telepon. Dia lagi ke sini sama Kak Gülsüm.
+0595 Bagus.
+0596 Biar mereka datang.
+0597 Biar aku bicara terus terang sama dia
+0598 biar dia tunjukkan kubunya.
+0599 Ma.
+0600 Dari 20 tahun lalu dia udah pilih kubu. Mana mungkin tiba-tiba pilih kita?
+0601 Asal dia nggak belain Pınar atau Melek, udah cukup.
+0602 Kata Ferhat,
+0603 Bang Bozo mau balikin Pınar ke kepolisian. Urusan itu udah beres.
+0604 Soal Melek, tenang aja. Haydar Ali nggak bakal izinin itu.
+0605 Itu kata Ferhat? Emang dia tahu apa soal begini?
+0606 Sultan aja lepas. Sekarang malah sok nebak.
+0607 Entah, mungkin biar aku tenang.
+0608 Aku kenal Bozo.
+0609 Dia misahin orang buat menghukum,
+0610 atau nikahin mereka buat menghukum.
+0611 Ih, Ma, kok gitu?
+0612 Jadi aku ini hukumannya?
+0613 Çiğdem.
+0614 Anak manisku.
+0615 Kamu itu hadiah buat Paşa.
+0616 - Maksudku Merdan dan... Siapa namanya?|- Hülya.
+0617 Maksudku Hülya.
+0618 Mereka bakal dipisahin.
+0619 Silakan, Om.
+0620 Masuk.
+0621 Merdan, udah cerita ke Bu Hülya soal obrolan kita?
+0622 Belum, Bozo.
+0623 Gue pikir
+0624 lo sendiri yang bakal jelasin semuanya.
+0625 Kayaknya Bu Hülya udah tahu detailnya.
+0626 Soal pengkhianatan.
+0627 Tapi kayaknya dia belum tahu gimana lo bisa selamat.
+0628 Pak Bozo, banyak yang salah. Saya juga nggak mau begini.
+0629 Saya dan kakak saya sama-sama keberatan.
+0630 Tapi jaringan abang saya bikin kami semua terpojok.
+0631 Saya nggak peduli jaringan abang Anda.
+0632 Susah banget ya
+0633 datang ke saya
+0634 dan bilang kalian saling cinta
+0635 dan nggak mau ikut permainan ini?
+0636 Anda benar.
+0637 Kami bisa bilang begitu,
+0638 tapi kami takut ambil risiko.
+0639 Kami kira Anda nggak akan mau mengerti.
+0640 Ya udahlah.
+0641 Udah kejadian.
+0642 Merdan saya maafkan.
+0643 Ada syaratnya.
+0644 Saya bisa maafkan Anda sekeluarga, Bu Hülya.
+0645 Asal Anda terima syarat saya.
+0646 Hülya.
+0647 Gara-gara abangmu, aku dituduh khianat.
+0648 Dan
+0649 tuduhannya memang berdasar.
+0650 Aku minta ampun ke Bozo.
+0651 Aku janji nggak akan khianati keluargaku lagi.
+0652 Sebagai gantinya,
+0653 apa pun yang dia minta,
+0654 aku siap terima.
+0655 Katanya dia mau sampaikan syaratnya di depan kita berdua.
+0656 Apa syarat Anda?
+0657 Bu Hülya.
+0658 Ada cinta yang
+0659 mendekatkan orang.
+0660 Orang-orang jadi ikut saling sayang.
+0661 Tapi ada juga cinta
+0662 yang menumbuhkan benci
+0663 dan memecah belah.
+0664 Cinta kalian
+0665 termasuk jenis kedua.
+0666 Cinta semacam itu nggak saya hargai.
+0667 Jadi hubungan kalian berakhir.
+0668 Kalian putus.
+0669 Udah selesai.
+0670 Begitu?
+0671 Begitu, Merdan?
+0672 Iya.
+0673 - Permisi.|- Belum selesai.
+0674 Saya belum selesai bicara.
+0675 Itu syarat pengampunan buat Merdan.
+0676 Soal Anda dan keluarga Anda, Bu Hülya,
+0677 si gurita yang Anda panggil abang
+0678 harus cabut dari Istanbul sekarang.
+0679 Kalau nggak, saya hancurkan dia sampai habis.
+0680 Di depan mata Anda dan kakak Anda.
+0681 Saya nggak minta jawaban.
+0682 Kalau nggak ada kabar dia pergi,
+0683 saya datangi Anda.
+0684 Daripada mati,
+0685 dia lebih milih putus sama saya.
+0686 Anda nyelamatin saya dari dia.
+0687 Terima kasih.
+0688 Sama-sama.
+0689 Soal keluarga saya,
+0690 akan saya sampaikan.
+0691 Nanti Anda tahu sendiri jawabannya.
+0692 Pasti.
+0693 Jaket saya.
+0694 Kita manusia.
+0695 Semua bisa salah.
+0696 Semua bisa jatuh cinta sama orang yang salah.
+0697 Yang bikin kita manusia
+0698 itu berani memperbaiki kesalahan.
+0699 Lo kehilangan pacar.
+0700 Lo dapat gue.
+0701 Berat banget, Bozo.
+0702 Rasanya
+0703 sakit banget.
+0704 Merdan.
+0705 Selamat datang di dunia manusia, Merdan.
+0706 - Bozo bilang apa, Ma Gülsüm?|- Suruh lihat cincin. Mau apa lagi?
+0707 - Lihat atau beli? Itu yang kutanya.|- Derdo.
+0708 Udah beres.
+0709 Kenapa dibahas terus?
+0710 Entahlah, gimana mau begini?
+0711 Masa tanpa lamaran, Rıfat?
+0712 Dia udah utus Gülo buat melamar.
+0713 Ya kuserahkan Çiğdem.
+0714 Çido, Nak,
+0715 sana pilih
+0716 berlian yang gede.
+0717 Jangan kayak zaitun Mardin,
+0718 - yang kecil dan pecah.|- Maksud Papa, Gemlik?
+0719 Apa urusan kalian?
+0720 Kita beli yang Çiğdem suka.
+0721 Kamu udah punya pilihan, kan, Nak?
+0722 Ada, tapi...
+0723 - Aku nggak mau begini.|- Maunya gimana, Çiğdem?
+0724 Aku nggak mau semuanya diputusin gitu aja, Yıldız.
+0725 Paşa harus lamar aku sendiri, misalnya.
+0726 Çiğdem.
+0727 Jangan banyak tuntutan, Nak.
+0728 Ayo kita beli yang kamu suka.
+0729 Paşa pasti bilang sesuatu waktu kasih cincinnya.
+0730 Ya udah, ayo berangkat, Nak.
+0731 Selamat, Om.
+0732 Akhirnya tercapai.
+0733 Semua akhirnya bakal nurut.
+0734 Cepat atau lambat.
+0735 - Suruh İsmail ke sini.|- Ada apa sama İsmail, Pa?
+0736 Katanya mau bangun sesuatu.
+0737 Aku mau bahas itu.
+0738 Om.
+0739 Mending Om jauhi dulu anak buah Bozo.
+0740 Anak buah Bozo, katanya.
+0741 Semua orang yang sama dia itu anak buahku.
+0742 Paham?
+0743 Kecuali Haydar Ali, mungkin. Ya, Pa?
+0744 Sekali ini aja jangan rusak suasana,
+0745 dasar gila!
+0746 Semoga mata merahmu bukan karena nangis di depan Bozo.
+0747 Merdan putusin aku cuma karena disuruh Bozo.
+0748 Kata Merdan apa?
+0749 Dia nggak bisa ngomong.
+0750 Bozo bilang, "Kalian putus."
+0751 Dia jawab, "Terserah Bozo."
+0752 Gitu.
+0753 Dia cuma mau kuasa.
+0754 Kubilang dia nggak cinta kamu. Kamu nggak percaya.
+0755 Sekarang udah lihat sendiri?
+0756 Jadi Abang sama sekali nggak salah?
+0757 Aku salah pilih, tapi Abang yang nyeret dia ke kejahatan, kan?
+0758 Cukup!
+0759 Duduk.
+0760 Bozo bilang apa lagi?
+0761 Katanya, "Kalau abangmu nggak angkat kaki,
+0762 aku yang datang
+0763 dan habisi dia di depan kalian."
+0764 Biar dia datang.
+0765 Biar kusiapkan kejutan manis.
+0766 - Lihat siapa yang mampus.|- Jangan asal ngomong, Sezai.
+0767 Selama ini aku nggak pernah kasar sama kamu.
+0768 Jangan sampai aku buka mulut.
+0769 Kak.
+0770 Aku nggak bakal apa-apain Bozo.
+0771 Aku lagi nunggu kabar.
+0772 Kalau kabarnya sesuai harapanku,
+0773 Bozo bakal tembak kepalanya sendiri.
+0774 Sambil nunggu kabar, siap-siap.
+0775 Kamu balik ke Hamburg.
+0776 Maksudnya?
+0777 - Aku harus nurut kayak Merdan?|- Kamu harus nurut sama aku, Sezai.
+0778 Kalau nggak, Bozo datang dan tepati ancamannya.
+0779 Kamu tahu pembantaian di rumah Zafer, kan?
+0780 Hah?
+0781 Baik.
+0782 Sebelum sampai bandara, kabarnya pasti datang.
+0783 Kalian bisa pindah dulu? Biar aku nggak khawatir.
+0784 Nggak usah pikirin kami, Dik.
+0785 Pakai buat urusanmu.
+0786 Pikiranku sendiri
+0787 cukup buat kita semua.
+0788 Tenang aja.
+0789 Begitu Bozo habis,
+0790 Merdan bakal lari balik ke kamu.
+0791 Dia bakal balik.
+0792 Cowok yang ninggalin aku karena kata orang
+0793 bakal kubikin merana.
+0794 Siapin pesawat. Aku ke Hamburg.
+0795 Gue udah manfaatin info soal Merdan dan Hülya.
+0796 Kubu Hamburglu lagi panik.
+0797 Jujur, gue kira Bozo nggak bakal maafin Merdan dan Ferhat.
+0798 Tapi dia benar.
+0799 Kata lo Sezai orang intel Jerman.
+0800 Apa reaksi mereka soal langkah Bozo?
+0801 Mereka bakal bereaksi soal lo. Gue juga penasaran reaksi macam apa.
+0802 Jujur aja.
+0803 Apa urusan gue?
+0804 Sejak lo todong pistol ke kepala Hamburglu,
+0805 lo jadi sasaran mereka.
+0806 Jadi sekarang gue diincar mereka?
+0807 Mereka tahu lo bukan orang biasa.
+0808 Mustahil mereka tahu hubungan lo sama kami.
+0809 Dari sini nggak bakal bocor.
+0810 Halo, Haydar Ali.
+0811 Halo.
+0812 Aku baru dapat info penting.
+0813 Tim memantau semua surel dan percakapan Sezai.
+0814 Mereka tangkap kontaknya dengan intel Jerman.
+0815 Mereka ngorek masa lalu Haydar Ali.
+0816 Mereka bilang ke Sezai punya dokumen dan akan mengirimkannya.
+0817 Dokumen apa?
+0818 Haydar Ali, kami udah hapus seluruh jejak masa lalumu.
+0819 Terutama jejak yang berkaitan dengan Ceylan.
+0820 Tapi kita hidup di zaman digital.
+0821 Di Eropa, semua restoran dan kafe punya kamera pengawas.
+0822 Jalanan direkam 24 jam.
+0823 Kami nggak tahu apa yang mereka punya.
+0824 Tapi kalau sampai ke tangan Sezai,
+0825 semua berantakan dan kamu harus mundur.
+0826 Maksudnya gue harus mundur?
+0827 Apa maksudmu, Aslı?
+0828 Gimana gue bisa mundur kalau Ceylan masih di sana? Bozo gimana?
+0829 Peluk dia dan bilang Sayangku?
+0830 Sezai di mana sekarang, Aslı?
+0831 Baru keluar rumah.
+0832 Tim terkait sedang membuntuti.
+0833 Dia menuju bandara.
+0834 Ada beberapa jet disiapkan. Belum tahu dia ke mana dan mana yang berangkat.
+0835 Jadi dia setuju pergi?
+0836 - Jelas dia mau bikin geger dulu.|- Udah gue bilang.
+0837 Udah gue bilang suatu hari ini bakal ketahuan.
+0838 Haydar Ali, temui adik lo.
+0839 Kalau ada masalah, Aslı hubungi lo.
+0840 Lo dan adik lo kami bawa ke tempat aman.
+0841 Gue dibawa ke tempat aman? Terus Ceylan gimana?
+0842 - Dia ada di tangan Bozo!|- Haydar Ali, prioritas kami itu lo.
+0843 Prioritas gue orang yang gue sayang.
+0844 Haydar Ali.
+0845 Haydar Ali!
