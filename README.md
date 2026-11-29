@@ -7,7 +7,7 @@ Son durum, krediler ve bilinen sorunlar: `DURUM.md`.
 ## Akış
 
 1. **Bölümü hazırla** (`bolum.yml`): Geçmiş bölümlerin YouTube'a yüklendiği saatlerde 5 dakikada bir, sonra seyrekleşerek YouTube'a bakar (saatler `bolum.yml`'in başında). Yeni bölüm varsa videoyu indirir, Scribe ile Türkçe metni çıkarır, çeviri girdisini `bolumler/<dizi>/SxxEyy/` altına koyar.
-2. **Çeviri:** Proje sohbetine "<dizi> <N>. bölümü çevir" yazılır; yeni bir Claude thread'i `ceviri/YONTEM.md`'ye göre çevirir ve aynı klasöre `ceviri.txt` ile `ozet.md` koyar. Çeviri kuralları her bölümde Drive'daki "Çeviri Talimatı.md"den (`talimat.md`) gelir.
+2. **Çeviri:** İsmail ChatGPT Codex'e standart prompt'u verir (`ceviri/CODEX_AKIS.md`): Codex hazırlığı `istek/<dizi>.txt` ile başlatır (`0 - Bölüm isteği`), çevirir, tek tur kontrol eder ve `bolumler/<dizi>/<SxxEyy>/codex/` altına push eder. Sonra proje sohbetine "<dizi> <N>. bölümünü Opus ile kontrol et" yazılır; Claude thread'i bir tur Opus kontrolü yapıp `ceviri.txt` ve `ozet.md`'yi push eder. Yedek yol: proje sohbetine "<dizi> <N>. bölümü çevir" yazılır; yeni bir Claude thread'i `ceviri/YONTEM.md`'ye göre çevirir ve aynı klasöre `ceviri.txt` ile `ozet.md` koyar. Çeviri kuralları her bölümde Drive'daki "Çeviri Talimatı.md"den (`talimat.md`) gelir.
 3. **Yak ve gönder** (`yak.yml`): Çeviri gelince kendiliğinden başlar, SRT'yi Türkçe zamanlarla kurar. Video 12 parçaya bölünür ve 12 makinede aynı anda yakılır. Parçalar birleştirilip Telegram'a gönderilir.
 
 Altyazı üretimi, video kalite ayarları ve varsayılan yazı stili Drive'daki `sistem/pipeline.py`'den gelir. Drive'da kod değişirse burası da otomatik olarak yenisini kullanır.

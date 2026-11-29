@@ -1,5 +1,7 @@
 # Çeviri rutini: Türkçe -> Endonezce altyazı
 
+> **Ana yol (29 Kasım 2026):** Çeviriyi İsmail'in ChatGPT Codex oturumu yapar (`ceviri/CODEX_AKIS.md`: hazırlık isteği, çeviri, tek tur kendi kontrolü, `bolumler/<dizi>/<SxxEyy>/codex/` altına push). Bu projedeki Claude thread'i sadece **"<dizi> <N>. bölümünü Opus ile kontrol et"** isteğinde çalışır: 0. adımdaki çevirmen sorusunu SORMAZ (çevirmen Codex), doğrudan "1B. Codex yolu"nun "bitti gelince" kısmından başlar (Codex'in `codex ceviri` commit'i main'de olmalı, yoksa İsmail'e söyle, kendin çevirme), sonra 2. adım (tek tur Opus medium), 3. ve 4. adım. Opus/Sonnet çevirisi sadece İsmail açıkça isterse.
+
 GitHub hazırlık işi her yeni bölüm için `bolumler/<dizi>/SxxEyy/` altına `ceviri_girdi.txt` (numaralı Türkçe satırlar), `tr_cues.json` (zamanlar), `kaynak.json` ve `talimat.md` (Drive'daki "Çeviri Talimatı.md" kopyası) koyar. Rutinin işi aynı klasöre `ceviri.txt` ve `ozet.md` koymak. Push yakmayı ve Telegram'ı kendiliğinden başlatır.
 
 ## Token kuralları (10 Kasım 2026)

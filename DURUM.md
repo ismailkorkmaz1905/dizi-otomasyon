@@ -12,6 +12,8 @@ Yeni bir Claude oturumu buradan devam edecekse önce bunu, sonra `ceviri/YONTEM.
 
 ## Bölüm nasıl başlatılır
 
+**Ana yol (29 Kasım 2026'dan beri): Codex çevirir, Claude Opus ile tek tur kontrol eder.** İsmail ChatGPT Codex'te repo `dizi-otomasyon`, GPT-6.2 Sol, High ile yeni task açıp standart prompt'u yapıştırır (`ceviri/CODEX_AKIS.md`; Codex `istek/<dizi>.txt` push ederek hazırlığı başlatır, çevirir, tek tur kontrol eder, `bolumler/<dizi>/<SxxEyy>/codex/` altına push eder). Sonra bu projede "<dizi> <N>. bölümünü Opus ile kontrol et" yazılır; yeni thread Opus medium ile bir tur kontrol eder, `ceviri.txt` + `ozet.md` push eder, yakma kendiliğinden başlar. Neden: BH E09 testinde Sol'un tek tur kontrolü Opus'un 30 düzeltmesinin sadece 9'unu yakaladı (ters çeviri, STT duyuş hatası kaçtı). Aşağıdaki elle yol yedektir.
+
 1. Actions > "1 - Bölüm hazırla" > Run workflow: `is = hazirla`, `dizi = ...`, `bolum` = numara (ör. `6`) ya da boş (sıradaki).
    - Bölüm YouTube'da yoksa iş "Yeni bolum yok" deyip biter, kredi harcamaz.
    - `bolum = bekle`: ~100 dk boyunca 5 dk'da bir bakar.
