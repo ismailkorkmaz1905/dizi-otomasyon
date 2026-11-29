@@ -3,7 +3,9 @@
   python3 arac.py birlestir <is klasoru>
   python3 arac.py uygula <is klasoru> <duzeltme dosyasi>
   python3 arac.py codex <bolumler/dizi/SxxEyy>   (ChatGPT Codex cevirmen yolu: parcalar ve CODEX.md repoya)
-  python3 arac.py teslim <bolumler/dizi/SxxEyy> <is klasoru>   (Codex tam akis: ceviri.txt + ozet.md commit ve main'e push)"""
+  python3 arac.py teslim <bolumler/dizi/SxxEyy> <is klasoru>   (Codex tam akis: ceviri.txt + ozet.md commit ve main'e push)
+  python3 arac.py parcala <is klasoru>   (ceviri_tum.txt'yi parca_k.txt dosyalarina geri boler)
+  python3 arac.py codex_teslim <bolumler/dizi/SxxEyy> <is klasoru>   (Codex, Claude kontrollu mod: parcalar + rapor bolum/codex/ altina, main'e push; yakmayi baslatmaz)"""
 import json, re, shutil, subprocess, sys
 from pathlib import Path
 
@@ -147,6 +149,34 @@ def teslim(bolum: Path, d: Path):
     sys.exit(r.returncode)
 
 
+def parcala(d: Path):
+    cev, parcalar = oku(d / 'ceviri_tum.txt'), json.loads((d / 'parcalar.json').read_text())
+    for k, (a, b) in enumerate(parcalar, 1):
+        (d / f'parca_{k}.txt').write_text(''.join(f'{n:04d} {cev[n]}\n' for n in range(a, b + 1)), encoding='utf-8')
+        check(d, f'parca_{k}.txt', a, b)
+
+
+def codex_teslim(bolum: Path, d: Path):
+    """Claude kontrollu mod: ceviri.txt YOK (yakma baslamaz). Parcalar, rapor ve girdiler <bolum>/codex/ altina gider;
+    Claude thread'i 'codex ceviri' commit'ini bulup Opus kontrolunu yapar."""
+    if (bolum / 'ceviri.txt').exists():
+        raise SystemExit('ceviri.txt zaten var, durdum.')
+    if not (d / 'codex_rapor.md').exists():
+        raise SystemExit(f'{d}/codex_rapor.md yok.')
+    parcala(d)
+    hedef = bolum / 'codex'
+    hedef.mkdir(exist_ok=True)
+    for f in list(d.glob('parca_*.txt')) + [d / x for x in ('parcalar.json', 'codex_rapor.md', 'ceviri_girdi.txt', 'talimat.md', 'onceki_ozet.md', 'check.py') if (d / x).exists()]:
+        shutil.copyfile(f, hedef / f.name)
+    subprocess.run(['git', 'add', str(hedef)], check=True)
+    ad = {'muhtemel_ask': 'Muhtemel Ask', 'yeralti': 'Yeralti', 'baskalarinin_hayati': 'Baskalarinin Hayati'}.get(bolum.parent.name, bolum.parent.name)
+    subprocess.run(['git', 'commit', '-q', '-m', f'{ad} {bolum.name} - codex ceviri'], check=True)
+    subprocess.run(['git', 'pull', '-q', '--rebase', 'origin', 'main'], check=True)
+    r = subprocess.run(['git', 'push', 'origin', 'HEAD:main'])
+    print('codex ceviri push edildi.' if r.returncode == 0 else 'PUSH BASARISIZ, Ismail\'e soyle.')
+    sys.exit(r.returncode)
+
+
 if __name__ == '__main__':
     is_, *a = sys.argv[1:]
     if is_ == 'bol':
@@ -155,6 +185,10 @@ if __name__ == '__main__':
         birlestir(Path(a[0]))
     elif is_ == 'codex':
         codex(Path(a[0]))
+    elif is_ == 'parcala':
+        parcala(Path(a[0]))
+    elif is_ == 'codex_teslim':
+        codex_teslim(Path(a[0]), Path(a[1]))
     elif is_ == 'teslim':
         teslim(Path(a[0]), Path(a[1]))
     elif is_ == 'uygula':

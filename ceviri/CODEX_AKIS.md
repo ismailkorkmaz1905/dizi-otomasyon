@@ -1,6 +1,6 @@
-# Codex tam akış: yeni bölümü baştan sona çevir ve teslim et
+# Codex akışı: yeni bölümü hazırlat, çevir, tek tur kontrol et, teslim et
 
-Bu dosyayı okuyan Codex (GPT-6.2 Sol, High): Türkçe dizi altyazısını Endonezceye çevirip repoya teslim edeceksin. Claude yok; çeviriyi, iki kontrol turunu ve teslimi sen yapıyorsun. Çeviriyi SEN yaparsın, satır satır, kendi dil bilginle. Çeviri için script, sözlük, kütüphane ya da dış servis KULLANMA. Python sadece `ceviri/arac.py` ve `ceviri/check.py` için. Bütün komutlar repo kökünden çalışır. Cevapların Türkçe, Türkçe harflerle.
+Bu dosyayı okuyan Codex (GPT-6.2 Sol, High): Türkçe dizi altyazısını Endonezceye çevirip repoya teslim edeceksin. Sen çeviriyi ve **tek tur** kendi kontrolünü yaparsın; sonra İsmail Claude'dan Opus ile bir tur kontrol ister ve Claude bölümü yaktırır. Bu yüzden sen `ceviri.txt` koymazsın, yakmayı başlatmazsın. Çeviriyi SEN yaparsın, satır satır, kendi dil bilginle. Çeviri için script, sözlük, kütüphane ya da dış servis KULLANMA. Python sadece `ceviri/arac.py` ve `ceviri/check.py` için. Bütün komutlar repo kökünden çalışır. Cevapların Türkçe, Türkçe harflerle.
 
 İsmail'in mesajında iki bilgi var: **Dizi** (`muhtemel_ask`, `baskalarinin_hayati`, `yeralti`) ve **Bölüm** (`sıradaki`, bir sayı ya da `bekle`). Aşağıda `<dizi>` ve `<SxxEyy>` bunlardır.
 
@@ -18,7 +18,8 @@ Bu dosyayı okuyan Codex (GPT-6.2 Sol, High): Türkçe dizi altyazısını Endon
 
 `git pull origin main`. Sonra `bolumler/<dizi>/` altında **`ceviri_girdi.txt` olup `ceviri.txt` olmayan** klasör ara (bekleyen bölüm).
 
-- **Bekleyen bölüm var:** adım 2'ye geç. (İsmail bir bölüm numarası verdiyse ve bekleyen bölüm başka numaralıysa dur, İsmail'e söyle.)
+- **Bekleyen bölümde `codex/` klasörü ve `codex_rapor.md` zaten var:** çeviri teslim edilmiş, Opus kontrolü bekliyor. Hiçbir şey yapma, İsmail'e "bu bölümü zaten çevirdim, Claude'dan Opus kontrolü iste" de.
+- **Bekleyen bölüm var (codex/ yok):** adım 2'ye geç. (İsmail bir bölüm numarası verdiyse ve bekleyen bölüm başka numaralıysa dur, İsmail'e söyle.)
 - **Bekleyen bölüm yok:** adım 1'e geç.
 - **`ceviri.txt` zaten var (teslim edilmiş) ve girdi yok:** hiçbir şey yapma, "bu bölüm zaten teslim edilmiş" de.
 
@@ -58,41 +59,38 @@ python3 W/arac.py birlestir W
 ```
 `ceviri_tum.txt` (birleşik, doğrulanmış çeviri) ve `yan_yana.txt` (her satır: `NNNN [süre|sınır] Türkçe => Endonezce`) oluşur.
 
-## 4. İki tur kontrol (ikisi de zorunlu, üçüncü tur yok)
+## 4. Tek tur kontrol
 
-Kontrol, çevirinin kendi çıktısını ezberden değil, `yan_yana.txt`'yi baştan sona okuyarak yapılır. Bütün çeviriyi yeniden YAZMA; sadece değiştirdiğin satırları `NNNN yeni metin` (satırın tamamı) biçiminde `W/duzeltme_1.txt`'ye yaz, sonra:
-```
-python3 W/arac.py uygula W W/duzeltme_1.txt
-```
-`DEGISEN n satir` çıkınca `ceviri_tum.txt` ve `yan_yana.txt` güncellenir. Hata verirse duzeltme dosyasını onar, tekrar çalıştır.
+Bütün çeviriyi yeniden YAZMA; sadece değiştirdiğin satırları `NNNN yeni metin` (satırın tamamı) biçiminde `W/duzeltme_1.txt`'ye yaz, sonra `python3 W/arac.py uygula W W/duzeltme_1.txt`. `DEGISEN n satir` çıkınca `ceviri_tum.txt` ve `yan_yana.txt` güncellenir. Hata verirse duzeltme dosyasını onar, tekrar çalıştır.
 
-**1. tur: anlam ve doğruluk.** `W/yan_yana.txt`'yi baştan sona ~300'er satır okuyarak bitir (satır atlama). Bak: anlam hataları, atlanmış ya da fazladan eklenmiş söz, yanlış kişi/yön/zaman, `(?)` ve `[kelime?]` işaretli satırlar ve notlarındaki "emin değilim" satırları (kaynağa dön, bağlama bak), isim yazımları ve talimattaki karıştırılan isimler, şarkı sözü satırları, parça sınırlarında (`parcalar.json`) kopukluk ya da tekrar. `W/duzeltme_1.txt` yaz, `uygula`.
+`W/yan_yana.txt`'yi (her satır: `NNNN [süre|sınır] Türkçe => Endonezce`) baştan sona ~300'er satır okuyarak bitir, satır atlama. Çevirmen değil okuyucu ol: Endonezyalı biri bu satırı TV'de görse doğal bulur mu? Geçmiş bölümlerde en çok şunlar kaçtı, özellikle bunlara bak:
+- **Ters ya da yanlış kişiye bağlanmış cümle:** kim kime ne yapıyor, "beni" mi "onu" mu. Kaynağı ve komşu satırları oku.
+- **Ses tanıma duyuş hataları:** anlamsız ya da bağlama uymayan özel isim, marka, dizi/film adı (ör. "Hülya in Paris" yerine "Emily in Paris"), isim yerine duyulan sözcük. Bağlama uyan benzer sesli Türkçeyi düşün.
+- **Hitap tutarlılığı:** önce `onceki_ozet.md` ve `talimat.md`'deki hitap tablosuna bak. Sonra komut çalıştır: `grep -nE "Ma[ ,.?!]|Nak|Mama|Dek|gue|Gue|saya|Saya|Anda" W/ceviri_tum.txt` ve her çift için aynı hitabın her yerde tutarlı olduğunu doğrula (ör. biri `Ma`, biri `Mama` yazılmışsa birleştir; bir konuşmacının raporunda "X, Y'ye `Dek` der" yazdıysan o satırlarda `Dek` olmalı). `gue/lo` ile `aku/kamu`, `saya/Anda` karışmasın.
+- Aynı Türkçe sözün farklı yerlerde tutarsız çevrilmesi, talimattaki "yalancı eşdeğerler" tablosu, kelimesi kelimesine çeviri, kitap dili.
+- `(?)` ve `[kelime?]` işaretli satırlar ve notlarındaki "emin değilim" satırları: kaynağa dön.
 
-**2. tur: doğallık ve tutarlılık, taze okuma.** Güncel `yan_yana.txt`'yi baştan bir kez daha oku, bu sefer çeviri değil okuyucu olarak: Endonezyalı biri bu satırı TV'de görse doğal bulur mu? Bak: hitap tutarlılığı (aynı iki kişi her yerde aynı hitap: önce `onceki_ozet.md` ve `talimat.md`'deki hitap tablosuna, sonra `grep` ile `aku|kamu|gue|lo|saya|Anda|Bapak|Ibu` geçen satırlara bak), aynı Türkçe sözün farklı yerlerde tutarsız çevrilmesi, talimattaki "yalancı eşdeğerler" tablosu, kitap dili, kelimesi kelimesine çeviri. `|` eksikliği hata değil, sadece bunun için satır değiştirme. `W/duzeltme_2.txt` yaz, `uygula`.
+**Gereksiz değiştirme.** Doğal ve doğru satırı sırf farklı yazmak için değiştirme (ör. "Tentu" -> "Boleh", "Enyah" -> "Pergi"). Değişen satır sayısı genelde bölümün %2-5'i olur; %10'u geçiyorsa fazla değiştiriyorsun. `|` eksikliği hata değil.
 
-Sayıları not et: 1. tur ve 2. tur kaç satır değişti. Üçüncü tur yapma.
+Kontrol bitince `python3 W/arac.py parcala W` komutu düzeltilmiş çeviriyi `parca_k.txt` dosyalarına geri yazar ve her parçayı doğrular. İkinci tur yapma (Claude Opus ile ayrıca kontrol edecek).
 
-## 5. Özet
+## 5. Rapor
 
-Bölüm klasörüne `bolumler/<dizi>/<SxxEyy>/ozet.md` yaz (Türkçe, 8-15 madde): olaylar, kim kime ne hitap etti (hitap çiftleri ve aku/kamu - gue/lo ayrımı), yeni isimler, belirsiz isimler, ses tanıma karışıklıkları. Sonraki bölümün çevirisi bunu `onceki_ozet.md` olarak okuyacak, bu yüzden hitap ve isim bilgisi eksiksiz olsun. Biçim için aynı dizinin önceki `ozet.md` dosyasına bak (varsa).
+`W/codex_rapor.md` yaz (Türkçe): model ve effort, her parçanın check sonucu, kontrol turunda değiştirdiğin satır sayısı, **emin olmadığın satırlar (en çok 15, numara + bir cümle; Opus bunları ayrıca bakacak)**, bu bölümdeki önemli olaylar ve yeni hitaplar/isimler (5-10 madde), kaba süre. `ozet.md` yazma, Claude yazacak.
 
 ## 6. Teslim
 
 ```
-python3 ceviri/arac.py teslim bolumler/<dizi>/<SxxEyy> W
+python3 ceviri/arac.py codex_teslim bolumler/<dizi>/<SxxEyy> W
 ```
-Komut `ceviri_tum.txt`'yi doğrular, `ceviri.txt` olarak koyar, `ozet.md` ile tek commit yapıp `main`'e push eder (`<Dizi adı> <SxxEyy> - çeviri (<N> satır)`). Bu push yakma ve Telegram gönderimini kendiliğinden başlatır; sen hiçbir şeyi tetiklemezsin ve beklemezsin.
-
-- Hata verirse düzelt ve tekrar çalıştır. Push başarısız olursa (komut yazar) İsmail'e söyle; branch'e push etme, yakma başlamaz.
-- `ceviri.txt` zaten varsa komut durur: tekrar zorlama, yakmayı tekrar başlatır ve GitHub dakikası ile Telegram'a çift video gider.
-- Tam çeviri doğrulanmadan (`OK`, `LONG` yok) `ceviri.txt` koyma.
+Komut parçaları, raporu ve girdileri `bolumler/<dizi>/<SxxEyy>/codex/` altına koyar, `<Dizi adı> <SxxEyy> - codex ceviri` commit'iyle `main`'e push eder. `ceviri.txt` koymaz, yakma başlamaz. Push başarısız olursa İsmail'e söyle; branch'e push etme.
 
 ## 7. Son mesajın
 
-İsmail'e kısa, Türkçe: bölüm, satır sayısı, model ve effort, her turda değişen satır sayısı (1. tur / 2. tur), emin olmadığın satırlar (en çok 15, numara + bir cümle), kaba süre, teslim commit'i. "Yakma ve Telegram gönderimi kendiliğinden başladı" de.
+İsmail'e kısa, Türkçe: bölüm, satır sayısı, model ve effort, kontrolde değişen satır sayısı, emin olmadığın satırlar (en çok 15), kaba süre, teslim commit'i. Sonuna şunu yaz: "Şimdi Subtitle Forge projesinde `<dizi adı> <N>. bölümünü Opus ile kontrol et` yaz, Claude bir tur Opus kontrolü yapıp bölümü yaktırır."
 
 ## Genel kurallar
 
-- Sadece `bolumler/<dizi>/<SxxEyy>/ceviri.txt` ve `ozet.md` ile `istek/<dizi>.txt` dosyalarına yaz. Başka dosyaya (workflow, `otomasyon.py`, `DURUM.md` vb.) dokunma.
+- Sadece `bolumler/<dizi>/<SxxEyy>/codex/` ve `istek/<dizi>.txt` altına yaz. `ceviri.txt` oluşturma. Başka dosyaya (workflow, `otomasyon.py`, `DURUM.md` vb.) dokunma.
 - Takıldığında kendin çevirme dışında iş uydurma: hata nedenini ve komut çıktısını İsmail'e yaz ve dur. Yarım `ceviri.txt` push etme.
-- Aynı bölüm için `istek` dosyasını ya da `teslim`'i iki kez çalıştırma.
+- Aynı bölüm için `istek` dosyasını ya da `codex_teslim`'i iki kez çalıştırma.
