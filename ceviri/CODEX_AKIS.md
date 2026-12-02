@@ -37,6 +37,8 @@ Aynı isteği ikinci kez gönderme. `istek/` dosyası zaten silinmişse (işlend
 
 ## 2. Hazırlık
 
+Önce kontrol et: `bolumler/<dizi>/` altında bu bölümden önceki her `S*E*` klasörü için `ozet.md` main'de var mı? Yoksa (ör. S01E09 için S01E08/ozet.md) DUR ve İsmail'e "önceki bölüm (SxxEyy) bitmeden bu bölüm başlamaz" de. Önceki bölümün özeti olmadan `onceki_ozet.md` boş kalır ve hitaplar/isimler tutmaz.
+
 ```
 python3 ceviri/arac.py bol bolumler/<dizi>/<SxxEyy> /tmp/ceviri/<dizi>_<SxxEyy>
 ```
