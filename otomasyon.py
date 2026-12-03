@@ -739,33 +739,31 @@ def birlestir():
 
 
 def temizle(p: dict, w, root: dict):
-    """Bolum teslim edildi: gecici her sey silinir. Repoda sadece son bolumun ozet.md'si kalir (sonraki ceviri
-    okur), GitHub cache'leri ve 7 gunden eski isler silinir, Drive'da _iş/SxxEyy'den sadece scribe_raw.json kalir
-    (bolum tekrar hazirlanirsa Scribe'a tekrar para odenmez)."""
-    import datetime as dt
+    """Temizliği yalnızca teslim edilen bölümle sınırla; özeti ve Drive'daki ham Scribe yanıtını sakla."""
+    bolum = p['bolum']
+    if not re.fullmatch(r'S\d+E\d+', bolum):
+        raise ValueError(f'Geçersiz bölüm: {bolum!r}')
+
     import requests
     gh = f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/actions"
     h = {'Authorization': f"Bearer {os.environ['GITHUB_TOKEN']}", 'Accept': 'application/vnd.github+json'}
     run = os.environ.get('GITHUB_RUN_ID')
-    keys = [f"video-{DIZI}-{p['bolum']}", f'video-{run}'] + [f'parca-{run}-{i}' for i in range(p['n'])]
+    keys = [f"video-{DIZI}-{bolum}"]
+    if run:
+        keys += [f'video-{run}'] + [f'parca-{run}-{i}' for i in range(p['n'])]
     n = sum(requests.delete(f'{gh}/caches', headers=h, params={'key': k}, timeout=30).ok for k in keys)
     print(f'GitHub cache: {n} silindi')
-    sinir = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=7)).strftime('%Y-%m-%d')
-    r = requests.get(f'{gh}/runs', headers=h, params={'created': f'<{sinir}', 'status': 'completed', 'per_page': 100},
-                     timeout=30)
-    eski = r.json().get('workflow_runs', []) if r.ok else []
-    n = sum(requests.delete(f"{gh}/runs/{x['id']}", headers=h, timeout=30).ok for x in eski)
-    print(f'7 gunden eski is: {n} silindi')
-    dizi = REPO / 'bolumler' / DIZI
-    sil = [f for f in dizi.rglob('*') if f.is_file() and f != dizi / p['bolum'] / 'ozet.md']
+
+    work = REPO / 'bolumler' / DIZI / bolum
+    ozet = work / 'ozet.md'
+    sil = [f for f in work.rglob('*') if f.is_file() and f != ozet]
     for f in sil:
         f.unlink()
     if sil:   # [skip ci]: ceviri.txt silinmesi yakmayi tekrar tetiklemesin
-        commit([dizi], f"{NAMES[DIZI]} {p['bolum']} - temizlik [skip ci]")
+        commit([work], f"{NAMES[DIZI]} {bolum} - temizlik [skip ci]")
     print(f'Repo: {len(sil)} gecici dosya silindi')
     if w:
-        drive_temizle(w, root, p['bolum'])
-
+        drive_temizle(w, root, bolum)
 
 def drive_temizle(w, root: dict, bolum: str = ''):
     """Yakılı'da videosu olan bolumlerin kaynak mp4'u, SRT'si ve _iş/SxxEyy dosyalari cop kutusuna (Drive 30 gun
