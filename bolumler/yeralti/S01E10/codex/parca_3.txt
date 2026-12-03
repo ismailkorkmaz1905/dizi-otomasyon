@@ -1,0 +1,484 @@
+0942 Paşa di mana?
+0943 Pulang.
+0944 Kenapa?
+0945 - Kalian nggak bareng?|- Iya, tadi bareng.
+0946 Dia lagi kesal. Jadi dia pulang.
+0947 Kenapa dia kesal?
+0948 Semua mesti lo tahu, Volkan?
+0949 Gue nggak nanya lo, Ferhat.
+0950 - Gue nanya soal calon ipar kita.|- Udah, berhenti ribut.
+0951 Bozo datang.
+0952 Semoga gue nggak sia-sia turun tangga, İsmail.
+0953 Sebenernya kami bisa naik, Bozo,
+0954 tapi kami nggak mau ganggu.
+0955 - Jadi kalian pulang tangan kosong.|- Nggak persis begitu.
+0956 Juga nggak bawa apa-apa, kan?
+0957 Mau cerita, nggak?
+0958 Volkan orang kita.
+0959 Bener, kan, Volkan?
+0960 Tentu, Bang.
+0961 Ada urusan pribadi yang perlu dibahas.
+0962 Makanya İsmail bingung.
+0963 Lewati urusan pribadi. Gue dengerin, İsmail.
+0964 Kami serbu tempat itu, Bozo. Okan dan anak buahnya udah diurus.
+0965 Tapi Azad nggak ada pas kami sampai.
+0966 Paşa bikin Okan buka mulut.
+0967 Ternyata duit yang mereka curi dari gue dipakai beli barang.
+0968 Oke.
+0969 Azad pergi ambil barangnya. Begitu tahu, kami berangkat ke garasi truk itu.
+0970 Eh, pas sampai, Bozo...
+0971 Polisi udah duluan nyerbu.
+0972 Azad juga udah menghilang.
+0973 Azad lolos dari kami, Bang Bozo.
+0974 İsmail, cari orang yang lolos itu, apa pun caranya.
+0975 Tapi gue penasaran.
+0976 Ada 300 juta.
+0977 Semuanya dipakai beli barang.
+0978 Dari siapa mereka beli barang sebanyak itu?
+0979 Si Hamburglu Sezai udah mampus.
+0980 Siapa yang bisa nyuplai segitu banyak dan nyuruh Azad jual?
+0981 Kami juga
+0982 sempat mikir Azize orangnya.
+0983 Azize bilang dia nggak ada di balik mereka.
+0984 Siapa penyuplai barangnya? Cari tahu, İsmail.
+0985 Siap, Bozo.
+0986 Azad.
+0987 Tanpa laporan, polisi nggak bakal nemu truk kita.
+0988 Entah kalian buka mulut atau ada yang jual kalian.
+0989 Komisaris yang sita barangnya dendam sama kami.
+0990 - Dia pasti ngincer kami.|- Kenapa komisaris itu dendam?
+0991 Karena dia
+0992 pacarnya Paşa Hanoğlu.
+0993 Oh.
+0994 Bozo mau cegah kita jual barang.
+0995 Dia juga dibekingi polisi narkotika.
+0996 Terus kenapa lo nyuruh gue cari cepu, Azad?
+0997 Harusnya bilang dari awal.
+0998 - Gue nggak bakal kasih barangnya.|- Lo udah dapat duit.
+0999 Kami yang kena, Harun.
+1000 Barang hilang, rekan kami dibunuh. Azize ninggalin kami begitu aja.
+1001 Kami yang dirugikan di sini.
+1002 Gue mau ngobrol sama Bu Azize. Sejak Sezai mati, dia berkabung terus.
+1003 Jangan jual barang, tunggu kabar. Kita di sini lagi bisnis, woi.
+1004 Kayaknya dia takut sama Bozo.
+1005 Dia mundur.
+1006 Dia nggak mau denger kami,
+1007 tapi mungkin dia denger lo.
+1008 Sana, bicara.
+1009 Dia bakal denger.
+1010 Sekarang lo ngilang dulu.
+1011 Jangan muncul dulu.
+1012 Gue bakal ganti kerugian lo.
+1013 - Oke?|- Oke. Kita ikutin kata lo.
+1014 Azize urusan lo. Bu Komisaris urusan gue.
+1015 <i>♪ Sayang, apa yang terjadi? ♪</i>
+1016 <i>♪ Kenapa kau tampak sedih? ♪</i>
+1017 <i>♪ Apa ini yang kau mau? ♪</i>
+1018 -
+1019 <i>♪ Ceritakan amarahmu ♪</i>
+1020 <i>♪ Kan kupendam rasaku ♪</i>
+1021 <i>♪ Apa yang kau inginkan? ♪</i>
+1022 <i>♪ Masih adakah harapan? ♪</i>
+1023 <i>♪ Dulu kau mencintaiku ♪</i>
+1024 <i>♪ Aku butuh kamu. Kembalilah ♪</i>
+1025 <i>♪ Dulu kau mencintaiku ♪</i>
+1026 <i>♪ Apa yang berubah? ♪</i>
+1027 <i>♪ Kenapa kita berpisah? ♪</i>
+1028 <i>♪ Kembalilah ♪</i>
+1029 <i>♪ Apa yang terjadi, ♪</i>
+1030 <i>♪ Sayang? ♪</i>
+1031 Apa yang kamu rasain
+1032 pas lihat Pınar?
+1033 Ya apalagi, Melek?
+1034 Jelas aku kesel.
+1035 Rasanya Pınar lebih kesel daripada kamu, Paşa.
+1036 - Kok kalian ada di tengah operasi?|- Kami juga lagi operasi, Sultan.
+1037 Kami nggak nyari Pınar.
+1038 Dari siapa Azad dapat barang sebanyak itu?
+1039 Kan udah gue bilang, orangnya lolos, Haydar Ali.
+1040 Okan kalian dapet, kan?
+1041 Kalian nggak tanya dia?
+1042 Kami buru-buru pergi. Pikirnya bisa tanya Azad kalau ketemu.
+1043 Kenapa Pınar buru-buru balik tugas?
+1044 Katanya cutinya baru mulai 20 hari lagi.
+1045 Menurutku kalian cocok, kok.
+1046 Menurutku juga.
+1047 Dia dapat tawaran dari intelijen,
+1048 aku yang terakhir tahu.
+1049 Dia hamil, aku juga yang terakhir tahu.
+1050 Dia balik tugas. Aku tahu kebetulan.
+1051 Cocok dari mananya?
+1052 Apa pun masalahnya, kalian saling tertarik. Itu maksudku.
+1053 Sultan.
+1054 Aku terus minta tolong Mbak Ceylan.
+1055 Kamu juga bakal ngurus si bayi, kan?
+1056 Kapan kamu mau ikut bantu?
+1057 Bantu apa?
+1058 Kalau kamu hubungin dia,
+1059 kita bisa tahu kapan dan di mana dia bakal muncul.
+1060 Ya ampun.
+1061 Kemarin kamu sembunyiin dia. Katanya urusan pribadimu, jangan ikut campur.
+1062 Begitu putus, aku disuruh deketin dia.
+1063 Padahal kamu bentar lagi nikah.
+1064 Kalau udah makan, mau duduk di dalam?
+1065 Semoga Çiğdem nggak datang. Aku lagi nggak mood.
+1066 Bukannya udah kamu beresin?
+1067 Begitu lihat Pınar tadi, aku kacau lagi.
+1068 Selamat datang, Pınar.
+1069 - Makasih.|- Ayo, masuk.
+1070 Maaf datang tanpa kabar. Tapi karena Paşa tadi muncul tiba-tiba,
+1071 - kurasa aku boleh.|- Nggak apa-apa. Kami baru aja bahas kamu.
+1072 Sini, duduk.
+1073 Aku cerita tadi ketemu kamu. Itu maksud Haydar Ali.
+1074 Kalau semua udah tahu, kita bisa omongin di sini.
+1075 Kamu ngapain di tengah operasiku, Paşa?
+1076 Mestinya aku tahan kamu dan teman-temanmu.
+1077 Atas dasar apa kamu mau tahan?
+1078 Karena kami lewat?
+1079 - Okan dieksekusi di tempatnya.|- Terus?
+1080 Aku bisa nebak siapa pelakunya.
+1081 Keadaan agak kacau setelah abangku diserang, Pınar.
+1082 Wajar Paşa dan yang lain ngejar pelakunya.
+1083 Tujuan kalian sama.
+1084 Pınar, kamu ke sini mau minta penjelasan
+1085 atau mau nahan aku?
+1086 Kalau terus begini, Paşa,
+1087 kalau bukan aku, orang lain bakal nahan kamu. Itu kalau masih beruntung.
+1088 Apa bedanya buatmu, Pınar?
+1089 Aku mati atau selamat,
+1090 di penjara atau di luar, apa bedanya?
+1091 Kamu toh bakal besarin anakku tanpa aku.
+1092 Apa bedanya?
+1093 Seolah aku yang minta kayak gini.
+1094 Aku memang milih tahu aku hamil anakmu, ya,
+1095 pas kamu tunangan?
+1096 Kami keluar dulu, ya. Ngobrol aja.
+1097 Aku cuma minta waktu.
+1098 Aku bilang bisa urus.
+1099 Aku bakal beresin, siapa pun yang ngalangin.
+1100 Kamu nggak dengerin aku.
+1101 Kamu langsung putuskan semuanya sendiri.
+1102 Kalau jadi aku, apa kamu bakal bertindak beda?
+1103 Kamu benar.
+1104 Apa pun katamu benar.
+1105 Tapi mutusin sepihak itu nggak adil.
+1106 Pınar.
+1107 Yang paling aku mau dalam hidup ini
+1108 kamu jadi ibu anak-anakku.
+1109 Pınar, aku cinta banget sama kamu.
+1110 Katamu aku nggak bela kamu sebagai pacarku.
+1111 Aku sepenuhnya ada buat kamu.
+1112 Mau aku di mana, aku di situ.
+1113 Kamu...
+1114 bilang kamu nggak bakal ninggalin aku.
+1115 Aku siap ambil risiko apa pun buatmu.
+1116 Marah cuma alasan.
+1117 Dia pasti lihat Paşa lagi kacau.
+1118 Terus gimana?
+1119 Mau gimana lagi?
+1120 Dia buru-buru ajak Çiğdem. Katanya mau bangun masa depan bareng.
+1121 Ceweknya pun berbunga-bunga.
+1122 Sekarang nggak bisa mundur.
+1123 Nggak semua orang sesantai kamu, Bang.
+1124 Situasi kita beda, Melek.
+1125 Kami baru mulai saling kenal, adikku sayang.
+1126 Nggak perlu buru-buru, Sayang. Aku senang begini.
+1127 Aku sih buru-buru.
+1128 Siapa tahu aku juga pengin jadi tante kayak kamu.
+1129 Selamat datang.
+1130 Silakan.
+1131 Selamat datang, Bu Azize.
+1132 - Selamat datang, Bu Hülya.|- Terima kasih.
+1133 Mau disuguhi apa?
+1134 Tak usah.
+1135 Sudah malam. Kami sebentar saja.
+1136 Waktu kamu datang melayat,
+1137 aku bilang tunggu dan jangan bertindak.
+1138 Kami diam, Bu Azize.
+1139 Tapi stok di gudang banyak.
+1140 Makin lama Anda tahan distribusi,
+1141 makin besar risikonya.
+1142 Makin sering digerebek,
+1143 makin besar kerugian kami. Hari ini, misalnya,
+1144 kami coba lepas sedikit. Kami kasih ke orang yang Anda kenal,
+1145 percaya, dan biasa ajak bisnis.
+1146 Hasilnya kelihatan.
+1147 Ada hal yang tak kami inginkan.
+1148 Okan udah dibantai.
+1149 Azad di mana?
+1150 Mungkin dia sudah sembunyi.
+1151 - Kalau dia punya otak.|- Kalau punya otak,
+1152 dia nggak beli barang darimu lagi.
+1153 Semua udah kena batunya.
+1154 Kamu udah dapat duit, kan?
+1155 Sudah, Bu Azize.
+1156 - Sudah.|- Nah.
+1157 Kalau sudah dapat duit,
+1158 jangan jual lagi.
+1159 Kamu jangan jual lagi sampai aku bilang, Harun.
+1160 Baik.
+1161 Kami jangan jual dulu.
+1162 Tapi kalau kami diam, siapa yang jual?
+1163 Sezai mati,
+1164 Anda mundur.
+1165 Sudah ada kesepakatan di Eropa.
+1166 Di sini permintaannya juga tinggi. Kami harus tetap jalan.
+1167 Ini bisnis.
+1168 Maaf, Bu Azize,
+1169 Anda sebagai perempuan
+1170 bertindak pakai perasaan.
+1171 Perempuan punya perasaan,
+1172 tapi nggak bodoh.
+1173 Kalau aku bilang jangan bertindak sekarang,
+1174 aku pakai akal sehat,
+1175 bukan perasaan.
+1176 Kalian maunya buru-buru gerak,
+1177 buru-buru jual.
+1178 Itu keputusan emosional dan bodoh.
+1179 Aku nggak tahan sama orang bodoh.
+1180 Harun.
+1181 Kami punya maksud datang ke sini.
+1182 Kamu bisa tunggu,
+1183 dan ikuti kami saat waktunya tiba.
+1184 Atau jalan sendiri dan tanggung akibatnya.
+1185 Jawabanmu?
+1186 Banyak yang berubah sejak Sezai wafat.
+1187 Saya sangat menghormati Anda, Bu Azize.
+1188 Tapi mulai sekarang
+1189 saya jalan sendiri.
+1190 Merasa udah jadi orang besar, Harun?
+1191 Orang mati atau sok hebat sama-sama susah ditolong.
+1192 Ayo pergi.
+1193 Bekir.
+1194 Siap, Kak.
+1195 Telepon tamu kita tempo hari.
+1196 Kasih nama dan alamat Harun ke dia.
+1197 Dia minta waktu buat dapat kepercayaan mereka. Ini kesempatan terbaik.
+1198 Baik, Kak.
+1199 Ya.
+1200 Iya.
+1201 Oke.
+1202 Oke, Bekir. Kirim alamatnya.
+1203 Sama Hande lancar?
+1204 Jujur aja,
+1205 sama Hande lebih enak.
+1206 Lega kenapa?
+1207 Sama cewek kuat itu susah.
+1208 Kadang lo
+1209 lebih bahagia sama orang yang bilang dia butuh lo.
+1210 Bener juga.
+1211 - Itu masalah terbesar kita.|- Hah?
+1212 Selalu aja kita pilih yang paling susah.
+1213 Cari gara-gara.
+1214 Udah ketemu, Merdan.
+1215 Jam segini orang cuma bisa ketemu masalah.
+1216 Ada apa, Volkan?
+1217 Gue manggil Merdan, tuh.
+1218 Gue tahu pemilik barang dan kirimannya. Ada nama dan alamat.
+1219 Gimana?
+1220 Tahu dari mana?
+1221 Sumber tepercaya.
+1222 Gue nggak nyuruh kalian pergi sendiri.
+1223 Kita pergi bareng. Apa pun yang kita lakuin, bareng.
+1224 Ikut atau gue urus sama Bang Bozo?
+1225 Ayo.
+1226 Kita berangkat.
+1227 Bozo.
+1228 Aku ngantuk, mau tidur. Kamu ikut?
+1229 Tidur aja, Sayang.
+1230 Oke.
+1231 - Malam.|- Malam.
+1232 Mau pergi, Bang?
+1233 Mau muter sebentar, Adnan-ku. Lo nggak perlu ikut.
+1234 Kalau Bang Efraim baik, saya antar.
+1235 Ambilin satu kunci di sana.
+1236 Mobil biasa aja.
+1237 Makasih,
+1238 - Adnan-ku.|- Ini, Bang.
+1239 Ikutin gue.
+1240 Bang.
+1241 Siap, Bang.
+1242 Gue ke tempat lo.
+1243 Lo mau ke mana, Haydar?
+1244 Kok gue jadi curiga?
+1245 Malam-malam mau ke mana, Haydar-ku?
+1246 Haydar Ali telepon. Setengah jam lagi dia ke sana.
+1247 Apa lagi yang bikin dia datang jam segini?
+1248 Mungkin soal kejadian tadi.
+1249 Biar dia datang.
+1250 Baik.
+1251 Oke, Merdan.
+1252 Kabari gue kalau udah beres. Gue kasih tahu kalian harus ke mana.
+1253 Oke.
+1254 Siapa yang buntutin gue?
+1255 <i>♪ 14 ribu tahun aku mengembara ♪</i>
+1256 <i>♪ Kudengar nama Sıtkı ♪</i>
+1257 <i>♪ Anggur membuatku mabuk ♪</i>
+1258 <i>♪ Aku terjerat kesulitan ♪</i>
+1259 <i>♪ Kuserahkan jiwaku ♪</i>
+1260 <i>♪ pada kaum yang selamat ♪</i>
+1261 <i>♪ Banyak luka kutanggung ♪</i>
+1262 <i>♪ Mati dan hidup kembali ♪</i>
+1263 <i>♪ Berat beban dunia ♪</i>
+1264 Lo gila, ya?
+1265 Kenapa?
+1266 Mau nembak gue?
+1267 - Lo buntutin gue?|- Ngapain gue buntutin lo?
+1268 Gue mau ngobrol. Lihat lo pergi, ya gue ikutin.
+1269 Kenapa?
+1270 Mana gue tahu.
+1271 Gue cuma mau lihat apa lo punya simpanan, apa lo selingkuhin adik gue.
+1272 Nggak. Lo jadi ketagihan gelut, ya?
+1273 Ya ampun, badan gue sakit semua. Tunggu sembuh, kalau mau kita gelut lagi.
+1274 Lo sendiri gimana?
+1275 - Kata Sultan lo kesakitan, makanya batal.|- Mana mungkin dia bilang gitu.
+1276 Lo ngapain jam segini? Nggak bawa pengawal lagi.
+1277 Jawab pertanyaan gue dulu.
+1278 Gue setia sama adik lo.
+1279 - Nggak ada simpanan.|- Sip.
+1280 Gue cuma cari angin.
+1281 Bosan di rumah.
+1282 Pikirnya mau jenguk Efraim.
+1283 Gue sadar dibuntutin. Makanya gue ke sini.
+1284 Efo baik. Nggak apa-apa.
+1285 Ada yang lo pikirin? Ada masalah?
+1286 Ada.
+1287 Gue lagi nunggu kabar.
+1288 Kalau dapat kabar, kita ke sana.
+1289 Sambil nunggu, minum salep, yuk.
+1290 Ayo.
+1291 Selamat datang, Pak.
+1292 - Semangat, Pak.|- Terima kasih.
+1293 Haydar, gue nggak bawa duit.
+1294 Gue ada. Tenang.
+1295 - Dua salep, banyak kayu manis, ya.|- Baik.
+1296 Aslı, orang Anda di mana?
+1297 Katanya sedang minum salep dengan Bozo di pantai.
+1298 Apa maksudnya?
+1299 Saya juga bingung. Bozo keluar rumah sendirian.
+1300 Lalu dia membuntuti orang kita.
+1301 Lalu mereka minum salep di pantai.
+1302 Mereka pasti mau bikin ulah lagi. Entah siapa yang mereka incar.
+1303 Kita lihat saja.
+1304 -
+1305 - Makasih, bro. Semoga rezeki lancar.|- Silakan, bro.
+1306 Bozo.
+1307 Orangnya mau dibawa ke mana?
+1308 Oke, duduk.
+1309 Sebentar.
+1310 Bisa dilanjut.
+1311 Gue nggak harus ngerti semuanya.
+1312 Jujur aja, Haydar.
+1313 Sempat kepikiran nendang kursinya? Jujur aja, sesama teman.
+1314 Semua bakal lega.
+1315 Sempat.
+1316 Sempat, tapi
+1317 siapa yang bakal percaya orang narsis kayak lo gantung diri?
+1318 Makanya gue urung.
+1319 Narsis.
+1320 Orang narsis cuma sayang diri. Sebut yang nggak gue sayang. Lo sendiri?
+1321 Yang nggak lo sayang udah mati.
+1322 Buat apa sebut nama?
+1323 Betul.
+1324 Nazlı.
+1325 Jangan. Lepasin gue.
+1326 - Barang ini bisa bikin orang mati, Harun.|- Jangan.
+1327 Mereka nggak bilang?
+1328 Mereka lo abaikan.
+1329 Gue juga lo abaikan?
+1330 Tolong. Jangan.
+1331 Gue
+1332 bakal pasang tali di leher orang yang abaikan gue, Harun.
+1333 - Kalian nggak datang makan.|- Ali nggak mau.
+1334 Untung kami nggak datang, Ceylan.
+1335 Kenapa?
+1336 Jadi bisa berduaan?
+1337 - Nggak, Pınar datang.|- Lho!
+1338 Ngapain dia datang?
+1339 Awalnya berantem, lalu reda. Terus Paşa nganter dia pulang.
+1340 Ya ampun.
+1341 Menurutmu mereka udah baikan?
+1342 Nggak tahu. Belum ngomong sama Paşa. Dia belum pulang.
+1343 Kalaupun baikan, gimana nanti, Ceylan?
+1344 Gimana dia bisa nikah sama orang yang nggak dicinta?
+1345 Apalagi
+1346 orang yang dia cinta bakal lahirin anaknya.
+1347 Kamu bener.
+1348 Terus,
+1349 gimana sama Haydar Ali?
+1350 Baik-baik aja. Emang kenapa?
+1351 Bagus mereka pindah ke rumahku.
+1352 Kami lebih cepat saling kenal.
+1353 Kami makin dekat.
+1354 Sultan.
+1355 Kamu orang penting buatku.
+1356 Aku mau kamu bahagia.
+1357 Kamu pantas bahagia.
+1358 Apalagi setelah Ferhat,
+1359 jangan sampai terluka.
+1360 Ferhat nggak pernah cinta aku, Ceylan.
+1361 Aku cuma bohongin diri sendiri.
+1362 Ada yang perlu aku bilang.
+1363 Mestinya aku nggak ngomong begini.
+1364 Tapi aku cuma mikirin kebahagiaanmu.
+1365 Kamu bikin aku takut, Ceylan. Ada apa?
+1366 - Aku dengar sesuatu di rumah kalian, Sultan.|- Dengar apa?
+1367 Obrolan antara Haydar Ali dan Melek.
+1368 Melek ngajak dia main jujur-jujuran.
+1369 Dia nanya sesuatu ke abangnya.
+1370 Dia minta Haydar Ali
+1371 jawab pertanyaannya
+1372 dengan iya atau nggak.
+1373 Tepatnya dia nanya apa?
+1374 "Kamu cinta Sultan?"
+1375 Itu yang Melek tanya.
+1376 Haydar Ali jawab nggak.
+1377 Mungkin lama-lama dia cinta kamu.
+1378 Ya?
+1379 Mungkin karena harus jawab iya atau nggak,
+1380 dia jawab gitu.
+1381 Tapi aku kepikiran terus.
+1382 Aku nggak mau kamu jalanin ini tanpa tahu apa-apa, terus malah terluka.
+1383 Kamu udah benar, Ceylan.
+1384 Makasih udah bilang ke aku.
+1385 Sebenernya aku udah tahu. Dia belum pernah bilang dia cinta aku.
+1386 Tapi
+1387 denger dia bilang nggak cinta...
+1388 Tetap aja sakit.
+1389 Aku cari angin sebentar.
+1390 Gimana kita jelasin ke semua orang?
+1391 Kalaupun kita jelasin,
+1392 apa mereka bakal ngerti?
+1393 Sayang,
+1394 kamu nggak usah mikirin itu semua.
+1395 Mbak Ceylan berani lawan abangku dan pergi dari rumah demi kita.
+1396 Selama dia dukung kita, nggak ada yang bisa protes.
+1397 Oke.
+1398 Anggap Ceylan bisa bujuk abangmu.
+1399 - Yang lain gimana?|- Mulai sekarang aku nggak peduli, Sayang.
+1400 Tapi Abang butuh waktu buat meyakinkan mereka biar diam.
+1401 Katamu cuma sebentar.
+1402 Kalaupun lama, Sayang, apa bedanya?
+1403 Begitu kita resmi nikah, biarin mereka ngomong.
+1404 Terus sekarang kita gimana?
+1405 Telepon Mbak Ceylan. Ajak dia kemari.
+1406 Kalau aku telepon, Abang nyusul.
+1407 Kalau kamu yang telepon, dia pikir soal bayi dan diam aja.
+1408 Oke. Aku telepon.
+1409 - Halo.|- Halo, Ceylan. Apa kabar?
+1410 - Kamu baik?|- Aku baik, Pınar. Kamu?
+1411 Aku baik juga.
+1412 Kalau sempat hari ini, bisa ketemu?
+1413 Ada apa? Kamu baik-baik aja?
+1414 Aku baik, tenang aja.
+1415 Aku cuma mau ngomong sesuatu.
+1416 - Aku di rumah. Senang kalau kamu mampir.|- Oke, Sayang. Nanti aku mampir.
+1417 Pınar baru telepon. Dia mau ketemu aku.
+1418 - Mungkin soal Paşa. Dia ke sini?|- Kami ketemu di rumahnya.
+1419 Ceylan.
+1420 Aku tahu niatmu baik. Jangan sembunyiin begini dari Abang.
+1421 Biar kejadian kemarin nggak terulang.
+1422 Kali ini aku bakal bilang dulu.
+1423 Kamu baik?
+1424 Aku baik.
+1425 Oke, sampai nanti.
