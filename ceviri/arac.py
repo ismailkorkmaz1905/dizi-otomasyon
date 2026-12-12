@@ -8,6 +8,7 @@
   python3 arac.py codex_teslim <bolumler/dizi/SxxEyy> <is klasoru>   (Codex, Claude kontrollu mod: parcalar + rapor bolum/codex/ altina, main'e push; yakmayi baslatmaz)"""
 import json, re, shutil, subprocess, sys
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 BURASI = Path(__file__).resolve().parent
 ONCE, SONRA, ARA = 40, 20, 25   # baglam satirlari; parca siniri ideal yerin +-ARA satiri icindeki en uzun sessizlige kayar
@@ -18,10 +19,10 @@ def oku(f: Path) -> dict[int, str]:
 
 
 def check(d: Path, dosya: str, a: int, b: int) -> bool:
-    out = subprocess.run([sys.executable, str(BURASI / 'check.py'), str(d / 'ceviri_girdi.txt'), str(d / dosya), str(a), str(b)],
-                         capture_output=True, text=True).stdout.strip()
-    print(out)
-    return out.splitlines()[-1].startswith('OK') and 'LONG' not in out
+    sonuc = subprocess.run([sys.executable, str(BURASI / 'check.py'), str(d / 'ceviri_girdi.txt'),
+                            str(d / dosya), str(a), str(b)], stdout=subprocess.PIPE, text=True)
+    print(sonuc.stdout, end='')
+    return sonuc.returncode == 0 and sonuc.stdout.strip() == f'OK {b - a + 1} lines'
 
 
 def yan_yana(d: Path):
@@ -149,11 +150,24 @@ def teslim(bolum: Path, d: Path):
     sys.exit(r.returncode)
 
 
-def parcala(d: Path):
-    cev, parcalar = oku(d / 'ceviri_tum.txt'), json.loads((d / 'parcalar.json').read_text())
-    for k, (a, b) in enumerate(parcalar, 1):
-        (d / f'parca_{k}.txt').write_text(''.join(f'{n:04d} {cev[n]}\n' for n in range(a, b + 1)), encoding='utf-8')
-        check(d, f'parca_{k}.txt', a, b)
+def parcala(d: Path) -> list[Path]:
+    parcalar = json.loads((d / 'parcalar.json').read_text())
+    n = max(oku(d / 'ceviri_girdi.txt'))
+    if [i for a, b in parcalar for i in range(a, b + 1)] != list(range(1, n + 1)):
+        raise SystemExit('parcalar.json girdiyle uyusmuyor.')
+    # Sözlüğe çevirmek tekrarlı veya bozuk satırları gizleyebilir.
+    if not check(d, 'ceviri_tum.txt', 1, n):
+        raise SystemExit('ceviri_tum.txt hatali.')
+    cev = oku(d / 'ceviri_tum.txt')
+    dosyalar = []
+    with TemporaryDirectory(dir=d.resolve()) as tmp:
+        for k, (a, b) in enumerate(parcalar, 1):
+            f = Path(tmp) / f'parca_{k}.txt'
+            f.write_text(''.join(f'{i:04d} {cev[i]}\n' for i in range(a, b + 1)), encoding='utf-8')
+            if not check(d, str(f), a, b):
+                raise SystemExit(f'{f.name} hatali.')
+            dosyalar.append(f)
+        return [f.replace(d / f.name) for f in dosyalar]
 
 
 def codex_teslim(bolum: Path, d: Path):
@@ -163,10 +177,11 @@ def codex_teslim(bolum: Path, d: Path):
         raise SystemExit('ceviri.txt zaten var, durdum.')
     if not (d / 'codex_rapor.md').exists():
         raise SystemExit(f'{d}/codex_rapor.md yok.')
-    parcala(d)
+    dosyalar = parcala(d)
     hedef = bolum / 'codex'
     hedef.mkdir(exist_ok=True)
-    for f in list(d.glob('parca_*.txt')) + [d / x for x in ('parcalar.json', 'codex_rapor.md', 'ceviri_girdi.txt', 'talimat.md', 'onceki_ozet.md', 'check.py') if (d / x).exists()]:
+    ekler = ('parcalar.json', 'codex_rapor.md', 'ceviri_girdi.txt', 'talimat.md', 'onceki_ozet.md', 'check.py')
+    for f in dosyalar + [d / ad for ad in ekler if (d / ad).exists()]:
         shutil.copyfile(f, hedef / f.name)
     subprocess.run(['git', 'add', str(hedef)], check=True)
     ad = {'muhtemel_ask': 'Muhtemel Ask', 'yeralti': 'Yeralti', 'baskalarinin_hayati': 'Baskalarinin Hayati'}.get(bolum.parent.name, bolum.parent.name)
