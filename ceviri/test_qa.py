@@ -64,6 +64,27 @@ class CeviriKontrolu(unittest.TestCase):
                 self.assertNotIn('OK ', sonuc.stdout)
                 self.assertNotEqual(sonuc.returncode, 0)
 
+    def test_elle_bolunen_ekran_satirlari(self):
+        girdi = self.is_dir / 'ceviri_girdi.txt'
+        girdi.write_text(girdi.read_text().replace('|6]', '|84]'))
+        for metin, hata in [
+            ('- Kisa.|- ' + 'a' * 45, 'LONG SCREEN 0001 47>46'),
+            ('a' * 47 + '|b', 'LONG SCREEN 0001 47>46'),
+            ('a|b|c', 'LINES 0001'),
+            ('a| ', 'LINES 0001'),
+            ('<i>' + 'a' * 46 + '|b</i>', None),
+            ('otomatik ' * 8, None),
+        ]:
+            with self.subTest(metin=metin):
+                self.ceviri.write_text(GECERLI.replace('Tamam.', metin))
+                sonuc = self.komut(sys.executable, ARAC, 'parcala', self.is_dir, check=False)
+                if hata:
+                    self.assertNotEqual(sonuc.returncode, 0)
+                    self.assertIn(hata, sonuc.stdout)
+                    self.assertNotIn('OK ', sonuc.stdout)
+                else:
+                    self.assertEqual(sonuc.returncode, 0, sonuc.stdout)
+
     def test_eksik_sinir_ve_tekrar_kaybolmaz(self):
         girdi = self.is_dir / 'ceviri_girdi.txt'
         ilk = girdi.read_text(encoding='utf-8')
@@ -124,16 +145,20 @@ class CeviriKontrolu(unittest.TestCase):
         self.assertEqual(self.komut('git', '--git-dir=uzak.git', 'show', yol).stdout, GECERLI)
 
     def test_yaniltici_ok_ile_cikan_denetleyici(self):
+        ilk = self.yerel_depo()
         (self.is_dir / 'check.py').write_text(
             "import sys\n"
             "print('OK', int(sys.argv[4]) - int(sys.argv[3]) + 1, 'lines')\n"
             "if sys.argv[2].endswith('parca_2.txt'):\n"
             "    raise SystemExit(3)\n"
         )
-        sonuc = self.komut(sys.executable, self.is_dir / 'arac.py', 'parcala', self.is_dir, check=False)
+        sonuc = self.komut(sys.executable, self.is_dir / 'arac.py', 'codex_teslim',
+                           self.bolum, self.is_dir, check=False)
         self.assertNotEqual(sonuc.returncode, 0)
         self.assertIn('parca_2.txt', sonuc.stderr)
         self.assertFalse((self.is_dir / 'parca_1.txt').exists())
+        self.assertFalse((self.bolum / 'codex').exists())
+        self.assertEqual(self.komut('git', '--git-dir=uzak.git', 'rev-parse', 'main').stdout, ilk)
 
 
 if __name__ == '__main__':

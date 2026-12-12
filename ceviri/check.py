@@ -1,6 +1,8 @@
 """Ceviri parcasi kontrolu: python check.py ceviri_girdi.txt parca.txt BAS SON
-Numara eksik/fazla/tekrar ve karakter siniri (girdi [Xs|N], | ve <i> sayilmaz) kontrol eder."""
+Numara, sure butcesi ve | ile belirlenen ekran satirlarini kontrol eder."""
 import re, sys
+EKRAN_SINIRI = 46
+
 girdi, f, a, b = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
 if a < 1 or b < a:
     sys.exit('Gecersiz satir araligi')
@@ -32,9 +34,19 @@ if limitsiz:
     bad += 1
 for n, t in sorted(got.items()):
     if t.strip() == '-': continue
-    L = len(re.sub(r'</?i>', '', t).replace('|', ''))   # sarki sozu italik etiketi sayilmaz
+    metin = re.sub(r'</?i>', '', t)
+    L = len(metin.replace('|', ''))   # sarki sozu italik etiketi sayilmaz
     if n in lim and L > lim[n]:
         print(f'LONG {n:04d} {L}>{lim[n]}: {t}')
         bad += 1
+    # Elle bölünen metni pipeline.wrap tekrar bölmez. Otomatik bölmeyi gerçek SRT denetler.
+    if '|' in metin:
+        satirlar = [' '.join(s.split()) for s in metin.split('|')]
+        if len(satirlar) != 2 or not all(satirlar):
+            print(f'LINES {n:04d}: {t}')
+            bad += 1
+        elif (en_uzun := max(map(len, satirlar))) > EKRAN_SINIRI:
+            print(f'LONG SCREEN {n:04d} {en_uzun}>{EKRAN_SINIRI}: {t}')
+            bad += 1
 print('OK' if not bad else 'ERRORS', len(got), 'lines')
 sys.exit(1 if bad else 0)
