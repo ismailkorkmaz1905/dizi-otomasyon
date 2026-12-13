@@ -591,7 +591,7 @@ def parca(i: int):
                         '-an', '-vf', vf, '-c:v', 'libx264', '-preset', 'medium', '-b:v', f'{mb}M',
                         '-maxrate', f'{mb * 1.5:.2f}M', '-bufsize', f'{mb * 2:.2f}M', '-r', str(p['fps']), str(out)],
                        cwd=gecici, check=True)
-    print(f'Parca {i}: {count} kare, {time.time() - t0:.0f} sn, {out.stat().st_size / 1e6:.0f} MB', flush=True)
+    print(f'Parca {i}: hedef {count} kare, {time.time() - t0:.0f} sn, {out.stat().st_size / 1e6:.0f} MB', flush=True)
 
 
 def telegram(pipeline, video: Path, workers: int = 16):
@@ -822,7 +822,7 @@ def rapor(p: dict, out: Path, tg: dict | None, drive_sn: float | None):
                  f"metin {h.get('asr')} {sure(h.get('asr_sn') or 0)} ({h.get('scribe', '?')}"
                  + (f", {h['kredi']}" if h.get('kredi') else '') + f"), {h.get('cues')} satir, toplam {sure(h['bitti'] - h['basladi'])}")
         if ceviri:
-            L.append(f"Ceviri: girdi hazir {sgt(h['bitti'])}, ceviri geldi {sgt(ceviri)} ({sure(ceviri - h['bitti'])}, Claude rutini)")
+            L.append(f"Ceviri: girdi hazir {sgt(h['bitti'])}, ceviri geldi {sgt(ceviri)} ({sure(ceviri - h['bitti'])})")
     if plan_j and parca_j:
         L.append(f"Yakma: {p['n']} parca, {p['height']}p {p['mbps']} Mbps; hazirlik {sure(ts(plan_j[0]['completed_at']) - ts(plan_j[0]['started_at']))}, "
                  f"parcalar {sure(max(ts(j['completed_at']) for j in parca_j) - min(ts(j['started_at']) for j in parca_j))}")
