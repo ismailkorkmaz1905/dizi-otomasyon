@@ -72,9 +72,23 @@ def birlestir(d: Path):
     yan_yana(d)
 
 
+def duzeltmeleri_oku(dosya: Path) -> dict[int, str]:
+    """Seyrek numaralı düzeltmelerde hatalı satırları ve tekrarları birleştirmeden önce yakala."""
+    yeni = {}
+    for sira, satir in enumerate(dosya.read_text(encoding='utf-8').splitlines(), 1):
+        eslesme = re.fullmatch(r'([0-9]{4}) (\S.*)', satir)
+        if not eslesme:
+            raise SystemExit(f'{dosya.name}:{sira} FORMAT: NNNN metin bekleniyor.')
+        numara = int(eslesme[1])
+        if numara in yeni:
+            raise SystemExit(f'{dosya.name}:{sira} DUP: {numara:04d} birden fazla yazılmış.')
+        yeni[numara] = eslesme[2]
+    return yeni
+
+
 def uygula(d: Path, duzeltme: Path):
     """Duzeltme dosyasinda sadece degisen satirlar olur (NNNN yeni metin). Kontrol gecerse ceviri_tum.txt guncellenir."""
-    cev, yeni = oku(d / 'ceviri_tum.txt'), oku(duzeltme)
+    cev, yeni = oku(d / 'ceviri_tum.txt'), duzeltmeleri_oku(duzeltme)
     if yabanci := sorted(set(yeni) - set(cev)):
         raise SystemExit(f'Olmayan satir numarasi: {yabanci[:20]}')
     degisen = [n for n, t in yeni.items() if t != cev[n]]
