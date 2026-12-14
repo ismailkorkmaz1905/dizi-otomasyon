@@ -1,0 +1,1753 @@
+0001 Aduh, ambil satu aja, Hülya. Hop!
+0002 - Tante Nermin, deh.|- Nak, kok lama?
+0003 - Siapa yang datang?|- Aku juga bingung. Kurirnya salah alamat.
+0004 Oh.
+0005 Mau cokelat?
+0006 Iya.
+0007 Gülizar, ke sini sebentar.
+0008 Ke mana?
+0009 Ada apa?
+0010 - Kalian mau ngapain di dalam?|- Jangan gitu, ah.
+0011 Ayo, cepat sini.
+0012 Aku ambil satu, ya.
+0013 - Ambil yang ini.|- Ini? Iya. Jangan gitu, Ma.
+0014 Sini, sini.
+0015 Gülizar, siap dengar?
+0016 - Belum.|- Emang susah buat siap dengar ini.
+0017 Aduh, Hülya. Sekali ini aja langsung bilang. Jangan bikin aku penasaran.
+0018 Gülizar.
+0019 Kita bakal balik ke rumah itu jauh lebih cepat. Posisi kita juga lebih kuat.
+0020 Ya Allah, aku bisa pingsan. Bilang aja, dong.
+0021 - Neslihan bukan anak Fikret.|- Apa?
+0022 Gimana?
+0023 Heboh, kan?
+0024 Dek, ini sih bukan bom lagi. Ini rudal!
+0025 - Tahu dari mana?|- Coba tebak siapa yang datang tadi?
+0026 - Mediha. Aku lihat kok.|- Oh, lihat.
+0027 Iya.
+0028 Mediha yang datang.
+0029 - Dia datang cuma buat bilang itu?|- Iya.
+0030 Pantes Mediha nggak suka Nisan. Sekarang aku ngerti semuanya.
+0031 Tahu apa lagi katanya?
+0032 Katanya sebelum kebakaran, Nisan mau cerai.
+0033 Kok bisa?
+0034 - Bukannya mereka saling cinta banget?|- Rupanya nggak.
+0035 Nisan punya pacar waktu itu.
+0036 Ya ampun.
+0037 Dek.
+0038 Kalau gitu, siapa ayahnya Neslihan?
+0039 Itu yang bakal kita cari tahu, Gülizar.
+0040 Kita lihat apa Bu Nisan masih bisa tinggal di rumah itu.
+0041 Tos!
+0042 Udah baikan?
+0043 Aku baik-baik aja.
+0044 Kok kamu pucat banget tadi?
+0045 Siapa pria itu, Fikret?
+0046 -
+0047 Ayahnya Hülya.
+0048 Ayahnya Hülya?
+0049 Iya, sayangnya.
+0050 Dia juga bikin masalah.
+0051 Dia mau apa darimu?
+0052 Uang.
+0053 Apa lagi?
+0054 Dasar bajingan mata duitan.
+0055 Ya udah,
+0056 jangan pikirin itu sekarang. Kamu udah cukup banyak masalah.
+0057 Aku tahu dia bikin kamu gelisah.
+0058 Sejak kamu pulang, aku belum bisa bikin kamu tenang.
+0059 Padahal ini rumahmu sendiri.
+0060 Fikret.
+0061 Kamu udah punya kehidupan baru.
+0062 Terus aku tiba-tiba datang.
+0063 Wajar kalau jadinya begini.
+0064 Jangan sedih, ya?
+0065 Jangan khawatirin aku. Kamu...
+0066 udah di sini. Itu cukup buat bikin kita bahagia.
+0067 Ayo,
+0068 istirahat dulu di atas.
+0069 Aku nyusul sebentar lagi.
+0070 - Iya.|- Ayo.
+0071 Haldun.
+0072 Ada satu hal lagi yang harus segera kita selesaikan.
+0073 Saya mau cerai dari Hülya.
+0074 Sudah membicarakannya dengan Bu Hülya, Pak? Apa beliau tahu?
+0075 Belum. Saya belum bicara dengannya.
+0076 Terus terang, saya rasa Bu Hülya tidak akan mudah setuju.
+0077 Kemungkinan besar proses cerainya akan alot.
+0078 Artinya akan makan waktu.
+0079 Saya tahu, Haldun. Saya tahu.
+0080 Tadinya saya kira kami butuh waktu.
+0081 Saya salah besar.
+0082 Kami tidak punya waktu untuk dibuang.
+0083 Siapkan kesepakatan yang adil bagi Hülya. Lakukan yang perlu.
+0084 - Baik, Pak Fikret. Tenang saja.|- Terima kasih.
+0085 Pagi, semua.
+0086 - Pagi, Papa.|- Pagi.
+0087 Silakan.
+0088 Ada yang mau aku bicarain sama kalian.
+0089 Ada apa, Papa?
+0090 Semalam aku bicara sama pengacara.
+0091 Dia lagi siapin kesepakatan yang adil buat Hülya, dan aku...
+0092 - Aku bakal cerai sama Hülya.|- Lega! Akhirnya kita bebas dari dia.
+0093 Kamu yakin, Fikret?
+0094 Aku nggak mau kamu merasa terpaksa cuma karena aku balik.
+0095 Entah apa yang kamu impikan waktu nikah sama dia.
+0096 Kok Mama bilang begitu?
+0097 Kita tahu dia orangnya kayak apa.
+0098 Kita juga tahu apa yang dia incar di rumah ini.
+0099 Nisan.
+0100 Aku sering nanya itu ke diri sendiri. Aku udah bilang ke kamu.
+0101 Entah karena dia mirip kamu atau karena memang dirinya, tapi aku...
+0102 Aku cinta Hülya.
+0103 Iya, aku cinta dia.
+0104 Tapi sekarang kamu udah balik.
+0105 Semua berubah. Aku harus milih. Nggak bisa begini.
+0106 Makanya,
+0107 aku bakal cerai dari Hülya. Ini yang harus kulakuin.
+0108 Jadi tugas Hülya di rumah ini udah selesai.
+0109 Begitu, Pak Fikret?
+0110 Iya, Sarp.
+0111 Tepat sekali.
+0112 Siapa tahu, Nak. Siapa tahu.
+0113 Mungkin tugasku yang udah selesai.
+0114 Hülya udah tahu?
+0115 Hari ini aku bilang.
+0116 - Aku ke kantor dulu.|- Aku antar ke depan.
+0117 Kenapa kamu marah?
+0118 Kenapa kamu belain Hülya?
+0119 Aku nggak bela Hülya.
+0120 Aku nggak boleh ngomong?
+0121 Woi, kenapa sih kalian begini? Kenapa gue nggak boleh masuk?
+0122 Jangan seenak jidat kalian, woi.
+0123 Denger.
+0124 Fikret bilang ke gue,
+0125 "Pa," katanya. Dia panggil gue Pa Salih. Gue kan mertuanya.
+0126 "Pa, kalau mereka bikin masalah, aku pecat mereka," katanya.
+0127 Gue bilang, "Tunggu, Nak. Tenang dulu."
+0128 Gue bilang kalian anak muda yang cuma cari makan.
+0129 Gue bilang gue suka kalian. Gue udah belain kalian. Balasannya apa?
+0130 Maaf, Pak Salih. Perintah Pak Fikret jelas. Bapak tidak boleh masuk.
+0131 Fikret.
+0132 Masa begini terus, sih?
+0133 Gue nggak mau ketemu Fikret! Nggak mau, woi!
+0134 Gue mau ketemu Bu Nisan, ngerti? Sana bilang!
+0135 Maaf, itu tidak bisa, Pak Salih.
+0136 Lo belum bilang juga, kan?
+0137 Sana bilang, "Bu Nisan,
+0138 Pak Salih mau bicara empat mata."
+0139 Kalau dia nggak mau, gue cabut. Ayo, woi.
+0140 Gue langsung ngeloyor begini.
+0141 Ini kasih ke penjahit juga.
+0142 Bu Nisan, Pak Salih ingin bertemu.
+0143 Dia di gerbang. Satpam melarangnya masuk.
+0144 Dia minta kami langsung mengabari Ibu.
+0145 Baik.
+0146 Suruh masuk.
+0147 Ajak ke ruang tamu. Saya turun.
+0148 Nisan.
+0149 Nah,
+0150 angkat dong, Dek. Ayo angkat teleponnya.
+0151 Halo?
+0152 Bisa keluar, Hülya? Aku di depan rumah.
+0153 Oke, aku keluar.
+0154 Katanya apa?
+0155 - Dia udah di depan.|- Oke.
+0156 Jangan sampai kelihatan gugup, ya? Santai aja. Biar
+0157 dia yang ngomong dulu, ya?
+0158 Ayo, Dek.
+0159 Ayo, Dek.
+0160 Kamu pasti bisa.
+0161 Pak Nihat, bisa tinggalkan kami sebentar?
+0162 Apa kabar?
+0163 Buruk.
+0164 Aku juga.
+0165 Kenapa ke sini, Fikret?
+0166 Kamu mau bilang apa?
+0167 Wah!
+0168 Udah bertahun-tahun.
+0169 Bu Nisan masih sama aja, ya.
+0170 Kok bisa nggak berubah sama sekali?
+0171 Masih secantik dulu.
+0172 Mediha.
+0173 Bisa tinggalin kami berdua?
+0174 Kenapa?
+0175 Bu Mediha di sini aja.
+0176 Kalau tiga orang udah tahu,
+0177 namanya bukan rahasia, kan?
+0178 Lihat tuh, langsung pergi.
+0179 Kemarin ketemu pun nggak sempat ngobrol.
+0180 Fikret langsung, "Kamu baik-baik aja, Sayang? Kenapa?"
+0181 Lo tuh, ya...
+0182 Begitu lihat gue di depan Fiko,
+0183 lo langsung ciut.
+0184 Iya, kan?
+0185 Udah, jangan bahas aku.
+0186 Anakmu ngapain di rumah ini?
+0187 Kamu yang masukin dia, kan?
+0188 Nggak.
+0189 Gue sama sekali nggak tahu. Tapi,
+0190 gue sendiri belum tentu bisa sejauh itu.
+0191 Gue juga baru tahu belakangan.
+0192 Kamu bohong.
+0193 Anakmu licik, sama kayak kamu.
+0194 Kalian rencanain bareng, kan?
+0195 Hülya, aku...
+0196 Aku udah mikirin ini berulang kali.
+0197 Aku putuskan ini yang terbaik buat kita berdua.
+0198 Apanya?
+0199 Kita cerai.
+0200 Cerai...
+0201 Semalam aku minta pengacara siapin kesepakatan yang adil buat kamu.
+0202 Kamu udah ke pengacara.
+0203 Aku nggak diajak ngomong?
+0204 Kenapa aku pulang ke sini, Fikret?
+0205 Karena di rumah itu aku merasa kayak orang luar, padahal aku istrimu.
+0206 Aku nunggu kamu sadar sikapmu bikin aku sakit hati.
+0207 Eh, kamu malah ke pengacara.
+0208 Ini berat juga buat aku, Hülya. Berat banget.
+0209 Ingat ucapanmu waktu kita nikah?
+0210 Aku percaya semua omonganmu. Kita bangun hidup bareng.
+0211 Aku bayangin masa depan kita.
+0212 Terus sekarang gimana?
+0213 Jawab aku.
+0214 Kamu yang nyuruh anakmu deketin Fikret?
+0215 Nggak, udah gue bilang. Gue sama sekali nggak tahu.
+0216 Tapi ya...
+0217 Anak gue, Hülya, persis kayak gue.
+0218 Dia pasti udah nyium bau duit. Tinggal ikutin baunya sampai ketemu Fikret.
+0219 Lo lagi nggak ada.
+0220 Ya dia jerat Fikret.
+0221 Dia tahu soal kita?
+0222 Kita?
+0223 Dia tahu...
+0224 apa nggak?
+0225 Penting, ya.
+0226 Kalau lo pengin banget tahu dia tahu atau nggak soal kita,
+0227 kasih gue 500.
+0228 Baru gue kasih tahu.
+0229 Tunggu di sini.
+0230 Gue tunggu.
+0231 Andai kamu nggak pernah masuk ke hidupku.
+0232 Andai kamu nggak pernah bilang semua hal manis itu.
+0233 Kamu benar,
+0234 kamu benar.
+0235 Kalau lagi hancur, kadang orang nggak bisa mikir jernih.
+0236 Berapa pun umurnya.
+0237 Kamu tahu yang dialami Nisan, Hülya.
+0238 Gimana aku bisa ninggalin dia sendirian?
+0239 Kamu mungkin udah nyerah soal kita, tapi aku belum.
+0240 Maaf aja.
+0241 Aku nggak mau cerai.
+0242 Kamu nggak bisa mutusin ini sendiri.
+0243 Nggak segampang itu.
+0244 Kamu bakal bayar karena udah patahin hatiku.
+0245 Nah, gitu dong.
+0246 Sekarang jawab aku.
+0247 Dia tahu soal kita?
+0248 Nggak, dia nggak tahu.
+0249 Dia nggak tahu apa-apa.
+0250 Tapi, Bu Nisan...
+0251 Mau gue bilang sesuatu?
+0252 Gue nggak pernah lupain lo.
+0253 Enyah!
+0254 Iya, gue pergi.
+0255 Lo nggak nyuguhin apa pun.
+0256 Lo masih utang traktiran sama gue.
+0257 Pergi.
+0258 - Pergi!|- Udah balik? Dia nyesel banget, kan?
+0259 Dia udah gugat cerai.
+0260 Dia mantap. Aku udah dicoret dari hidupnya.
+0261 Apa?
+0262 Masa sih?
+0263 Ya udahlah, Dek. Ambil yang jadi hakmu, terus pergi.
+0264 Mau gimana lagi?
+0265 Siapa tahu tunjangan cerainya gede banget, kan?
+0266 Nggak segampang itu.
+0267 Namaku Hülya.
+0268 Kubikin dia nyesel pernah lahir dan pernah kenal aku.
+0269 Bakal kubongkar wajah asli istri yang dia puja itu.
+0270 Biar dunianya sekalian hancur.
+0271 Eh, lihat.
+0272 Jale dan Erim datang.
+0273 - Selamat datang.|- Terima kasih.
+0274 - Sini kubantu.|- Tunggu.
+0275 Nak.
+0276 Kamu ngapain? Lupa lagi berbadan dua?
+0277 Biarin aja, Bu Jale. Dia nggak bakal kenapa-kenapa.
+0278 Halo juga, Bu Nermin.
+0279 Kita bareng lagi. Sumpah,
+0280 aku kangen.
+0281 Pakai sandalnya.
+0282 Aduh.
+0283 Ya Allah, Ya Rabb. Ini ujianku. Sungguh.
+0284 Halo.
+0285 Jangan gitu, ah.
+0286 Aku senang banget, kok.
+0287 Kita pakai piyama dan beli kuaci lagi, kayak dulu.
+0288 Terus kita makan kuaci.
+0289 - Jadi kita pakai kamar yang dulu lagi?|- Nggak.
+0290 Kali ini kami siapin kamar VIP buat kamu.
+0291 - Itu nggak kepikiran.|- Hülya udah balik, Ma. Gimana?
+0292 Iya ya, Nak. Ma nggak kepikiran sama sekali.
+0293 Maaf, ya. Aku nggak bisa sekamar sama orang lain.
+0294 Oh, masa?
+0295 Padahal kami udah nggak sabar mau sekamar sama kamu.
+0296 Udah, jangan ribut. Nanti malam aku tidur di rumah Gülizar.
+0297 Ma, kita juga bareng seharian.
+0298 Wah, bagus banget idemu, Hülya.
+0299 Udah, taruh barang kalian di kamar.
+0300 - Habis itu kita bahas nikahannya. Ayo.|- Nikahan apa?
+0301 Pesta sunatan, Nak. Kami mau kasih emas buat kamu.
+0302 Ngomong apa kamu? Jangan bikin aku gila.
+0303 Udah, Tante Nermin, jangan marah. Kami baru aja sampai.
+0304 Erim, ambil tasmu.
+0305 - Tasmu.|- Nak.
+0306 Bu Jale,
+0307 beresin barang Ibu dulu. Habis itu kita duduk ngopi bareng.
+0308 Wah, ide bagus, Sayang.
+0309 Nermoş, bikinin kopi, ya. Aku segera balik.
+0310 Eh, maaf.
+0311 - Ya Allah, ada-ada aja.|- Permisi.
+0312 Boleh saya tanya sesuatu?
+0313 Kenapa Nona panggil saya?
+0314 Kalau ini masih soal pekerjaan...
+0315 Bukan.
+0316 Lalu?
+0317 Entahlah.
+0318 Kayaknya aku ngerasa kesepian.
+0319 Ada masalah?
+0320 Nggak.
+0321 Justru sebaliknya.
+0322 Mama udah kembali.
+0323 Papa bahagia.
+0324 Sarp mulai kerja.
+0325 Akhirnya kami bebas dari Hülya.
+0326 Semua berjalan sesuai keinginanku.
+0327 Entahlah.
+0328 Orhan.
+0329 Aku nggak punya teman sejati, tahu nggak?
+0330 Saya tahu.
+0331 Itu sebabnya Hülya gampang sekali memanfaatkan Nona.
+0332 Kelihatan banget, ya?
+0333 Sedikit.
+0334 Belum lagi teman-teman kayak İlayda.
+0335 Kamu nggak kasihan sama aku, ya?
+0336 Mau saya bohong?
+0337 Nggak, jangan.
+0338 Aku muak dibohongi.
+0339 Apalagi kalau alasannya demi kebaikanku.
+0340 Kayak tadi pas aku telepon kamu.
+0341 Aku telepon karena pengin.
+0342 Aku nggak mikir apa aku bakal ganggu,
+0343 kamu mau ketemu aku atau nggak,
+0344 atau kamu datang cuma karena nggak tega nolak aku.
+0345 Aduh!
+0346 Kangen juga sama suasana sederhana begini.
+0347 - Hah?|- Iya.
+0348 Minggir, aku mau lewat.
+0349 Lho!
+0350 Eh!
+0351 Terus mana kopinya, Nermoş?
+0352 Mulai sekarang,
+0353 urusan kopi tanggung jawabmu, Jale.
+0354 Eh,
+0355 apa?
+0356 Jangan pura-pura nggak dengar.
+0357 Banyak orang di sini. Kamu juga harus bantu-bantu.
+0358 Kamu udah bukan tamu, Sayang.
+0359 Ya udah.
+0360 - Mesin kopinya mana?|- Mesin kopi apaan?
+0361 Buat kopi Turki ngapain pakai mesin? Sana,
+0362 ambil panci kopi di dapur.
+0363 Masukin kopi sama air, aduk. Beres.
+0364 Kenapa Ibu pikir saya bisa bikin kopi pakai panci, Bu Nermin?
+0365 Kita udah di zaman modern. Siapa yang masih bikin kopi pakai panci?
+0366 Udah, Tante Nermin. Kali ini aku aja yang bikin.
+0367 Duduk, duduk.
+0368 Nanti kamu berantakin. Biar aku aja.
+0369 Aduh.
+0370 Kamu ngapain di sini, Hülya?
+0371 Kamu sama Fikret jadi ribut sejak Nisan datang?
+0372 Nggak. Apa hubungannya?
+0373 Dia baru pulang.
+0374 Setelah dua tahun, saya kasih dia waktu cari rumah baru.
+0375 Saya bakal segera balik, kok.
+0376 -
+0377 - Iya.|- Bagus deh.
+0378 Bu Jale, katanya Ibu dulu temenan sama Nisan, ya?
+0379 - Iya. Kami berteman bertahun-tahun.|- Oh.
+0380 Aku udah kenal mereka sejak dia pacaran sama Fikret.
+0381 Dulu mereka kayak apa?
+0382 Fikret tergila-gila sama Nisan.
+0383 Nisan bilang mau apa,
+0384 besoknya udah ada di rumah. Bayangin aja.
+0385 -
+0386 Mereka nggak pernah ada masalah?
+0387 Maksud saya, kayak...
+0388 berantem, cemburu, atau apa gitu.
+0389 Nggak.
+0390 Bu Jale, kan ada berita katanya Nisan punya pacar.
+0391 Makanya saya tanya.
+0392 Aku nggak tahu apa-apa soal itu.
+0393 Tapi...
+0394 kalau nggak ada api,
+0395 nggak ada asap.
+0396 Nih, kopinya.
+0397 Aduh, Bu Nermin.
+0398 - Nih, ambil.|- Terima kasih banyak.
+0399 Aduh!
+0400 Erim, lihat ini. Cantik banget, kan?
+0401 Cantik,
+0402 cantik.
+0403 Ma bisa jahit ini dalam dua hari.
+0404 Kita harus pilih tanggal. Aku mau nikah sebelum perutku kelihatan.
+0405 Oke.
+0406 Nanti kita tentuin.
+0407 Kita perlu sewa gedung juga. Ada tempat murah banget di sekitar sini.
+0408 Keponakan Tante Zehra nikah di sana. Mereka puas banget.
+0409 Oke, oke. Itu juga kita urus.
+0410 - Gedung... Kamu bilang gedung?|- Iya.
+0411 Ada pilihan pakai katering atau nggak. Kita nggak usah pakai.
+0412 Harga udah termasuk minuman, musik, sama kue.
+0413 - Oke.|- Kalian ngapain di sini?
+0414 Nggak ada apa-apa, Ma. Lagi bahas nikahan.
+0415 Nggak boleh.
+0416 Sebelum resmi menikah,
+0417 kalian nggak boleh berduaan di kamar.
+0418 Ikut Ma ke luar.
+0419 Ayo.
+0420 Gedung resepsi...
+0421 Ujung-ujungnya gedung resepsi.
+0422 Erim.
+0423 - Ada apa?|- Sarp, lagi senggang? Ketemuan, yuk.
+0424 Kenapa? Ada masalah?
+0425 Aku sumpek banget. Harus keluar sekarang.
+0426 Mau cari angin. Nanti aku ceritain.
+0427 Oke, ke sini aja. Aku di rumah, lagi beres-beres.
+0428 Sampai ketemu.
+0429 Silakan.
+0430 Makasih, Mediha.
+0431 Selamat makan.
+0432 Bu Nisan,
+0433 apa yang terjadi?
+0434 Kenapa Salih datang? Apa maunya?
+0435 Duduk, Mediha. Kita ngobrol sebentar.
+0436 Katanya datang minta uang.
+0437 Entah apa mau dia sebenarnya. Mediha, aku harus gimana?
+0438 Saya juga tidak tahu, Bu Nisan.
+0439 Posisi Ibu serba sulit.
+0440 Setelah bertahun-tahun, kukira semua udah selesai.
+0441 Pas aku pikir bisa lanjutin hidup seperti dulu,
+0442 ternyata Hülya anak Salih, dan pria itu bisa masuk ke sini sesukanya.
+0443 Apa semua ini bener-bener kebetulan?
+0444 Begini...
+0445 Jangan salah paham, Bu.
+0446 Selama Salih masih di sekitar sini, Ibu berisiko kalau tetap bersama Pak Fikret.
+0447 Maksudmu apa?
+0448 Hari ini Ibu bayar dan suruh dia pergi. Besok dia akan datang lagi.
+0449 Lusa datang lagi.
+0450 Apa kata Ibu tiap kali Pak Fikret tanya?
+0451 Kalau dia datang saat Ibu tidak ada? Kalau dia berdua saja dengan Pak Fikret?
+0452 Mediha, udah. Tolong diam.
+0453 Kalau aku temui Hülya?
+0454 Fikret memang mau cerai, tapi kayaknya dia susah
+0455 diajak setuju.
+0456 Mungkin aku bisa bujuk dia.
+0457 Sekalian biar Salih nggak bisa kemari lagi.
+0458 Saya juga rasa Hülya tidak mudah dibujuk.
+0459 Saya tahu betul apa yang dia lakukan untuk masuk ke rumah ini.
+0460 Mana mungkin dia berubah pikiran cuma karena Ibu yang minta?
+0461 Aku tetap mau coba.
+0462 Apa ruginya?
+0463 Terserah Ibu.
+0464 Ambil lapnya. Bersihin bagian bawahnya sampai bersih. Ya ampun!
+0465 - Bawahnya penuh debu, tahu!|- Siapa juga yang lihat, Bu Nermin?
+0466 Aku nggak bakal bilang ada debu. Ini rahasia kita.
+0467 Ya ampun, gini cara kamu nyuruh pegawaimu kerja selama ini?
+0468 Ayo, kerja yang bener.
+0469 Aduh, berat banget.
+0470 Aku mau duduk lima menit, Bu Guru...
+0471 Eh, Bu Nermin. Jangan ganggu dulu, ya. Aduh.
+0472 Kamu ngapain di situ? Kerjaan kita masih banyak.
+0473 - Kita mau bersihin kaca.|- Ibu gila? Lagi mendung.
+0474 Kalau hujan, sia-sia kerja keras kita.
+0475 Kita pekerja. Masa kita diam aja dan nggak nuntut hak?
+0476 Jale, ngomong apa sih kamu?
+0477 Mana aku tahu.
+0478 Aduh, lima menit aja jangan ganggu aku. Tolong.
+0479 Udah, ayo berdiri.
+0480 Besi yang dipakai jadi mengilap. Ayo.
+0481 Aku nggak mau jadi besi.
+0482 Aku mau jadi berlian. Aku mau jadi emas.
+0483 Oh ya?
+0484 - Dengar, Jale.|- Jangan! Jangan deket-deket!
+0485 Cepat sini! Mau ke mana kamu?
+0486 - Aduh, Bu Nermin.|- Jale.
+0487 Aduh, kalian...
+0488 Tolong selamatin aku dari perempuan itu!
+0489 Ada apa, Bu Jale?
+0490 - Buka pintunya!|- Bu Nermin, aku mau ngobrol bentar.
+0491 Tolong izinkan aku sebentar.
+0492 Lagi pula ini kamar pribadiku. Tolong hargai privasiku.
+0493 Nanti aja ngobrolnya. Kerjaan masih banyak.
+0494 - Sini, ini harus beres!|- Lima menit aja, Bu Nermin!
+0495 Aku kasih lima menit. Jangan lebih.
+0496 Awas, ya! Lewat dari itu, kusamperin kamu!
+0497 Dengar?
+0498 Dasar pemalas.
+0499 Aduh.
+0500 Ini apaan sih?
+0501 Hari pertama aja aku udah tepar.
+0502 Badanku sakit semua.
+0503 Aduh,
+0504 Nisan aja kayaknya nggak sesiksa ini disekap orang bertopeng di gubuk itu.
+0505 Gubuk apa, Bu Jale?
+0506 Apa?
+0507 Nisan disekap di gubuk?
+0508 Oh, gitu?
+0509 Wah.
+0510 Aku bilang begitu tadi?
+0511 Ibu tahu dari mana soal orang bertopeng?
+0512 Aku bilang bertopeng?
+0513 Mungkin aku dengar dari TV.
+0514 Kami ngikutin semua berita soal Nisan, Bu Jale.
+0515 Nggak ada berita begitu.
+0516 Nggak ada?
+0517 Sama sekali?
+0518 Sama sekali nggak ada.
+0519 Lho.
+0520 Ya...
+0521 Berarti aku dengar dari orang lain.
+0522 - Bu Jale.|- Eh!
+0523 Bu Jale.
+0524 Pak Yusuf, silakan masuk kamar. Kita bicara nanti. Silakan.
+0525 - Bu Jale.|- Ya?
+0526 - Kepala Pak Yusuf kenapa?|- Apa? Siapa?
+0527 Pak Yusuf.
+0528 Waktu kepalanya diperban itu.
+0529 Dia nabrak pintu.
+0530 Bu Jale. Bu Jale.
+0531 Aduh, Bu Jale.
+0532 Ada yang mau Ibu ceritain ke saya?
+0533 Nggak.
+0534 Lima menitku kayaknya udah habis.
+0535 Aku bantu Bu Nermin bersihin kaca, ya.
+0536 Sebentar. Duduk dulu, Bu.
+0537 Coba Ibu ceritain dulu semuanya.
+0538 Hülya, Sayang.
+0539 Aku mesti cerita apa?
+0540 Gimana caranya Ibu nyulik Nisan.
+0541 Lho.
+0542 Hah?
+0543 Kamu sadar nggak ngomong apa tadi?
+0544 Mana mungkin aku ngelakuin itu?
+0545 Jadi Ibu sama Yusuf kerja sama nyulik dia.
+0546 Terus dua tahun Ibu mondar-mandir di sekitar Fikret
+0547 pura-pura nggak tahu?
+0548 - Hülya, Sayang.|- Dengar.
+0549 Oke.
+0550 - Coba aku telepon Fikret.|- Jangan! Jangan!
+0551 Dua tahun, Bu Jale. Dua tahun.
+0552 Kok Ibu bisa pinter banget akting?
+0553 Jangan-jangan Ibu psikopat, ya?
+0554 Aku juga punya alasan.
+0555 Tolong jangan asal ngomong kalau nggak tahu.
+0556 Oke.
+0557 Maumu apa?
+0558 Ibu harus masuk rumah itu, Bu Jale.
+0559 Ibu duduk dan ngobrol sama Nisan.
+0560 Kalian teman lama, kan? Bahas semuanya.
+0561 Terutama soal pernikahannya sama Fikret dan masa lalunya.
+0562 Habis itu Ibu ceritain semuanya satu per satu
+0563 ke saya.
+0564 Apa pun yang dulu dia rahasiain,
+0565 sekarang dia bakal cerita ke Ibu.
+0566 Iya, tapi...
+0567 kenapa dia mau percaya dan cerita semuanya ke aku?
+0568 Bu Jale kan jago ngorek rahasia orang. Saya percaya sama Ibu.
+0569 Sepakat?
+0570 Ibu pasti bisa.
+0571 Makasih.
+0572 Sini, biang masalah.
+0573 Nggak usah dilepas. Masuk aja.
+0574 Wah!
+0575 Kok kusut banget?
+0576 Nanti aku ceritain. Ada kopi atau apa gitu?
+0577 Nggak ada. Lagi beresin buku.
+0578 Ya udah, lupain.
+0579 Ada apa?
+0580 Aku mau nikah.
+0581 Apa?
+0582 Kamu cepat banget, Bro. Kali ini sama siapa?
+0583 Sama Sema.
+0584 Kok bisa? Aneh banget, Bro.
+0585 Bukannya heboh waktu lamaran kemarin?
+0586 Dia hamil.
+0587 - Oh!|- Iya.
+0588 Aku bakal jadi om?
+0589 Bro, aku mau jadi bapak. Masa bahas kamu jadi om?
+0590 Aduh.
+0591 Aku nggak tahu harus apa, Sarp.
+0592 Aku nggak pernah bayangin hidupku bakal begini.
+0593 Sekarang mimpimu udah bukan yang utama.
+0594 Ada anak yang harus diurus.
+0595 Kamu harus sadar, Bro.
+0596 Ini udah nggak bisa dibatalin. Mending kamu cepetan terima keadaan.
+0597 - Mulai lagi ceramah kayak kakak.|- Kita emang udah kayak saudara, Bro.
+0598 Selama ini aku sabar ngadepin kamu.
+0599 Iya juga, Bos.
+0600 Sema pasti semangat.
+0601 Banget.
+0602 Coba lihat matanya, berbinar-binar.
+0603 Dia cinta kamu.
+0604 Aku tahu.
+0605 Andai aku bisa seantusias dia.
+0606 Ya udah.
+0607 Paling nggak,
+0608 kamu udah aman.
+0609 Bahagia kan, sama Neslihan?
+0610 Nggak kepikiran punya anak...
+0611 berdua,
+0612 hah?
+0613 Nggak mau kasih Fiko cucu,
+0614 ya?
+0615 Aku mau kita punya anak. Banyak, malah.
+0616 Aku pengin punya keluarga besar.
+0617 Neslihan.
+0618 Kalau ada rezeki.
+0619 Kita lihat aja.
+0620 Iya, itu jelas.
+0621 Bro.
+0622 Kangen juga sama kamu.
+0623 Aku juga kangen, Bro.
+0624 Makasih.
+0625 Selamat datang, Sayang.
+0626 Makasih.
+0627 Sini.
+0628 Fikret, kenapa? Kok murung?
+0629 Hari ini aku temui Hülya.
+0630 Dia nggak mau cerai.
+0631 Nggak ada peluang sama sekali?
+0632 Nggak.
+0633 Tentu dia marah banget.
+0634 Dia kayaknya bakal ngotot. Aneh.
+0635 Nisan.
+0636 Kenapa Salih ke sini tadi?
+0637 Kamu tahu dari mana dia datang?
+0638 Kata satpam.
+0639 Aku juga lihat rekamannya.
+0640 Dari kamera?
+0641 Iya.
+0642 Kami pasang kamera di rumah buat keamanan. Sempat ada kejadian.
+0643 Kenapa kamu kasih dia uang?
+0644 Biar dia nggak ganggu kita, Fikret.
+0645 Kusuruh dia bujuk anaknya supaya mau cerai.
+0646 Kupikir mungkin Hülya mau dengar ayahnya.
+0647 Kamu...
+0648 nggak dengar tadi?
+0649 Nggak. Cuma ada gambar, nggak ada suara.
+0650 Oke.
+0651 Dia bilang sesuatu ke kamu.
+0652 Kamu marah banget.
+0653 Kenapa?
+0654 Dia nggak puas sama jumlah uangnya.
+0655 Makanya
+0656 aku jadi marah.
+0657 Nisan.
+0658 - Kamu nggak sembunyiin sesuatu dari aku, kan?|- Nggak, Fikret.
+0659 Oke.
+0660 Jangan berurusan lagi sama dia. Kalau ada apa-apa, suruh dia cari aku.
+0661 Iya, Sayang. Kamu benar. Tenang aja.
+0662 Kamu ngapain?
+0663 Biar kamu berhenti sibuk dan perhatiin suamimu.
+0664 Sekarang kita main, yuk.
+0665 Main?
+0666 Main apa?
+0667 Namanya "Favoritku".
+0668 Katamu kita belum cukup saling kenal, kan?
+0669 Anggap aja ini kursus kilat.
+0670 Oke.
+0671 Ayo.
+0672 Kita mulai. Aku yang nanya, terus kita jawab bareng.
+0673 Iya.
+0674 Ayo mulai.
+0675 Apa
+0676 makanan favoritmu?
+0677 - Mantı.|- Mantı.
+0678 - Serius?|- Iya.
+0679 Pertanyaan kedua. Musim favoritmu?
+0680 - Musim panas.|- Musim panas.
+0681 Masa sih?
+0682 Oke.
+0683 Pertanyaan ketiga.
+0684 Warna favorit?
+0685 - Putih.|- Putih.
+0686 Nggak percaya! Kita emang ditakdirkan buat satu sama lain.
+0687 Liburan ke pantai
+0688 atau ke gunung?
+0689 - Gunung.|- Pantai.
+0690 - Di gunung dua hari aja kamu nggak betah.|- Kenapa?
+0691 Karena di gunung
+0692 nggak ada mal, Bu Hülya.
+0693 Di resor ski juga ada toko kok, Pak Sarp.
+0694 Ayo, tanya lagi.
+0695 Oke, sebentar.
+0696 -
+0697 Bangun pagi
+0698 atau tidur sampai siang?
+0699 - Siang.|- Pagi.
+0700 Nah, persis tebakanku.
+0701 Susah ngikutin jadwalmu. Masih gelap aja udah disuruh bangun.
+0702 Ya udah, jangan.
+0703 Udah jelas. Kita nggak bakal cocok.
+0704 Walau nggak cocok, kamu cinta aku, kan?
+0705 Sarp?
+0706 Sarp?
+0707 Kenapa?
+0708 Nggak apa-apa.
+0709 Nggak ada apa-apa.
+0710 Kok tiba-tiba melamun?
+0711 Cuma agak capek kayaknya.
+0712 Aku senang banget kamu bikin ini, tahu?
+0713 Kamu sampai sadar aku lagi sedih.
+0714 Kamu baik banget.
+0715 Kamu selalu berusaha bantu orang.
+0716 Kamu baik banget, Sarp. Mana mungkin orang nggak percaya sama kamu?
+0717 Aku nggak sebaik itu, Neslihan.
+0718 Aku bersyukur nikah sama kamu.
+0719 Jale.
+0720 Resepsinya mau di mana?
+0721 Kalau sanggup bikin resepsi, mana mungkin kami numpang di sini, Bu Nermin?
+0722 Akad aja dulu.
+0723 Nanti kalau keuangan udah baikan,
+0724 kita bikin resepsi yang kamu mau.
+0725 Gimana?
+0726 Oke.
+0727 Kapan kamu mau beresin keuanganmu, Nak?
+0728 Nanti kalau bayinya lahir,
+0729 gimana biayain dia?
+0730 Nggak bisa jawab.
+0731 Kamu bisa urus ini, Jale.
+0732 Kak,
+0733 aku yang biayain resepsimu.
+0734 Tenang aja.
+0735 Nggak bisa, Hülya.
+0736 Kenapa?
+0737 Aku udah nurut. Masa resepsinya pakai uang Fikret?
+0738 - Ini buat kakakku, Erim.|- Aku tetap nggak mau.
+0739 Nanti kita bahas.
+0740 Jangan sedih.
+0741 Nanti aku urus.
+0742 Ayo habisin makannya. Habis itu kita minum teh di dalam.
+0743 - Oke.|- Oke.
+0744 Bu Jale, tolong beresin meja, ya.
+0745 - Tentu. Nggak usah makasih, kok.|- Iya, iya.
+0746 Sema, Sayang,
+0747 kamu yakin mau nikah?
+0748 Iya.
+0749 Kenapa Ibu tanya begitu?
+0750 Karena cinta bertepuk sebelah tangan bisa bikin gila.
+0751 Makanya aku tanya.
+0752 Apa?
+0753 Erim nggak cinta kamu.
+0754 Tapi kamu cinta dia, kan?
+0755 Lihat dia aja kamu udah deg-degan.
+0756 Kata Ibu dia bertahan demi bayi ini?
+0757 Ibu kasihan sama anak Ibu, kan?
+0758 Bukan, Sayang. Kamu salah paham.
+0759 Aku justru mikirin kamu.
+0760 Terlalu cinta sama seseorang
+0761 itu hal terburuk yang bisa kejadian dalam hidup.
+0762 Kok bisa?
+0763 Karena
+0764 sebagian dirimu lepas,
+0765 terus jadi bagian dari dia.
+0766 Nempel terus.
+0767 Kamu mulai ngelakuin hal yang dulu kamu sumpah nggak bakal lakuin.
+0768 Kamu mulai ngomong hal yang dulu nggak bakal kamu bilang.
+0769 Tahu-tahu kamu...
+0770 udah bukan dirimu.
+0771 Dia dorong kamu, buang kamu sejauh mungkin. Tapi kamu selalu kembali.
+0772 Karena sebagian dirimu udah terlanjur nempel sama dia.
+0773 Terus tahu-tahu,
+0774 kamu udah gila total.
+0775 Kamu baik banget, Sarp.
+0776 Mana mungkin orang nggak percaya sama kamu?
+0777 Lepas.
+0778 Semua ini...
+0779 semua ini salahmu.
+0780 Kamu ngapain?
+0781 Entahlah.
+0782 Aku bersyukur nikah sama kamu.
+0783 - Selamat makan.|- Nak.
+0784 Aku berangkat kerja.
+0785 Selamat makan, Kak.
+0786 Dah.
+0787 Aduh, aku juga.
+0788 - Semoga lancar, Nak.|- Sampai nanti.
+0789 - Dah, Kak.|- Semangat, Nak.
+0790 Semangat.
+0791 Pak Erim.
+0792 Sema udah berangkat kerja.
+0793 Kamu tinggal sama kami, kayak bapak rumah tangga.
+0794 Jadi sekarang bisa bantu kerjaan rumah, kan?
+0795 Dia benar, Erim. Masa kita mau numpang hidup sama calon istrimu?
+0796 Hari ini Mama minta Pak Yusuf cariin kamu kerjaan.
+0797 Nggak, Mama. Aku nggak bisa kerja buat orang lain.
+0798 Ya ampun. Kenapa?
+0799 Kerja dong, Nak.
+0800 Biasain susah sedikit. Lihat, ibumu aja bisa aku ajarin.
+0801 Aku mau
+0802 masukin cucian ke mesin.
+0803 - Beresin ini, ya, Jale?|- Iya.
+0804 Mau ke mana, Nak?
+0805 Ke kamar, mau bengong.
+0806 - Nggak boleh juga?|- Nggak. Dilarang.
+0807 Hari ini kamu cari tahu cara ngurus berkas nikahnya.
+0808 Sana, urus itu.
+0809 Nak.
+0810 Ayo.
+0811 Ya ampun.
+0812 Dia balik jadi ABG.
+0813 Mulutnya nyolot, mukanya jutek banget.
+0814 - Aduh.|- Kapan Ibu ke rumah Nisan?
+0815 Sore ini, kalau kerjaan dari ibumu udah beres.
+0816 Itu siapa?
+0817 Halo.
+0818 Keluar. Aku di jalan sebelah.
+0819 - Tolong beresin ini, ya.|- Iya, tentu.
+0820 Selamat makan.
+0821 Kamu ngapain di sini?
+0822 Aku kangen banget.
+0823 Aku nggak bisa.
+0824 Nggak bisa, Hülya. Aku nggak mampu.
+0825 Kucoba apa pun, tetap nggak.
+0826 Aku udah nyoba,
+0827 sungguh. Semua udah kulakuin biar bisa bahagia sama Neslihan,
+0828 tapi tetap nggak bisa.
+0829 Udah kucoba.
+0830 Tiap ngobrol sama dia, aku malah kepikiran kamu.
+0831 Hülya bakal ngapain, bakal bilang apa?
+0832 Ketawanya gimana?
+0833 Ekspresi mukamu yang lucu itu.
+0834 Kemarin dia bilang aku pria yang baik.
+0835 Dia percaya banget padaku.
+0836 Aku nggak sebaik itu.
+0837 Aku nggak mau jadi pria baik, Hülya.
+0838 Aku selalu utamain orang lain sampai lupa hidup buat diriku.
+0839 Aku juga berhak gila.
+0840 Dan sekarang aku pakai hak itu.
+0841 Jangan, Sarp.
+0842 Kamu pikir mudah lakuin dan bilang begini?
+0843 Aku tahu kamu nggak mau sama aku. Kamu pikir aku senang
+0844 datang dan bilang ini?
+0845 Tapi aku nggak bisa.
+0846 Beneran nggak bisa. Aku udah mau gila, kayak yang kubilang.
+0847 Aku udah nggak bisa ngadepin apa pun.
+0848 Semua udah di luar kendaliku.
+0849 Apalagi kendaliin diri.
+0850 Sekali pun kamu nggak pernah bilang cinta.
+0851 Karena kalau aku bilang,
+0852 aku nggak bisa mundur lagi, Hülya.
+0853 Nggak ada yang bisa pulihin aku.
+0854 Pak Nihat, turunkan saya di sini.
+0855 Saya antar sampai depan rumah, Bu Nisan.
+0856 - Tunggu di sini. Biar nggak mencolok.|- Baik.
+0857 Apa pernah sehari aja kamu pikir aku nggak cinta kamu?
+0858 Sehari pun aku nggak bisa sembunyiin ini dari kamu.
+0859 Jangan bilang.
+0860 Kalau kamu bilang, aku nggak bisa mundur.
+0861 Aku juga nggak bisa pulih lagi.
+0862 Aku bakal ninggalin dia.
+0863 Aku nggak sanggup terus begini.
+0864 - Jangan demi aku.|- Ini demi diriku.
+0865 Aku nggak bisa bohongin diri lagi.
+0866 Aku nggak tahan nggak meluk kamu.
+0867 Aku cinta mati sama kamu.
+0868 Kita pergi dari sini, Hülya?
+0869 Kita mulai hidup baru bareng?
+0870 Kita bangun tiap pagi bareng, mau?
+0871 Kasih aku waktu, Sarp.
+0872 Masih ada urusan. Aku nggak bisa pergi begitu aja.
+0873 Tolong pahami aku.
+0874 Kapan urusanmu beres?
+0875 Oke.
+0876 Semoga kamu nggak terlambat.
+0877 Ada apa? Ke mana tadi? Aku turun, kamu nggak ada.
+0878 Sarp datang.
+0879 Katanya apa?
+0880 Katanya dia cinta aku.
+0881 Akhirnya!
+0882 - Dia mau cerai dan ngajak aku pergi.|- Jawabmu apa?
+0883 - Aku minta waktu.|- Terus?
+0884 Dia bilang oke. Menurutmu?
+0885 Coba kamu lihat dia tadi.
+0886 Dek, kalau kamu cinta dia, kenapa nggak lupain urusan Fikret?
+0887 Jadi semua yang kualami sia-sia, Gülizar?
+0888 Aku dihina. Harga diriku diinjak-injak.
+0889 Terus aku mesti pergi seolah nggak ada apa-apa? Itu maksudmu?
+0890 Hülya.
+0891 Dek...
+0892 Apa semua ini sepadan sama sakit yang kamu rasain?
+0893 - Jadi aku nyerah aja?|- Dek, aku nggak nyuruh kamu nyerah.
+0894 Tapi dulu kamu tahu siapa yang kamu lawan.
+0895 Sekarang, kayaknya...
+0896 kamu lagi lawan dirimu sendiri.
+0897 Aduh.
+0898 Aku mau kabur sebelum Bu Nermin lihat.
+0899 - Ke rumah Nisan?|- Iya.
+0900 Eh...
+0901 Anu.
+0902 Kalian ada uang buat taksi?
+0903 - Pinjam ya.|- Nggak ada, Bu. Di bawah ada angkot.
+0904 - Angkot?|- Anggap aja kayak taksi, Bu Jale.
+0905 Tapi...
+0906 agak lebih
+0907 ramai.
+0908 Jadi nggak naik sendirian.
+0909 Konsepnya
+0910 berbagi sama orang lain.
+0911 Paham.
+0912 Kalau gitu, aku cabut.
+0913 - Kalau Bu Nermin tanya, aku nggak di sini.|- Iya.
+0914 Aduh, Jale. Lihat nasibmu, hujan-hujanan begini.
+0915 Bau dari mana ini?
+0916 Eh, dari aku.
+0917 Bau angkot nempel di badan.
+0918 Aduh...
+0919 Duh, duh...
+0920 Duh.
+0921 Aduh, nggak hilang-hilang.
+0922 Udah ngeresap ke badan.
+0923 Duh!
+0924 Aku malah bayar lagi. Harusnya mereka yang bayar aku.
+0925 Parfum Prancis kesayanganku.
+0926 Jauh-jauh datang dari Paris,
+0927 cuma buat sia-sia di angkot.
+0928 Sayang banget.
+0929 Aduh, aduh.
+0930 Ya Allah.
+0931 Aduh...
+0932 Kemewahan.
+0933 Kenyamanan.
+0934 Gemerlap.
+0935 Aku kangen kalian.
+0936 Duh!
+0937 Oh, Sayang.
+0938 Entah apa aja yang kamu alami di sana. Aku sedih banget ngebayanginnya.
+0939 Berat banget, Jale.
+0940 Aku nggak mau ingat-ingat lagi.
+0941 Iya,
+0942 tentu.
+0943 Ada kabar baru? Mereka belum ketemu orang yang nyulik kamu?
+0944 Belum, sayangnya.
+0945 Syukurlah.
+0946 Maksudku, insyaallah mereka segera ketangkep dan dihukum.
+0947 Kamu sama Fikret gimana? Udah kayak dulu?
+0948 Biar bisa kayak dulu,
+0949 - dia harus cerai dulu.|- Oh, iya.
+0950 Masih ada Hülya, ya.
+0951 Hülya nggak mau cerai?
+0952 Nggak.
+0953 Jale.
+0954 - Eh, Fikret.|- Selamat datang.
+0955 - Makasih. Aku mampir karena kangen.|- Oh ya?
+0956 Baguslah.
+0957 Sayang, satpam udah aku kasih perintah.
+0958 Salih nggak bisa masuk rumah ini lagi.
+0959 Salih?
+0960 - Siapa Salih?|- Ayahnya Hülya. Kemarin dia datang.
+0961 Dia ketemu Nisan dan minta uang. Ya udah.
+0962 Kenapa ayahnya Hülya mau ketemu kamu, Nisan?
+0963 Soal Hülya, ya begitulah.
+0964 Dia mau minta uang.
+0965 Udahlah, Sayang. Aku di kamar, ya.
+0966 Lho.
+0967 Tapi aneh banget, kan?
+0968 Kalau mau minta uang kan ke Fikret. Kenapa malah ke kamu?
+0969 Aduh, tolong, Jale.
+0970 Jangan bahas dia lagi. Aku jadi tegang.
+0971 Iya, tentu, ngapain juga ngomongin dia?
+0972 Saya pikir Nona suka lagu ini.
+0973 Sarp, kok teleponku nggak diangkat? Kamu di mana?
+0974 Neslihan, bisa ngobrol sebentar?
+0975 Sarp,
+0976 - ada apa? Kamu di mana?|- Di rumah kita. Bisa ke sini?
+0977 Sarp, ada apa?
+0978 Kita ngobrol pas kamu tiba, ya?
+0979 Oke, aku ke sana.
+0980 Kenapa, Sayang? Aku khawatir. Kenapa kamu nggak pulang?
+0981 Hei, udah datang.
+0982 Masuk, yuk. Kita ngobrol. Sini.
+0983 Ini penting.
+0984 Kamu bikin aku takut, Sarp.
+0985 Neslihan.
+0986 Aku udah mikir.
+0987 Udah kupikirin.
+0988 -
+0989 Aku nggak sanggup jalanin pernikahan ini lagi.
+0990 Menurutku lebih baik kita pisah.
+0991 Kemarin kita baik-baik aja.
+0992 Kok tiba-tiba bilang begini?
+0993 Kemarin kita nggak baik-baik aja, Neslihan. Malam sebelumnya juga.
+0994 Jadi kamu pura-pura selama ini?
+0995 Nggak.
+0996 Kamu nggak pernah cinta aku?
+0997 Nggak pernah bahagia sama aku?
+0998 - Aku sayang kamu.|- Kamu ngomong apa?
+0999 Aku sayang kamu, Neslihan, tapi bukan dengan cara yang kamu mau.
+1000 Kamu tahu aku bukan orang yang kamu cari.
+1001 - Aku nggak pernah ngeluh.|- Mungkin harusnya kamu ngeluh.
+1002 Harusnya nuntut lebih.
+1003 Habis pisah sama Erim, aku janji sama diriku.
+1004 Aku nggak bakal mohon supaya orang cinta sama aku lagi.
+1005 Kamu juga janji sama aku.
+1006 Kamu nggak bakal ninggalin aku. Kamu bakal selalu ada.
+1007 Aku minta maaf.
+1008 Maaf,
+1009 Neslihan.
+1010 Kalau cinta aja nggak cukup, terus perlu apa lagi, Sarp?
+1011 Aku nggak tahu,
+1012 Neslihan.
+1013 Sungguh nggak tahu.
+1014 Kalau tahu, pasti aku lakuin apa pun.
+1015 Aku aja yang bilang ke orang tuaku.
+1016 Kamu nggak usah ikut, ya?
+1017 Aku bilang begitu semua udah beres.
+1018 Oke.
+1019 Sampai jumpa.
+1020 Dia yakin cerainya nggak bakal lama. Santai banget dia.
+1021 Kok dia bisa yakin banget?
+1022 Dia nggak bilang.
+1023 Tapi aku kenal banget dia, Hülya.
+1024 Dia pasti tahu sesuatu.
+1025 - Ibu nggak bahas masa lalu?|- Udah coba, tapi dia nggak mau buka mulut.
+1026 Aku bakal sering ke sana. Lama-lama pasti kita tahu.
+1027 Yang menarik, ayahmu juga ke sana kemarin.
+1028 - Ayahku?|- Iya.
+1029 Bahkan...
+1030 Fikret sampai minta satpam jangan pernah izinin dia masuk lagi.
+1031 Dia juga nyuruh Nisan berhenti ketemu pria itu.
+1032 - Salih ketemu Nisan?|- Iya.
+1033 Aku juga kaget banget.
+1034 Aku sampai nanya, "Nisan, kamu ada urusan apa sama orang itu?"
+1035 Dia langsung tegang,
+1036 kelihatan nggak nyaman.
+1037 Dia langsung ganti topik.
+1038 Selamat datang.
+1039 Makasih.
+1040 Tanggal...
+1041 nikahnya udah kutentuin.
+1042 Lusa kita nikah di sini.
+1043 Serius?
+1044 Aku senang banget.
+1045 Kita beneran nikah lusa. Masih banyak yang harus aku siapin.
+1046 Kamu mesti siapin apa?
+1047 - Toh nikahnya di sini.|- Nggak bisa gitu. Rambut, make-up?
+1048 Ma juga mesti jahit gaunku.
+1049 Aku mau tunjukin sesuatu.
+1050 Lihat nih.
+1051 Lucu banget, kan?
+1052 Banget.
+1053 Bisa buat bayi laki-laki atau perempuan.
+1054 Aku pengin beli banyak dari sekarang, tapi Ma nggak kasih izin.
+1055 Katanya masih dini.
+1056 Kamu tahu,
+1057 sejak dulu aku mau
+1058 punya keluarga besar.
+1059 Malamnya makan bareng, akhir pekan pergi
+1060 jalan-jalan sama anak.
+1061 Bagus...
+1062 tuh. Kayaknya kita bakal
+1063 - hidup begitu.|- Aku terus yang cerita. Giliran kamu, ya.
+1064 Cerita apa?
+1065 Entahlah. Apa yang kamu impikan?
+1066 Ya, misalnya...
+1067 Rumah di New York.
+1068 Mobil sport merah yang keren.
+1069 Terus di pantai, gitu...
+1070 Ya, gitulah.
+1071 - Maksudmu apa?|- Bercanda.
+1072 Bercanda.
+1073 Anggap aja aku lagi bercanda.
+1074 Aku mau mandi dulu, ya.
+1075 Mumpung kamar mandi lagi nggak antre.
+1076 Aku mandi dulu.
+1077 Nanti kita ngobrol lagi.
+1078 Neslihan?
+1079 Kenapa, Ma?
+1080 Kamu kenapa?
+1081 Aku baik-baik aja.
+1082 Cuma kayaknya mau sakit.
+1083 Kok Sarp...
+1084 tiba-tiba pergi ke Izmir?
+1085 Kan aku udah bilang, dia ke ibunya.
+1086 Ma.
+1087 Aku mau tanya sesuatu.
+1088 Gimana Mama tahu Papa bener-bener cinta Mama?
+1089 Kok tiba-tiba nanya begitu?
+1090 Nggak apa-apa. Cuma penasaran.
+1091 Papamu...
+1092 bahkan ingat hal paling kecil soal Mama.
+1093 Misalnya, dia dengar lagu di suatu tempat.
+1094 Dia langsung ingat Mama.
+1095 Dia lihat sesuatu di jalan.
+1096 Langsung dia beli karena Mama pasti suka.
+1097 Manis banget.
+1098 Neslihan.
+1099 Kamu lagi ribut sama Sarp?
+1100 Nggak.
+1101 Aku nanya bukan karena itu.
+1102 Kami baik-baik aja.
+1103 Oke.
+1104 Istirahat, ya.
+1105 - Selamat tidur, Nak.|- Selamat tidur, Mama.
+1106 Saya pikir Nona suka lagu ini.
+1107 <i>♪ Rindu ♪</i>
+1108 <i>♪ Berharap bertemu dalam mimpi ♪</i>
+1109 <i>♪ Ingin menatapmu ♪</i>
+1110 <i>♪ Menanti dalam tidur ♪</i>
+1111 Aku suka banget.
+1112 <i>♪ Rindu ♪</i>
+1113 <i>♪ Rindu menciummu dari jauh ♪</i>
+1114 <i>♪ Ingin dicintai sekali lagi ♪</i>
+1115 <i>♪ Ingin dipeluk dan digenggam ♪</i>
+1116 Pelan-pelan. Pelan banget, ya.
+1117 Satu-satu, Ma. Iya, sini.
+1118 Taruh dua di sana. Dua di sana.
+1119 <i>♪ Seharian merindukanmu ♪</i>
+1120 Ada yang datang.
+1121 Tunggu, aku buka.
+1122 Hülya Özkaran.
+1123 - Ya, saya sendiri.|- Ada surat resmi. Bisa tanda tangan?
+1124 Selamat siang.
+1125 Nak.
+1126 Siapa tadi?
+1127 - Nggak apa-apa. Cuma paket.|- Oh, paket.
+1128 - Ini aku taruh juga.|- Iya, taruh yang rapi.
+1129 Tunggu, aku lihat dulu. Di sini aja kali, ya?
+1130 Lihat deh.
+1131 Bagian dalamnya udah rusak.
+1132 Aduh, berantakan banget.
+1133 Kenapa?
+1134 Dia udah gugat cerai.
+1135 Kita masih buang waktu, dia udah selangkah di depan. Lihat, kan?
+1136 Nggak bisa begini. Sekarang aku mau temui si Nisan itu.
+1137 Ayah Neslihan siapa pun, masa aku harus repot cari tahu?
+1138 Udah cukup.
+1139 Aku pergi, ya.
+1140 - Ma, aku keluar bentar.|- Mau ke mana, Nak?
+1141 Ada urusan kecil. Habis beres aku pulang.
+1142 Hülya, urusan apa? Kakakmu nikah hari ini.
+1143 Mama, tenang. Aku bakal balik.
+1144 - Aku pergi bentar, terus balik.|- Hülya, tolong cepat balik, ya.
+1145 Ini hari paling bahagia buat kakakmu.
+1146 Oke, aku janji. Tenang, aku pasti balik. Ya?
+1147 Oke.
+1148 - Lanjutin kerjaan kalian. Aku balik nanti.|- Iya, sana.
+1149 - Jangan telat.|- Oke.
+1150 Ada apa, Hülya?
+1151 Kenapa datang?
+1152 Ibu kayaknya buru-buru.
+1153 Iya.
+1154 Aku dan Fikret udah lama buang waktu.
+1155 Iya.
+1156 Fikret udah lama buang waktu, tapi beda urusan.
+1157 Mending aku tebus semua tahun yang hilang dengan bilang ke Fikret
+1158 kalau dia bukan ayah Neslihan. Gimana?
+1159 Kamu bilang apa?
+1160 Kenyataan.
+1161 Kenapa?
+1162 Kamu kira udah pinter nyimpen rahasia itu, ya?
+1163 Dengar, itu nggak benar.
+1164 - Simpan aja bohongmu, ngerti?|- Aku cuma ngulang omongan Bu Mediha.
+1165 - Apa?|- Iya.
+1166 Mediha yang bilang.
+1167 Tangan kananmu.
+1168 Orang yang paling kamu percaya di rumah ini.
+1169 Dia pegang semua rahasia rumah ini.
+1170 Jangan lihat begitu.
+1171 Aku tahu itu benar.
+1172 Udah bilang ke siapa?
+1173 Belum bilang ke siapa pun.
+1174 Dengerin.
+1175 Jangan bilang apa pun ke Neslihan. Dengar?
+1176 - Kalau kamu bilang, sumpah kubunuh kamu.|- Jangan ancam aku, Nisan.
+1177 Aku sendiri yang putusin.
+1178 Sekarang temuin Fikret. Bujuk dia supaya batalin cerainya.
+1179 Habis itu ambil kopermu dan enyah dari rumah ini.
+1180 Terus kamu...
+1181 masih istri Fikret,
+1182 tapi tetap selingkuh sama suami Neslihan?
+1183 Gitu?
+1184 Kemarin aku ke lingkunganmu mau ngobrol sama kamu.
+1185 Aku lihat kalian berdua.
+1186 Malah...
+1187 kalian ciuman.
+1188 Sekarang
+1189 coba pikir lagi, Hülya.
+1190 Kalau seorang istri selingkuh,
+1191 terus cerai,
+1192 apa yang dia dapat?
+1193 Apa yang hilang?
+1194 Kalau gitu, buka kartu aja.
+1195 Kita ceritain semua yang kita tahu ke Fikret.
+1196 Oke.
+1197 - Akhirnya kita berdua bakal kalah.|- Aku nggak bakal kalah.
+1198 Apa lagi yang bisa kamu menangkan, Hülya? Masih mau apa?
+1199 Rumah ini.
+1200 Sebagai ganti aku simpan rahasiamu. Lumayan adil, kan?
+1201 Nggak bakal.
+1202 Aku nggak bakal kasih rumahku ke kamu.
+1203 Semoga yang terbaik menang.
+1204 Ibu tega banget, Bu Mediha.
+1205 Kenapa?
+1206 Aku percaya banget sama Ibu. Hal sepenting itu nggak Ibu ceritain.
+1207 - Saya belum bilang apa?|- Nisan udah ceritain semuanya tadi.
+1208 - Semua?|- Iya.
+1209 - Kamu biasa aja setelah dengar semuanya?|- Terus aku harus gimana?
+1210 Jadi...
+1211 kamu nggak kaget ternyata kamu dan Neslihan saudara?
+1212 Kamu belum tahu.
+1213 Apa?
+1214 Kamu belum tahu. Sial, kamu jebak saya.
+1215 Saya lupa kamu licik kayak iblis.
+1216 - Saudara apa? Maksud Ibu?|- Udah, lepas.
+1217 Salih itu pacarnya Nisan?
+1218 - Pacar apa?|- Ibu sendiri bilang dia punya pacar.
+1219 Itu semua saya karang.
+1220 Saya ngarang itu biar kamu nggak curiga Salih itu ayahnya Neslihan.
+1221 Mereka ada apa sebenarnya?
+1222 Ayahmu...
+1223 - Dia memperkosa Bu Nisan.|- Ibu lagi main-main sama aku.
+1224 - Ibu bohong.|- Buat apa saya main-main?
+1225 Salih dulu kerja di rumah ini.
+1226 Dia biasa benerin barang di rumah. Terus...
+1227 - Suatu malam, pas Pak Fikret lagi dinas...|- Diam.
+1228 Diam.
+1229 Ibu bohong sama aku.
+1230 Saya lihat sendiri apa yang pria keji itu lakukan ke Bu Nisan.
+1231 Paham?
+1232 Tapi syukurlah
+1233 yang lahir malaikat kayak Neslihan. Bukan iblis kayak kamu.
+1234 Sama Salih?
+1235 Jangan.
+1236 Jangan bilang.
+1237 Dengar? Jangan bilang. Saya nggak mau hidup Neslihan hancur.
+1238 Kamu dengar? Hülya.
+1239 Hülya, jangan.
+1240 Udah dapat surat cerainya?
+1241 Udah.
+1242 Akhirnya kami bebas dari kamu.
+1243 Kamu nggak apa-apa?
+1244 Kok lihat aku begitu?
+1245 Jaga diri, ya.
+1246 Neslihan, aku...
+1247 Hülya.
+1248 Kok kamu tega, Mediha?
+1249 Kok bisa kamu bilang sama si Hülya itu?
+1250 Aku percaya sama kamu. Kamu udah janji. Kamu bahkan bersumpah.
+1251 Kamu harus pergi.
+1252 Pergi pas kami lagi liburan. Jangan sampai Neslihan curiga.
+1253 Aku nggak mau lihat kamu di sini lagi.
+1254 Nah.
+1255 Tunggu, aku lihat.
+1256 Sarp.
+1257 - Selamat datang, Nak.|- Makasih, Kak Nermin.
+1258 - Cantik banget. Pakai krim?|- Iya, krim.
+1259 Udah, ah.
+1260 Aduh, Sayang.
+1261 Kamu juga...
+1262 Eh, aku nggak bisa bilang begitu sekarang, ya?
+1263 Ya udah, masuk, Nak.
+1264 Wah,
+1265 pengantinnya grogi, nih.
+1266 - Iya, dikit. Selamat datang.|- Bro. Ayo.
+1267 - Ayo.|- Kak Jale. Sarp.
+1268 - Semua udah siap?|- Iya, udah siap.
+1269 Bagus.
+1270 - Semua udah datang?|- Tinggal Hülya.
+1271 Dia keluar tadi pagi. Katanya sebentar, tapi belum pulang.
+1272 Aku telepon dia dulu.
+1273 Coba lihat.
+1274 Pengantin perempuannya datang.
+1275 Udah siap?
+1276 Siap.
+1277 Siap.
+1278 Anakku cantik banget.
+1279 Kamu suka?
+1280 Kamu cantik banget.
+1281 - Bro, bawa KTP-nya?|- Bawa.
+1282 Bagus. Ayo mulai.
+1283 Saudara Erim Korhanlı.
+1284 Tanpa paksaan dan atas kehendak sendiri, apakah Saudara menerima Sema
+1285 Sezginel sebagai istri?
+1286 Ya.
+1287 Saudari Sema Sezginel.
+1288 Tanpa paksaan dan atas kehendak sendiri, apakah Saudari bersedia menerima
+1289 Erim Korhanlı sebagai suami?
+1290 Kamu yakin mau nikah?
+1291 Karena cinta bertepuk sebelah tangan bisa bikin gila. Makanya aku tanya.
+1292 Erim nggak cinta kamu.
+1293 Tapi kamu cinta dia, kan?
+1294 Lihat dia aja kamu udah deg-degan.
+1295 Kami belum dengar, Bu Sema.
+1296 Anak saya agak deg-degan.
+1297 Sema.
+1298 Tidak.
+1299 Apa?
+1300 Erim, aku nggak mau nikah sama kamu.
+1301 Sema.
+1302 Woi, ada apa ini?
+1303 - Nikahin anak gue diam-diam?|- Salih, keluar!
+1304 Kenapa gue harus keluar?
+1305 - Kalian nikahin anak gue diam-diam.|- Salih!
+1306 Dia nggak jadi nikah. Udah, keluar!
+1307 Kok nggak jadi nikah?
+1308 Hei!
+1309 Lo berubah pikiran? Lo nggak mau nikahin anak gue?
+1310 Pa, aku yang nggak mau.
+1311 Apa?
+1312 Mereka kaya, kan, Nak?
+1313 Mereka kaya!
+1314 - Kenapa kamu batalin? Dasar tolol!|- Bukan begitu.
+1315 - Emang tolol!|- Jangan bentak anakku!
+1316 Bertahun-tahun aku besarin dua anak di rumah ini.
+1317 Dua anak perempuan.
+1318 Waktu sakit, aku yang rawat. Aku.
+1319 Kalau lapar, aku yang kasih makan.
+1320 Berhari-hari, berbulan-bulan aku nunggu di gerbang sekolah mereka.
+1321 Kamu...
+1322 Pak Salih. Ayah mereka.
+1323 Pernah sekali...
+1324 Sekali aja, tolonglah,
+1325 pernah kamu tanya apa yang mereka butuhin?
+1326 Sekarang kamu malah datang.
+1327 Masih berani kamu datang ke rumah ini?
+1328 - Diam!|- Nggak mau!
+1329 - Bapak keluar juga.|- Udah, Nak, biarin.
+1330 Biar dia ngomong.
+1331 Biar dia keluarin semua unek-uneknya.
+1332 Salih, sekalian aja
+1333 tampar aku keras-keras. Ayo, tampar!
+1334 Biar semua lihat kamu ayah kayak apa
+1335 - dan suami kayak apa. Ayo.|- Sialan.
+1336 Gue bisa mati ketawa nih.
+1337 Pak Salih.
+1338 Pak Salih.
+1339 Pak Salih.
+1340 Salih.
+1341 Salih.
+1342 Pak Salih! Pak Salih! Pak Salih!
+1343 Pak Salih, Bapak dengar saya?
+1344 Bapak dengar saya?
+1345 Pak Salih! Pak Salih!
+1346 Pak Salih!
+1347 Pak Salih, Bapak dengar saya?
+1348 Pak Salih! Erim, cepat panggil ambulans!
+1349 Cepat! Jantungnya berhenti. Suruh mereka cepat! Pak Salih!
+1350 Halo? Halo. Jalan Gümüşçeşme.
+1351 Tolong kirim ambulans. Cepat!
+1352 40, 45, 50, 55, 60. Entahlah. Ada pria pingsan.
+1353 Jantungnya berhenti. Tolong cepat datang. Jalan Gümüşçeşme.
+1354 Ada apa ini?
+1355 Erim mana?
+1356 Ada apa di rumah ini?
+1357 Pa datang.
+1358 Sial.
+1359 Dia ngacauin semuanya lagi, kan?
+1360 Nggak.
+1361 Dia meninggal.
+1362 Kena serangan jantung.
+1363 Se-serius?
+1364 Dia meninggal.
+1365 Sarp udah berusaha keras, Hülya.
+1366 Ambulans juga datang.
+1367 Mereka udah berusaha, tapi...
+1368 Ma.
+1369 Mama.
+1370 Dia mau pegang tanganku.
+1371 Dia ulurin tangannya.
+1372 Dia tergeletak di lantai.
+1373 Dia ulurin...
+1374 tangannya.
+1375 Aku nggak pegang.
+1376 Aku nggak sanggup.
+1377 Udah, ya.
+1378 Kamu ke mana, Hülya?
+1379 Tahu nggak udah berapa kali aku telepon?
+1380 Ada surat dari Fikret.
+1381 Dia udah gugat aku cerai.
+1382 Aku ke sana, coba ambil apa yang bisa.
+1383 Seharian aku urusin soal rumah.
+1384 Kamu ngomong apa, Hülya?
+1385 Rumah apa?
+1386 Rumah Fikret.
+1387 Mereka bakal kasih aku rumahnya. Aku setuju cerai.
+1388 Aku nangis pakai gaun pengantin|di samping jasad Pa. Kamu malah
+1389 nawar rumah?
+1390 Satu hari aja, Hülya.
+1391 Satu hari.
+1392 Coba sekali aja pikirin orang lain selain dirimu.
+1393 Kak, rumah itu buat kita semua.
+1394 Kita bakal tinggal bareng.
+1395 Ma nggak perlu jahit lagi. Kamu juga bisa besarin anakmu dengan tenang.
+1396 Aku nggak mau.
+1397 Aku nggak mau uangmu atau rumahmu.
+1398 Hari ini aku cuma mau adikku ada di sisiku.
+1399 Aku mau kamu peluk aku waktu Pa meninggal. Itu aja yang aku mau hari ini.
+1400 Aku bilang "nggak" pas akad, tahu nggak?
+1401 Aku nggak sanggup nikah.
+1402 Terus...
+1403 tiba-tiba,
+1404 Pa datang.
+1405 Dia nyerang Ma.
+1406 Terus dia meninggal di depan mataku. Meninggal.
+1407 Dan kamu nggak tahu apa-apa soal itu.
+1408 Kamu datang malah bilang dapat rumah.
+1409 - Kak...|- Diam, Hülya! Cukup!
+1410 Ma.
+1411 Setidaknya Mama senang, ya.
+1412 Hülya.
+1413 Pernah Ma nangis ke kamu, Nak,
+1414 gara-gara nggak punya rumah begitu?
+1415 Hah?
+1416 Ma pernah kelaparan.
+1417 Ma kerja sampai pagi.
+1418 Pernah Ma bilang
+1419 kalian berutang sama Ma?
+1420 Kamu sendiri
+1421 yang bawa orang-orang itu ke hidup kita.
+1422 Lihat, nih.
+1423 Lihat jadinya.
+1424 Puas?
+1425 Sekarang kamu senang?
+1426 Rumah, katanya.
+1427 Nak.
+1428 Apa kurangnya kami buat kamu,
+1429 - sampai kita jadi begini?|- Ma...
+1430 Udah.
+1431 Hülya.
+1432 Dek.
+1433 Ayo, kita pergi.
+1434 Ya?
+1435 Kita cari angin sebentar.
+1436 Kamu beneran pergi ke rumah Nisan?
+1437 Gülizar.
+1438 Ternyata Neslihan itu saudaraku, tahu nggak?
+1439 Apa?
+1440 Dia anak Salih.
+1441 Kok bisa?
+1442 Aduh.
+1443 Aduh, aku kayak mau pingsan.
+1444 Gülizar.
+1445 Gülizar, tenang.
+1446 Gülizar, tarik napas.
+1447 - Lihat aku, Gülizar. Lihat aku.|- Iya, iya. Tunggu, pelan-pelan.
+1448 Kok bisa? Apa hubungan mereka?
+1449 Salih pernah kerja di rumah mereka dulu.
+1450 Nisan...
+1451 Dia perkosa Nisan.
+1452 Mediha udah tahu semuanya sejak awal.
+1453 Itu sebabnya dia benci aku.
+1454 Baru tahu hari ini.
+1455 Hari ini juga dia mati.
+1456 Kehendak Allah.
+1457 Dek.
+1458 Terus kamu mau gimana?
+1459 Bakal bilang ke Neslihan?
+1460 Nggak.
+1461 Kenapa?
+1462 Karena nggak seorang pun pantas punya ayah kayak Salih.
+1463 Dek.
+1464 Kamu yakin, Dek?
+1465 Neslihan itu saudaramu.
+1466 Kamu bakal tahu ini seumur hidup,
+1467 - tapi dia nggak tahu.|- Aku yakin.
+1468 Biar dia nggak tahu.
+1469 Nggak ada yang perlu punya saudara kayak aku juga.
+1470 Ayahnya Fikret.
+1471 Biar begitu aja.
+1472 Aku nggak mau lakuin itu.
+1473 Halo?
+1474 Aku udah ngobrol sama Mediha.
+1475 Dia udah cerita semuanya.
+1476 Beberapa hari lagi kami mau pergi lama.
+1477 Begitu pulang, kami pindah ke rumah lain.
+1478 Setelah kami pergi,
+1479 kamu boleh pindah ke sini.
+1480 Di kesepakatan cerai, rumah ini bakal atas namamu.
+1481 Jadi rumahnya punyamu.
+1482 Asal kamu tutup mulut.
+1483 Maaf, Pak Yusuf. Kami terus aja jadi beban Anda.
+1484 Masalah datang bertubi-tubi.
+1485 Erim malah bilang jangan sentuh dia hari ini. Maaf kami merepotkan lagi.
+1486 Bu Jale,
+1487 Ibu masih belum sadar?
+1488 Sadar apa?
+1489 Saya cinta Ibu.
+1490 Apa?
+1491 Sejak Ibu pergi, saya menunggu-nunggu Ibu pulang.
+1492 Ibu malah minta maaf karena merasa jadi beban.
+1493 Selama ini Ibu sungguh tidak sadar?
+1494 Nggak.
+1495 Lagian, apa sih yang pernah saya pahami dengan benar?
+1496 Saya...
+1497 lakuin semua ini
+1498 karena saya cinta Ibu.
+1499 Mestinya bilang dari dulu, Pak Yusuf.
+1500 Apa saya sudah terlambat?
+1501 Apa saya bilang begitu?
+1502 Ayo, kita berangkat. Perjalanan masih jauh.
+1503 Cerita, dong. Sejak kapan mulai jatuh cinta? Saya penasaran.
+1504 Jadi sekarang kita kayak Bonnie dan Clyde?
+1505 Hidup ini ya begitu. Satu pintu tertutup, pintu lain terbuka.
+1506 Kami sekeluarga mau liburan panjang.
+1507 Aku mau ketemu sebelum pergi.
+1508 Bagus buat kamu... Maksud saya, Nona.
+1509 Kapan Nona pulang?
+1510 Entah.
+1511 Aku nggak buru-buru pulang.
+1512 Aku sama Sarp mau cerai.
+1513 Nona yakin?
+1514 Udah lama aku nggak seyakin ini soal apa pun.
+1515 Semoga yang terbaik, Nona.
+1516 Aku belum bilang ke orang tuaku.
+1517 Aku belum berani bilang.
+1518 Kita bisa ketemu kayak gini lagi pas aku pulang, kan?
+1519 Aku lega kalau ngobrol sama kamu.
+1520 Kapan saja Nona mau.
+1521 Saya di sini.
+1522 Saya selalu di sini.
+1523 Aku udah temui Erim.
+1524 Pak Yusuf cariin dia kerjaan.
+1525 Gajinya nggak sesuai harapan, tapi katanya lumayan.
+1526 Katanya mulai minggu depan.
+1527 Dia juga janji bakal lakuin apa pun buat bayinya.
+1528 Terus kita gimana, Sema?
+1529 Kayak yang udah kita lakuin selama ini, Ma.
+1530 Kita urus diri sendiri.
+1531 Tapi kita pindah dulu dari sini.
+1532 - Ke mana?|- Ke rumah lain.
+1533 Jauh dari lingkungan ini.
+1534 Sema, kita udah tinggal di sini bertahun-tahun.
+1535 Ma,
+1536 berapa kali sih kita beneran bahagia di rumah ini?
+1537 Yuk, kita mulai dari awal.
+1538 Mama, aku,
+1539 sama si kecil.
+1540 Turut berduka cita.
+1541 Katanya kamu udah berusaha.
+1542 Andai masih ada yang bisa kulakuin.
+1543 Sini.
+1544 Kamu gimana?
+1545 Entahlah.
+1546 Sini.
+1547 Ibumu gimana?
+1548 Nggak baik.
+1549 Kakakku juga.
+1550 Oh.
+1551 Aku nggak tidur semalam.
+1552 Aku mikirin banyak hal sampai pagi.
+1553 Terutama soal kamu.
+1554 Aku mau sama kamu, Sarp.
+1555 Aku udah lama banget nunggu kamu bilang itu.
+1556 Kita juga udah nggak perlu ke mana-mana.
+1557 Maksudmu?
+1558 Rumah Fikret sekarang punyaku.
+1559 Kita tinggal di sana.
+1560 Kita tinggal di rumah Fikret?
+1561 - Itu rumahku sekarang, Sarp.|- Aku nggak mau.
+1562 Kenapa?
+1563 Apa kita harus hidup susah dan nggak punya uang, Sarp?
+1564 Salahnya apa tinggal di rumah kayak istana dan bahagia?
+1565 - Bahagia?|- Iya.
+1566 - Kamu yakin kita bisa bahagia di sana?|- Iya. Aku yakin.
+1567 Aku juga bakal kerja. Aku udah dikenal.
+1568 Bisa buka butik, bikin merek sendiri.
+1569 - Dari situ bisa dapat uang.|- Uang apa? Siapa yang minta?
+1570 Kamu datang bukan buat aku.
+1571 Kamu cuma mau aku jadi pelengkap impianmu.
+1572 - Kok kamu ngomong begitu?|- Tinggalin rumah itu.
+1573 Ayo ke sini. Kita tinggal di sini.
+1574 Kenapa?
+1575 - Kamu nggak masuk akal.|- Benar.
+1576 Benar. Karena selama ini aku dengerin hati.
+1577 Harusnya aku mikir kayak kamu.
+1578 Tinggal di rumah ayah mantan istriku.
+1579 Eh, maaf.
+1580 Maksudku...
+1581 - rumah mantan suami pacarku.|- Kamu tinggal di sana sama Neslihan.
+1582 Aku tinggal di sana cuma biar bisa lihat kamu!
+1583 Oke.
+1584 Kita pikir dulu.
+1585 Jangan marah begini, ya?
+1586 Aduh.
+1587 Maksudmu apa, Sarp?
+1588 Aku udah nggak sanggup.
+1589 Ini alasanmu manggil aku, kan?
+1590 Kamu mau balas dendam.
+1591 Biar aku datang sendiri dan kamu bisa bilang nggak mau sama aku.
+1592 Balas dendam apaan? Aku hancur di sini. Kamu nggak lihat?
+1593 Aku hancur. Sekali ini aja, lihat aku.
+1594 Sarp.
+1595 Sarp.
+1596 Lihat aku.
+1597 Sarp, lihat aku. Tolong, Sarp.
+1598 Kenapa kita saling nyakitin begini?
+1599 Padahal kisah kita bisa indah banget.
+1600 Masih bisa.
+1601 Aku...
+1602 Aku udah nggak bisa percaya itu.
+1603 Kamu nggak mau nyuruh aku tinggal?
+1604 Gülizar.
+1605 Kamu ngapain di sini?
+1606 Aku nunggu kamu.
+1607 - Aku nggak betah di rumah.|- Kenapa?
+1608 Ada apa?
+1609 - Tante cariin aku kerjaan.|- Bagus dong. Kok kamu sedih?
+1610 Harusnya senang.
+1611 Ya?
+1612 Karena kerjaannya bukan di sini.
+1613 Maksudmu?
+1614 Di Bursa.
+1615 Di kampungku.
+1616 Sama keluarga tanteku.
+1617 Kok tiba-tiba?
+1618 Entahlah.
+1619 Tante telepon tadi pagi dan bilang soal itu.
+1620 Aku nggak tega nolak.
+1621 Jadi kamu mau pergi?
+1622 Aku harus pergi, Dek.
+1623 - Aku harus cari uang sekarang.|- Ada aku, Gülizar.
+1624 Dek, sampai kapan aku mau terus bergantung sama kamu?
+1625 Cepat atau lambat, aku harus mulai ngurus hidupku sendiri.
+1626 Aduh, rumahnya luas banget.
+1627 Ada kolam, ada taman.
+1628 Semuanya ada. Tinggal di sana aja. Kubikinin ruang ganti buat kamu.
+1629 Yang kamu mau dari dulu. Tolong, Gül.
+1630 Tapi...
+1631 Hülya, terus gimana sama ibuku?
+1632 Aku juga harus kasih dia uang. Masa tiap bulan aku minta uang dari kamu?
+1633 Minta aja, kenapa?
+1634 Nggak bisa gitu, Dek. Mana bisa?
+1635 Aku mau cari uang sendiri sekarang.
+1636 Lagian,
+1637 ibuku udah bertahun-tahun jadi tukang bersih-bersih.
+1638 Selama ini aku belum bisa bantu dia.
+1639 Kapan kamu berangkat?
+1640 Aku diminta mulai kerja minggu depan.
+1641 Secepat itu?
+1642 Aku mesti gimana tanpa kamu?
+1643 Aku nggak pernah sendiri tanpa kamu.
+1644 Aduh, jangan nangis, Dek.
+1645 Udah, ya.
+1646 Aku nggak merantau jauh. Bursa kan dekat.
+1647 Kamu juga tahu aku kayak apa.
+1648 Aku pasti dipecat.
+1649 Paling dua minggu.
+1650 Aku bakal bawa koper,
+1651 terus muncul di depan pintumu, ya?
+1652 Insyaallah kamu dipecat.
+1653 Amin.
+1654 Wah...
+1655 Kali ini kamu beneran pergi, ya, Salih?
+1656 Waktu kecil aku sering mikir,
+1657 kalau orang lain
+1658 yang jadi ayahku,
+1659 hidupku bakal kayak apa?
+1660 Ayah yang sayang aku,
+1661 yang gandeng aku ke sekolah dan beliin aku baju buat hari raya...
+1662 Apa aku bakal jadi orang yang beda?
+1663 Aku malu banget punya ayah kayak kamu.
+1664 Malu sama kamu,
+1665 sama semua yang kamu lakuin,
+1666 sama rumah itu.
+1667 Terus suatu hari,
+1668 aku masuk ke rumah yang indah.
+1669 Di sana ada seorang gadis.
+1670 Ayahnya sayang banget sama dia.
+1671 Dia punya segalanya.
+1672 Apa pun rela kuberi buat jadi dia, sehari aja.
+1673 Aneh, ya?
+1674 Neslihan juga bisa ada di posisiku.
+1675 Dia bisa aja tumbuh sebagai anakmu.
+1676 Kira-kira apa yang bakal dia lakuin supaya lepas darimu?
+1677 Kamu mungkin lagi bilang di sana, "Kamu emang anak bapakmu."
+1678 Kamu hancurin semua orang yang sayang kamu.
+1679 Aku juga.
+1680 Kamu nggak sayang siapa pun.
+1681 Aku juga.
+1682 Lihat...
+1683 sekarang aku sendiri.
+1684 Ibu sama kakakku
+1685 udah nggak mau ngomong.
+1686 Gülizar aja pergi.
+1687 Begitulah.
+1688 Jaga diri, Salih.
+1689 Sampai ketemu sebentar lagi.
+1690 Di rumah dia ada koki, pengasuh, sopir, pembantu. Serius.
+1691 Gila, Dek.
+1692 - Kamu ke rumah di Aşk-ı Memnu, ya?|- Persis.
+1693 Ada pengasuh galak juga, namanya Mediha.
+1694 Jadi kamu sama sekali nggak kaget ternyata Neslihan saudaramu?
+1695 Aku mau jadi orang, Gülizar.
+1696 Orang yang dihormati, dibukain pintu, ditarikkan kursi, dan makan semeja.
+1697 Aku mau nama keluarga itu.
+1698 Siapa sih kamu?
+1699 - Tolong, Neslihan. Aku temanmu.|- Teman apaan?
+1700 Kamu siapa?
+1701 Kamu ini siapa, Hülya Sezginel?
+1702 Kenapa masuk ke hidupku? Apa maumu dariku? Jawab!
+1703 Eh, tadi aku lihat İlayda.
+1704 Masa sih?
+1705 Tumben dia ke kampus.
+1706 - Aku lihat dia di kafetaria, bukan di kelas.|- Nah, masuk akal.
+1707 Ayo, beresin barangmu.
+1708 Kita pulang. Ayo, Hülya. Jalan.
+1709 Ma.
+1710 Ini rumahku.
+1711 Oh ya, Nak?
+1712 Baguslah.
+1713 Semoga Allah kasih kamu kebahagiaan, Nak.
+1714 Semoga bahagia.
+1715 Kok dalam sehari kamu bisa berubah total?
+1716 Kamu sekarang beda banget sama perempuan di taman semalam.
+1717 Terus...
+1718 maksudmu apa?
+1719 Maksudku, aku sadar udah salah besar.
+1720 Kamu ngapain?
+1721 Entahlah.
+1722 Lupain.
+1723 Oke, maaf. Udah, lupain aja.
+1724 Tunggu dulu.
+1725 Jangan pergi begitu aja.
+1726 Kenapa?
+1727 Kita belum pernah benar-benar berduaan.
+1728 Belum pernah nonton bareng.
+1729 Belum pernah tersesat bareng di jalanan sebuah kota.
+1730 Belum pernah saling nyembuhin luka.
+1731 Belum pernah cerita soal masa kecil.
+1732 Sepadan nggak melewatkan semua itu?
+1733 Sepadan nggak...
+1734 jadi begini?
+1735 Kita bahkan belum sempat berantem sungguhan,
+1736 atau aku menyentuh rambutmu.
+1737 Udah kubilang ke kalian, ini bukan kisah
+1738 kebangkitan, tapi kisah kejatuhan.
+1739 Kukira kalau bisa lepas dari rumah ini, semua masalahku beres.
+1740 Aku nggak bakal kekurangan apa pun lagi.
+1741 Aku nggak bakal tunduk sama siapa pun.
+1742 Aku nggak bakal bergantung ke siapa pun.
+1743 Semua mimpiku jadi kenyataan.
+1744 Tapi saat itu nggak ada lagi orang di sisiku.
+1745 Dulu aku rela ngasih apa pun buat jadi Neslihan.
+1746 Ternyata kalau iri sama hidup orang lain,
+1747 kita nggak pernah mikirin penderitaan mereka.
+1748 Aku mau akhir yang megah.
+1749 Itu aja aku gagal.
+1750 Aku diselamatkan di detik terakhir.
+1751 Persis kayak Neslihan.
+1752 Seumur hidup aku berusaha jadi orang lain.
+1753 Tapi sekarang yang paling kurindukan itu diriku yang dulu.
