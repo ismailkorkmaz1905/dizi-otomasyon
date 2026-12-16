@@ -45,7 +45,7 @@ jobs:
           if 'Yeraltı 27. Bölüm.mp4' in entries:
               print('Bölüm zaten arşivde');sys.exit()
           print('Drive hedefi doğrulandı. Yazma izni var.')
-          if os.environ['GITHUB_EVENT_NAME']=='schedule': a.output(download='yes')
+          a.output(download='yes')
           PY
       - if: steps.hedef.outputs.download == 'yes'
         uses: denoland/setup-deno@v2
@@ -67,8 +67,13 @@ jobs:
           p,_,_=a.load_pipeline()
           c=p.cfg('yeralti')
           cookies=p._cookies(c)
-          hit=p.find_source(c,'27','',cookies)
-          if int(hit['ep'])!=27 or not re.fullmatch(r'Yeraltı\s+27\.\s*Bölüm',hit['title'].strip(),re.I): raise SystemExit('Tam bölüm henüz bulunamadı')
+          probe=os.environ['GITHUB_EVENT_NAME']=='workflow_dispatch'
+          ep=26 if probe else 27
+          hit=p.find_source(c,str(ep),'',cookies)
+          if probe:
+              print('Ön kontrol',sorted(hit.keys()),hit.get('title',''),hit.get('ep',''))
+              sys.exit()
+          if int(hit.get('ep',27))!=27 or not re.fullmatch(r'Yeraltı\s+27\.\s*Bölüm',hit['title'].strip(),re.I): raise SystemExit('Tam bölüm henüz bulunamadı')
           url=hit['url']
           dest=Path('/tmp/Yeralti.S01E27.mp4')
           p.youtube_download(url,dest,cookies)
@@ -76,7 +81,7 @@ jobs:
           assert float(m['format']['duration'])>=5400
           assert sorted(s['codec_type'] for s in m['streams'])==['audio','video']
           PY
-      - if: steps.hedef.outputs.download == 'yes'
+      - if: steps.hedef.outputs.download == 'yes' && github.event_name == 'schedule'
         env:
           GDRIVE_OAUTH: ${{ secrets.GDRIVE_OAUTH }}
           TARGET: ${{ vars.MIEV_FOLDER }}
