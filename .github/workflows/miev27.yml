@@ -1,0 +1,96 @@
+name: Mi Ev - Yeraltı 27
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '53 2 17 12 *'
+    - cron: '23 3,4 17 12 *'
+permissions:
+  contents: read
+concurrency:
+  group: miev-yeralti-27
+  cancel-in-progress: false
+jobs:
+  aktar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 85
+    env:
+      DIZI: yeralti
+    steps:
+      - id: tarih
+        run: |
+          if [ "$(date -u +%F)" = 2026-12-17 ] || [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then echo "ok=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        if: steps.tarih.outputs.ok == 'yes'
+        with:
+          persist-credentials: false
+      - if: steps.tarih.outputs.ok == 'yes'
+        run: python3 -m pip install -q google-auth==2.35.0 requests==2.32.3
+      - id: hedef
+        if: steps.tarih.outputs.ok == 'yes'
+        env:
+          GDRIVE_OAUTH: ${{ secrets.GDRIVE_OAUTH }}
+          TARGET: ${{ vars.MIEV_FOLDER }}
+        run: |
+          python3 - <<'PY'
+          import otomasyon as a,os,sys
+          sys.tracebacklimit=0
+          w=a.writer()
+          target=os.environ['TARGET']
+          print('::add-mask::'+target)
+          r=w.get(a.API+'/'+target,params={'fields':'name,trashed,capabilities(canAddChildren)'},timeout=30)
+          if not r.ok: raise SystemExit('Drive klasör erişimi yok: '+str(r.status_code))
+          d=r.json()
+          assert d['name']=='Yeraltı - Türkçe Orijinal' and not d['trashed'] and d['capabilities']['canAddChildren']
+          entries=a.ls(w,target)
+          if 'Yeraltı 27. Bölüm.mp4' in entries:
+              print('Bölüm zaten arşivde');sys.exit()
+          print('Drive hedefi doğrulandı. Yazma izni var.')
+          if os.environ['GITHUB_EVENT_NAME']=='schedule': a.output(download='yes')
+          PY
+      - if: steps.hedef.outputs.download == 'yes'
+        uses: denoland/setup-deno@v2
+      - if: steps.hedef.outputs.download == 'yes'
+        uses: ./.github/actions/ffmpeg
+      - if: steps.hedef.outputs.download == 'yes'
+        run: |
+          sudo mkdir -p /content && sudo chown "$USER" /content
+          python3 -m pip install -q -r requirements.txt "yt-dlp[default]"
+      - if: steps.hedef.outputs.download == 'yes'
+        env:
+          GDRIVE_SA: ${{ secrets.GDRIVE_SA }}
+        run: |
+          python3 - <<'PY'
+          import otomasyon as a, subprocess as sp, json, re,sys
+          from pathlib import Path
+          sys.tracebacklimit=0
+          a.SYSTEM_FILES=('pipeline.py','youtube_cookies.txt')
+          p,_,_=a.load_pipeline()
+          c=p.cfg('yeralti')
+          cookies=p._cookies(c)
+          hit=p.find_source(c,'27','',cookies)
+          if int(hit['ep'])!=27 or not re.fullmatch(r'Yeraltı\s+27\.\s*Bölüm',hit['title'].strip(),re.I): raise SystemExit('Tam bölüm henüz bulunamadı')
+          url=hit['url']
+          dest=Path('/tmp/Yeralti.S01E27.mp4')
+          p.youtube_download(url,dest,cookies)
+          m=json.loads(sp.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(dest)]))
+          assert float(m['format']['duration'])>=5400
+          assert sorted(s['codec_type'] for s in m['streams'])==['audio','video']
+          PY
+      - if: steps.hedef.outputs.download == 'yes'
+        env:
+          GDRIVE_OAUTH: ${{ secrets.GDRIVE_OAUTH }}
+          TARGET: ${{ vars.MIEV_FOLDER }}
+        run: |
+          python3 - <<'PY'
+          import otomasyon as a,os,hashlib,sys
+          from pathlib import Path
+          sys.tracebacklimit=0
+          w=a.writer();target=os.environ['TARGET'];print('::add-mask::'+target)
+          path=Path('/tmp/Yeralti.S01E27.mp4');name='Yeraltı 27. Bölüm.mp4'
+          a.upload(w,target,path,name)
+          item=a.ls(w,target)[name]
+          meta=w.get(a.API+'/'+item['id'],params={'fields':'size,md5Checksum'},timeout=30).json()
+          with path.open('rb') as f: assert hashlib.file_digest(f,'md5').hexdigest()==meta['md5Checksum']
+          assert path.stat().st_size==int(meta['size'])
+          print('Bölüm doğrulandı')
+          PY
