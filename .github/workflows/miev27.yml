@@ -60,7 +60,7 @@ jobs:
           GDRIVE_SA: ${{ secrets.GDRIVE_SA }}
         run: |
           python3 - <<'PY'
-          import otomasyon as a, subprocess as sp, json, re,sys
+          import otomasyon as a, subprocess as sp, json, re,sys,os
           from pathlib import Path
           sys.tracebacklimit=0
           a.SYSTEM_FILES=('pipeline.py','youtube_cookies.txt')
