@@ -73,7 +73,7 @@ jobs:
           if probe:
               print('Ön kontrol',sorted(hit.keys()),hit.get('title',''),hit.get('ep',''))
               sys.exit()
-          if int(hit.get('ep',27))!=27 or not re.fullmatch(r'Yeraltı\s+27\.\s*Bölüm',hit['title'].strip(),re.I): raise SystemExit('Tam bölüm henüz bulunamadı')
+          if not re.fullmatch(r'Yeraltı\s+27\.\s*Bölüm',hit['title'].strip(),re.I): raise SystemExit('Tam bölüm henüz bulunamadı')
           url=hit['url']
           dest=Path('/tmp/Yeralti.S01E27.mp4')
           p.youtube_download(url,dest,cookies)
