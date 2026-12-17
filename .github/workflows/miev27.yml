@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '53 2 17 12 *'
-    - cron: '23 3,4 17 12 *'
+    - cron: '23 3-10 17 12 *'
 permissions:
   contents: read
 concurrency:
@@ -67,7 +67,7 @@ jobs:
           p,_,_=a.load_pipeline()
           c=p.cfg('yeralti')
           cookies=p._cookies(c)
-          probe=os.environ['GITHUB_EVENT_NAME']=='workflow_dispatch'
+          probe=False
           ep=26 if probe else 27
           hit=p.find_source(c,str(ep),'',cookies)
           if probe:
@@ -81,7 +81,7 @@ jobs:
           assert float(m['format']['duration'])>=5400
           assert sorted(s['codec_type'] for s in m['streams'])==['audio','video']
           PY
-      - if: steps.hedef.outputs.download == 'yes' && github.event_name == 'schedule'
+      - if: steps.hedef.outputs.download == 'yes'
         env:
           GDRIVE_OAUTH: ${{ secrets.GDRIVE_OAUTH }}
           TARGET: ${{ vars.MIEV_FOLDER }}
