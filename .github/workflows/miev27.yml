@@ -2,9 +2,11 @@ name: Mi Ev - Haftalık Yeraltı
 on:
   workflow_dispatch:
   schedule:
-    # UTC. İstanbul perşembe 03.17, 05.17, 06.17, 08.17, 12.17, 19.17 ve cuma 06.17
-    - cron: '17 0,2,3,5,9,16 * * 4'
-    - cron: '17 3 * * 5'
+    # UTC. Perşembe sabahı öncelikli, gecikmeli yayın için hafta sonu ve salı telafi.
+    - cron: '13 0,3,9 * * 4'
+    - cron: '43 1,5,16 * * 4'
+    - cron: '27 2,15 * * 5'
+    - cron: '49 6 * * 6,0,2'
 permissions:
   contents: read
 concurrency:
@@ -38,6 +40,11 @@ jobs:
           assert d['name']=='Yeraltı - Türkçe Orijinal' and not d['trashed'] and d['capabilities']['canAddChildren']
           import re,datetime as dt
           from zoneinfo import ZoneInfo
+          quota=w.get('https://www.googleapis.com/drive/v3/about',params={'fields':'storageQuota'},timeout=30)
+          quota.raise_for_status()
+          storage=quota.json().get('storageQuota',{})
+          if storage.get('limit') and int(storage['limit'])-int(storage.get('usage',0))<4_000_000_000:
+              print('::warning::Drive alanı azalıyor. Yeni bölümler için boş alanı kontrol et.')
           entries=a.ls(w,target)
           def next_ep(names):
               return max([27]+[int(m[1]) for n in names if (m:=re.fullmatch(r'Yeraltı (\d+)\. Bölüm\.mp4',n))])+1
