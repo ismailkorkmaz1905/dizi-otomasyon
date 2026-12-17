@@ -65,19 +65,16 @@ jobs:
           sys.tracebacklimit=0
           a.SYSTEM_FILES=('pipeline.py','youtube_cookies.txt')
           p,_,_=a.load_pipeline()
+          a.yedekli(p)
           c=p.cfg('yeralti')
           cookies=p._cookies(c)
-          probe=False
-          ep=26 if probe else 27
-          hit=p.find_source(c,str(ep),'',cookies)
-          if probe:
-              print('Ön kontrol',sorted(hit.keys()),hit.get('title',''),hit.get('ep',''))
-              sys.exit()
+          hit=p.find_source(c,'27','',cookies)
           if not re.fullmatch(r'Yeraltı\s+27\.\s*Bölüm',hit['title'].strip(),re.I): raise SystemExit('Tam bölüm henüz bulunamadı')
           url=hit['url']
           dest=Path('/tmp/Yeralti.S01E27.mp4')
           p.youtube_download(url,dest,cookies)
           m=json.loads(sp.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(dest)]))
+          print('MP4 kontrolü',m['format']['duration'],[s['codec_name'] for s in m['streams']])
           assert float(m['format']['duration'])>=5400
           assert sorted(s['codec_type'] for s in m['streams'])==['audio','video']
           PY
