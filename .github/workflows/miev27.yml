@@ -51,6 +51,8 @@ jobs:
           assert next_ep(['Deneme - 26. bölüm.mp4','Yeraltı 27. Bölüm.mp4'])==28
           assert next_ep(['Yeraltı 28. Bölüm.mp4','Yeraltı 29. Bölüm Fragman.mp4'])==29
           ep=next_ep(entries)
+          if ep>28 and any(f'Yeraltı {n}. Bölüm.mp4' not in entries for n in range(27,ep)):
+              print('::warning::Arşivde bölüm numarası boşluğu var. Silinen eski bölümler otomatik geri yüklenmeyecek.')
           prev=entries.get(f'Yeraltı {ep-1}. Bölüm.mp4')
           tz=ZoneInfo('Europe/Istanbul')
           now=dt.datetime.now(tz)
@@ -68,7 +70,7 @@ jobs:
           a.output(download='yes',episode=ep)
           PY
       - if: steps.hedef.outputs.download == 'yes'
-        uses: denoland/setup-deno@v2
+        uses: denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed
       - if: steps.hedef.outputs.download == 'yes'
         uses: ./.github/actions/ffmpeg
       - if: steps.hedef.outputs.download == 'yes'
@@ -80,12 +82,18 @@ jobs:
           EP: ${{ steps.hedef.outputs.episode }}
           GDRIVE_SA: ${{ secrets.GDRIVE_SA }}
         run: |
-          python3 - <<'PY'
+          # İndirme aracının URL ve oturum ayrıntıları herkese açık günlüğe çıkmasın.
+          umask 077
+          trap 'rm -f "$RUNNER_TEMP/miev-download.log"' EXIT
+          python3 - <<'PY' >"$RUNNER_TEMP/miev-download.log" 2>&1 || { echo "::error::Kaynak veya medya kontrolü başarısız. Sonraki zamanlama tekrar dener."; exit 1; }
           import otomasyon as a, subprocess as sp, json, re,sys,os
           from pathlib import Path
           sys.tracebacklimit=0
           a.SYSTEM_FILES=('pipeline.py','youtube_cookies.txt')
-          p,_,_=a.load_pipeline()
+          import contextlib
+          with open(os.devnull,'w') as sink, contextlib.redirect_stdout(sink), contextlib.redirect_stderr(sink):
+              p,_,_=a.load_pipeline()
+          os.environ.pop('GDRIVE_SA',None)
           a.yedekli(p)
           c=p.cfg('yeralti')
           cookies=p._cookies(c)
