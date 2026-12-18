@@ -594,7 +594,7 @@ def parca(i: int):
     print(f'Parca {i}: {count} kare, {time.time() - t0:.0f} sn, {out.stat().st_size / 1e6:.0f} MB', flush=True)
 
 
-def telegram(pipeline, video: Path, workers: int = 16):
+def telegram(pipeline, video: Path, workers: int = 16, ek: str = ''):
     """pipeline.send_telegram ile ayni is (ayni hesap, ayni alici, 2 GB ustu parcalanir, ayni aciklama), ama dosya
     parcalari 16'sar 16'sar paralel yuklenir: GitHub makinesinden Telegram'a tek tek gonderim cok yavas."""
     import asyncio
@@ -664,7 +664,7 @@ def telegram(pipeline, video: Path, workers: int = 16):
             to = r.users[0]
         for i, part in enumerate(parts, 1):
             v = pipeline.probe(part)
-            caption = video.stem + (f' ({i}/{len(parts)})' if len(parts) > 1 else '')
+            caption = video.stem + ek + (f' ({i}/{len(parts)})' if len(parts) > 1 else '')
             f = await upload(client, part, caption)
             await client.send_file(to, f, caption=caption, supports_streaming=True,
                                    attributes=[DocumentAttributeVideo(duration=int(v['duration']), w=v['width'],
@@ -722,8 +722,8 @@ def birlestir():
         yukleme = ex.submit(drive) if w else None
         if (REPO / 'bolumler' / DIZI / p['bolum'] / 'telegram_yok').exists():   # deneme bolumleri icin
             print('telegram_yok dosyasi var: Telegram atlandi.')
-        elif os.environ.get('TELEGRAM') == '1':
-            tg = telegram(pipeline, out)
+        elif os.environ.get('TELEGRAM') == '1':   # bolum klasorunde 'final' dosyasi varsa aciklamaya " - Final" eklenir
+            tg = telegram(pipeline, out, ek=' - Final' if (REPO / 'bolumler' / DIZI / p['bolum'] / 'final').exists() else '')
         else:
             print('Telegram kapali: gonderilmedi.')
         if yukleme:
