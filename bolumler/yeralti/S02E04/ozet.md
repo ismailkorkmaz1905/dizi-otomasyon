@@ -1,0 +1,15 @@
+# Yeraltı 20. bölüm özeti (S02E04)
+
+- Rüzgar, Servet’i Hanoğullarına yönlendiren babası Yıldırım’ı son kez uyarır. Babasına `Ayah` der. Tefo’dan Haydar Ali’nin Belçika geçmişini araştırmasını ister.
+- Bozo, Ada kendisi öğrenene kadar babası olduğunu saklamak ister. Yılmaz ile Aslı ise Sultan’ın yaptırdığı DNA testinin sonucunu bilir. Ali, Yılmaz’a `Bapak` der. Yılmaz, Bozo’nun kızını korumak için içine kapanmasından rahatsızdır.
+- Ada okuluna ve arkadaşlarına dönmek ister. Bozo önce Yavuz’u onunla aynı sıraya oturtmakla şakalaşır. Sonunda Ada’yı Adnan götürüp getirecektir. Ada, Bozo’ya `Papa Bozkurt`, Rüzgar’a `Om` der. Boran’ın öldüğünü hâlâ bilmez.
+- Rıfat, Bozo’ya Rüstem’in adam topladığını haber verir. Aslı, Rüstem hakkında konuşan Derman’ı yemeğe davet eder. Birbirlerine `Bu Aslı` ve `Pak Derman` derler. Rıfat’ın “manyak” sözü yine `sinting` diye çevrildi. 1009 ve 1304’teki lakap için `Don Çiçi` kullanıldı.
+- Bozo, Rüzgar’a da analık eden Gülsüm’e içerler. `Ma` yerine `Bu Gülsüm` der ve kolyesini geri verir. Gülsüm’ün yaptığı tatlı kalburabastı. Rüzgar da kendi kolyesini bırakır ve Gülsüm aracılığıyla Bozo’nun buluşma teklifini kabul eder.
+- Yıldırım’ın ricasıyla Azize ve Hülya, Bozo yokken Derya’yla konuşmaya gider. Derya eve dönmeyi reddeder. Azize, Ada’nın “Papa Bozkurt” demesinden ve Ceylan’ın Derya’ya anlayış göstermesinden şüphelenir. Bekir, Azize’ye `Kak Azize`, Hülya ablasına `Kak` der. Esra ve Nihal de görünür.
+- Ceylan, Bozo’nun Ada’dan ayrılmayacağını Derya’ya hatırlatır. Sultan da Derya’nın yanlış yaparsa kızını bırakıp gideceğini söyler. Derya, Melek’e Ceylan ile Bozo’nun nasıl tanıştığını sorar.
+- Rüstem, kardeşi Harun ve Enes’le konuşurken amacının korku salmak olduğunu açıklar. Adam başı 10 bin dolar ve birer tabanca dağıtılmıştır. İsmail depoyu bulur. Paşa, Rüstem’in yeğeni İsmet’i hastanelik eder ve yaklaşık 300 kişilik listeyi bulur. Yavuz paranın peşindedir. Silahlara ve paraya el koyarlar.
+- Rüzgar’ın yanındaki Taner, Rüstem’in adamıdır. Tefo, Hakan ve Taner’in yanında berber Hasan’ın adını ağzından kaçırır. Taner buluşmayı Rüstem’e bildirir. Rüstem yerini de öğrenmek ister.
+- Sultan, Ali’nin öldüğünü sandığı eski sevgilisini unutamadığına inanır. Paşa, sevdiğini kaybetmenin acısını anlatınca Sultan, Ali’yle barışır ve çocuk ister. Ali bu isteği Ceylan’ın daha önce çocuk konusunda söylediği söze bağlar.
+- Melek, Paşa’nın yaralı eline krem sürerken kendisine bir fırsat vermesini söyler. Paşa bunu Çiğdem’e bir şans daha vermesi gerektiği şeklinde yorumlar. Paşa ile Melek birbirlerine `aku/kamu` derler.
+- Bozo, Rüzgar’la aralarından kim ölürse onun yerine Haydar Ali’nin geçmesini ister. Yılmaz’ın planı da budur. Yılmaz, Rüzgar’ın yanında bir hain olduğunu Ali’ye söyler ama isim vermez. Bozo’nun Ali’yi sınadığını düşünür.
+- Bozo ve Rüzgar gençken ikisini de polisten saklayan berber Hasan’ın dükkânında buluşur. Geçmişi anlatırken `Bang Hasan`, yüzüne karşı `Om Hasan` denir. Hasan, ikisinden birbirlerini öldürmemelerini ister. Efo ile Tefo tartışır. Şiş şakası yine `tusuk sate` olarak çevrildi.
