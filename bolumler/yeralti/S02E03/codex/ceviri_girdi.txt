@@ -1,0 +1,1965 @@
+0001 [5.5s|84] K0 Birleşmiş Milletler raporuna göre narkomafyanın dünyada suçtan elde ettiği kayıt
+0002 [3.8s|76] K0 dışı para yılda bir nokta üç trilyon dolar.
+0003 [5.7s|84] K0 Dünyada yasaklı madde kullanan insan sayısı iki yüz elli milyon civarında ve bu
+0004 [5.9s|84] K0 sayının 2050 yılına kadar yüzde yirmi beş oranında artacağı öngörülüyor.
+0005 [5.5s|84] K0 Güvenlik güçlerinin narko mafyaya karşı verdiği mücadelenin başarılı olması için
+0006 [3.0s|60] K0 toplumun ve ailelerin desteği şart.
+0007 [5.8s|84] K0 Baronların, kartellerin anlatıldığı bu dizide konular ve veriler gerçek,
+0008 [3.9s|78] K0 kurumlar ve kişiler tamamen hayal ürünüdür.
+0009 [1.8s|35] K1 Size yemek gönderdiler.
+0010 [1.4s|27] K1 Tavuk [durum,?]
+0011 [1.2s|24] K1 bir de et [döş?] şiş durun.
+0012 [1.0s|20] K2 Tavuk benim,
+0013 [1.3s|26] K2 şiş arkadaşın.
+0014 [0.9s|17] K1 Eyvallah.
+0015 [1.0s|20] K1 Afiyet olsun.
+0016 [1.8s|35] K2 Hadi yap artık ne yapacaksan.
+0017 [1.0s|20] K1 Yüzünü dön.
+0018 [2.5s|50] K2 Yüzümü görürsen yapamazsın Rüzgar.
+0019 [1.4s|27] K2 Uzatma, bitir işini.
+0020 [1.6s|33] K1 Sana yüzünü dön dedim.
+0021 [3.4s|67] K3 Çok teşekkür ederim memur bey. İki dakika müsaade edebilir misiniz bize?
+0022 [2.9s|57] K3 Bozkurt Bey burada güvende değilsiniz gördüğüm kadarıyla.
+0023 [1.3s|25] K2 Sorun yok Aslanım.
+0024 [1.8s|35] K3 Burada yoksa da dışarıda var.
+0025 [1.3s|26] K2 Anlamadım.
+0026 [4.1s|82] K3 Haydar Ali, Sultan ve Paşa ofise gelirken çapraz ateşe alınmışlar.
+0027 [1.4s|27] K2 Çık dışarı Aslanım.
+0028 [1.9s|37] K3>K2 Bozkurt Bey- Dediğimi yap.
+0029 [2.2s|45] K2 Mümkünse de içeriye kimseyi alma.
+0030 [1.9s|38] K2 Ne yapacaksan bana yap dedim.
+0031 [1.2s|23] K2 Sen ne yaptın?
+0032 [2.3s|46] K2 Beni sırtımdan vurdun Rüzgar.
+0033 [1.8s|35] K2 Sana beni vur dedim.
+0034 [1.5s|29] K3 Bozkurt Bey,
+0035 [1.0s|20] K3 iyi misiniz?
+0036 [2.1s|41] K4 Şunu alın bastırın lütfen.
+0037 [3.8s|75] K4 Siz nasıl yaparsınız böyle bir şeyi? Bunu içeri nasıl sokarsınız?
+0038 [1.9s|38] K5 Vallahi içeri ben soktum da...
+0039 [2.0s|40] K5 Saplayan ben değilim maalesef.
+0040 [2.5s|49] K2 Bunu kendime yaptığıma göre
+0041 [1.8s|35] K2 sana ne yapacağım onu düşün.
+0042 [1.6s|33] K2 İlk kan hakkı senindi.
+0043 [1.1s|21] K2 Artık değil.
+0044 [2.2s|44] K2 Kim kimi yerse rüzgar.
+0045 [1.0s|20] K6 Ayrılın.
+0046 [1.0s|20] K6 İyi misiniz?
+0047 [1.2s|23] K6 [Dur,?] dur kontrol edeyim.
+0048 [1.0s|20] K5 Manyak.
+0049 [1.2s|24] K5 Vallahi manyak.
+0050 [1.0s|20] K6 Abi.
+0051 [1.6s|31] K7 Bozo ne oldu sana?
+0052 [3.2s|63] K2>K7 Bende bir şey yok. Ailem nasıl? Ailem. İyi, herkes iyi. Bir sıkıntı yok.
+0053 [4.0s|79] K7>K2 Bunu sana Rüzgar mı yaptı? Bana benden başka kimse bir şey yapamaz.
+0054 [2.5s|51] K2>K7 Uzaklaş benden. Tamam. Tamam. Tamam Memduh Bey.
+0055 [1.0s|20] K5 Efo.
+0056 [2.0s|40] K5 Bundan sonra bizden günah gider.
+0057 [2.1s|42] K7 Kaynak yapma Efo.
+0058 [1.8s|36] K7 Günah ne sizden gider
+0059 [1.6s|32] K7 ne bizden gider.
+0060 [3.1s|62] K7 Bundan sonrası iki taraftan da kan gider.
+0061 [1.0s|20] K5 Bakacağız.
+0062 [1.0s|20] K6 Tamam tamam.
+0063 [2.2s|44] K4 Ne oldu Yavuz? Ne diyor Efo?
+0064 [2.6s|52] K6 Yıldız, ee, siz Ada'yla
+0065 [4.5s|84] K6>K4 odaya geçin. Ee, yeni bir saç modeli denersiniz belki. Olur mu? Olur olur.
+0066 [2.2s|43] K8 Olur. Hadi Ada'cığım kızım hadi güzelim gel.
+0067 [1.2s|24] K4 Ne oluyor?
+0068 [4.7s|84] K6 Dayım diyor ki Rüzgar'ı da içeri almışlar. Nezarethanede Bozo'yu şişlemiş galiba.
+0069 [2.4s|48] K4 Ne demek şişlemiş ya? İyi mi şu an?
+0070 [3.1s|62] K6 İyi, iyi. Ciddi bir şeyi yok. Hastaneye götürmüşler zaten.
+0071 [1.5s|30] K6 Siz hazır
+0072 [3.5s|69] K6 kötü haberlere yavaş yavaş alışıyorken ben bir kötü haber daha vereyim.
+0073 [3.7s|74] K6 Haydar Ali, Sultan, Paşa'yı buraya gelirken yolda taramışlar.
+0074 [3.6s|72] K8 Ne? Oğlum ne diyorsun sen? [Konuşma?] şöyle [korkutma?] insanı.
+0075 [3.2s|63] K4>K6 Yine bir şey olmuş. Hiçbiri de-- iyi. Hepsi iyiler. Hepsi iyi. Panik yapmayın.
+0076 [3.1s|62] K4 Ne demek panik yapmayın Yavuz? Dalga mı geçiyorsun sen benimle? Olanlara bak.
+0077 [2.8s|55] K8 B-bunu Rüzgar yapmadı değil mi?
+0078 [2.9s|57] K6>K8 Yani yapmadı diyeceğim de. De oğlum.
+0079 [1.5s|30] K8 Rüzgar yapmaz öyle şey.
+0080 [4.0s|79] K8 Madem Bozo'yu düşürmüş, bacısına, kardeşine niye kalleşlik yapsın?
+0081 [1.7s|33] K6 Bilmiyorum anne. Bilmiyorum.
+0082 [3.5s|70] K6>K4 Kalleşliğin niyesi mi olur bilmiyorum. Sultan açmıyor. Efo Bozo'nun yanında mı?
+0083 [1.2s|24] K6>K4>K6 Yanında, yanında. Tamam. Yanında.
+0084 [4.3s|84] K6 [Ama?] kesinlikle odaya almıyorlar. Alınmıyor, yasak.
+0085 [1.2s|25] K4 Gidiyorum Yavuz.
+0086 [1.3s|25] K8 Ben de geleyim Ceylan.
+0087 [1.0s|20] K4 Derya,
+0088 [3.5s|70] K4>K8 sen burada kal istersen. İkiniz de hiçbir yere gitmiyorsunuz.
+0089 [3.4s|67] K8>K4 Kimseye bir şey olmamış çok şükür. Anne bir gidip görmeyeyim mi?
+0090 [1.0s|20] K8 Ceylan.
+0091 [1.0s|20] K4 Oğlum.
+0092 [0.9s|17] K8 Paşam.
+0093 [2.6s|52] K8 İyi misin yavrum? Bir şeyin yok değil mi anneciğim?
+0094 [2.4s|48] K8 Oh çok şükür yavrum.
+0095 [2.5s|49] K8>K4>K7 Geçmiş olsun paşam. Kızım. İyisin.
+0096 [3.7s|74] K4 Çok önemli bir şey yok da ben asıl abimi merak ediyorum.
+0097 [3.6s|72] K4>K7 Onunla alakalı bir gelişme var mı? Efrahim, Bozo hastaneye gidiyor dedi.
+0098 [2.8s|55] K7 Bir sıkıntı mı var? Rutin hastane kontrolü mü?
+0099 [1.7s|33] K4 ben de hastaneye gidiyordum.
+0100 [1.1s|21] K4 Çünkü
+0101 [3.9s|77] K4>K8 Rüzgar Bozo'yu şişlemiş. Ne diyorsun Ceylan? Ne demek bu şişlemiş? Ne demek bu?
+0102 [2.8s|55] K4 Sakin olun. Bir şeyi yok. Şu an iyi. Sakin ol.
+0103 [3.9s|78] K6 Ya eş zamanlı içeri almışlar. Belli ki Bozo'ya bir dümen kurulmuş.
+0104 [1.2s|24] K7 Tamam, hangi hastane [hemen?] gidelim.
+0105 [3.3s|66] K8>K6 Hadi [lan?] ne oldu? Dur [bir?] dur. Devlet hastanesine götürmüşler.
+0106 [2.0s|39] K6 Dayımla Aslı da orada. Hiç kimseyi içeri almıyorlar.
+0107 [2.8s|56] K6>K4 Bir sakin olun. Ben karısıyım ya Yavuz. Beni alırlar.
+0108 [1.8s|35] K8>K4 Ceylan. Efendim anne.
+0109 [4.8s|84] K8 Bir söz dinle kızım. Bozo'nun kardeşlerine kastetmişler. Sen nereye gidiyorsun?
+0110 [1.7s|33] K7 Kimse bir yere gitmiyor.
+0111 [3.0s|60] K7>K6 Ben gidiyorum hastaneye. Durumdan haberdar ederim sizi. Ben de geliyorum.
+0112 [3.5s|69] K7 Sen gelmiyorsun. Şu bize sıkanlardan birini tanıdım dedin.
+0113 [1.6s|32] K7 Gidin Yavuz'la bir bakın.
+0114 [2.7s|54] K7 Gerekirse ortadan kaybolmadan bulmak lazım.
+0115 [1.6s|31] K7 Sen iyisin, değil mi?
+0116 [2.1s|42] K4 Ben iyiyim, merak etme de
+0117 [2.1s|41] K4 sen dikkatli ol ne olur.
+0118 [1.0s|20] K7 Tamam.
+0119 [1.7s|34] K6>K7 Bize de haber ver. Vereceğim.
+0120 [1.4s|27] K4 Sultan bir şeyi yok.
+0121 [0.9s|17] K4 İyi.
+0122 [1.0s|20] K4 Merak etmeyin.
+0123 [2.5s|50] K4 Ya kusura bakmazsanız ben
+0124 [3.1s|61] K4 kir pas içinde. Saçlarımın içinde camlar var. Bir banyonu kullanabilir miyim?
+0125 [3.7s|73] K8>K6 Gel gidiyoruz. Gel gidelim beraber gel. Yavuz sen ara İsmail'i aşağı gelsin.
+0126 [3.1s|62] K4 Gülsüm Anne, sen iyi bilirsin Rüzgar'ı.
+0127 [1.0s|20] K4 Tamam,
+0128 [3.3s|66] K4 Bozo ile ilgili böyle bir laf ağızdan çıktı ama
+0129 [5.7s|84] K4 Paşa'nın hele ki Sultan'ın olduğu bir yerde böyle bir saldırı emri vermez. Veremez.
+0130 [2.1s|41] K8 Yok vermez kızım.
+0131 [4.5s|84] K9 Sultan'a mı sıkalım, sana mı sıkalım deseler bana sıkın der.
+0132 [1.6s|32] K9 Yapmaz öyle bir şey.
+0133 [1.2s|23] K2 Kim yaptı o zaman?
+0134 [1.3s|25] K10 Hoş geldiniz.
+0135 [1.0s|20] K10 Buyurun.
+0136 [1.3s|25] K11 Hoş geldin Azize.
+0137 [1.3s|26] K11 Hayırdır sabah sabah?
+0138 [1.3s|25] K9 İnşallah hayırdır.
+0139 [1.6s|31] K9 Az önce bir şeyler duydum.
+0140 [2.0s|39] K9 Doğrusunu sana sorayım diye geldim.
+0141 [1.9s|38] K11 Rüzgar'ı aldılar. Onu mu diyorsun?
+0142 [2.4s|48] K9 Rüzgar'la Boz'u aynı anda almışlar.
+0143 [1.3s|26] K9 Neyin nesidir bu?
+0144 [1.2s|23] K11 Bilirsin Azize,
+0145 [3.6s|72] K11 rüzgar bir kere esti mi onu kimse durduramaz.
+0146 [3.5s|70] K11 Avukatlardan öğrendiğim bu tutuklanma Rüzgar'ın işi.
+0147 [1.0s|20] K11 Belli ki
+0148 [2.2s|44] K11 içeride Boz onun işini bitirecek.
+0149 [1.1s|21] K9 Bak Yıldırım.
+0150 [2.1s|42] K9 Rüzgar eken fırtına biçer.
+0151 [2.9s|58] K9 Seni bir oğlun konusunda uyardım, dinlemedin.
+0152 [1.4s|28] K9 Ben Rüzgar'ı severim.
+0153 [3.2s|64] K9 Böyle öfkeyle davranmaya devam ederseniz
+0154 [2.0s|40] K9 çok daha fazla zarar göreceksiniz.
+0155 [2.2s|44] K9 Babasın diye söylüyorum.
+0156 [1.4s|28] K11 Ne yapayım yani?
+0157 [1.3s|25] K11 Babayım diye
+0158 [3.6s|71] K11 evlat acısını sineye çekip bir kenarda oturayım mı senin gibi?
+0159 [1.6s|33] K9 Benim durumum farklı da.
+0160 [1.8s|35] K9 Ben her şeyin
+0161 [1.6s|32] K9 zamanını beklerim Yıldırım.
+0162 [1.9s|39] K9 O güne kadar hayatta kaldıysam,
+0163 [1.5s|30] K9 sineye çekip
+0164 [2.8s|55] K9 her şeyin doğru zamanını beklediğim içindir.
+0165 [3.0s|60] K11>K9 Azize abla bir gelişme var. Söyle.
+0166 [2.3s|46] K11 Boz Kurt'un oğlunu hastaneye kaldırmışlar.
+0167 [1.6s|32] K11 Nezarette şişlenmiş.
+0168 [1.5s|30] K11 İşte benim oğlum.
+0169 [1.6s|32] K9 Öldü demedi Yıldırım.
+0170 [4.1s|82] K9>K11 Çok da erken sevinme istersen. Ha bugün ha yarın.
+0171 [2.2s|44] K11 Şişi yiyen kurşunu da yer.
+0172 [1.4s|28] K11 Bir şey daha var abla.
+0173 [4.6s|84] K9>K11 Söyle. Taksit taksit konuşma. Haydar Ali'nin arabayı çapraz almışlar.
+0174 [1.6s|32] K11 Sultan'la Paşa da varmış.
+0175 [2.1s|41] K11 Ama duyduğum kimseye bir şey olmamış.
+0176 [1.0s|20] K9 İşte bak
+0177 [2.8s|56] K9 [bunu?] yapanların hiçbir kurtuluşu yok.
+0178 [2.9s|58] K9 Hiç kimseye bir şey olmamış olsa bile
+0179 [3.9s|78] K9 Haydar Ali bunu yapanı da yaptıranları da yaşatmaz.
+0180 [2.5s|50] K9 Boz yaralı diye onu söylemiyorum bile.
+0181 [2.2s|45] K11 Benim haberim yok. Belli ki
+0182 [3.2s|63] K11 Rüzgar o Haydar Ali'ye de ayrı bir plan yapmış.
+0183 [1.2s|23] K9 Duymadın mı?
+0184 [2.0s|39] K9 Arabada Sultan var diyor.
+0185 [2.5s|49] K9 Sultan'a bırak birine silah çekmesini.
+0186 [1.9s|37] K9 Taş atacak da
+0187 [1.9s|37] K9 arkasında Rüzgar olacak.
+0188 [1.0s|20] K9 Neyse,
+0189 [2.3s|46] K9 ben senden bir şeyler öğreneyim diye geldim ama
+0190 [2.7s|54] K9 belli ki her şeyi sen benden öğrendin.
+0191 [1.3s|25] K11 Tam da dediğin gibi.
+0192 [2.0s|40] K11 Konularla benim alakam yok.
+0193 [1.0s|20] K9 İyi,
+0194 [1.0s|20] K9 görüşeceğiz.
+0195 [2.1s|42] K11 Lan bir kere de cevap ver lan!
+0196 [4.0s|79] K11>K12 Kimseye bir şey olmamış ne demek lan? Kurtulmaları mucize.
+0197 [4.3s|84] K12>K11 Mümkün değildi yani. Artık senin kurtulman da mucize Servet.
+0198 [3.1s|62] K11>K12 Kaybol ortalıktan. Ben her türlü hazırlığımı yaptım.
+0199 [1.1s|22] K12 Duydum.
+0200 [2.5s|50] K12 Rüzgar da yapması gerekeni yapmış.
+0201 [2.0s|40] (?) K12 Boz [da?] hastaneye yatarken
+0202 [3.0s|59] K12 ben de işimi tamamlarım. Yorma kafanı, o iş bende.
+0203 [1.6s|31] K11 Sil numaramı Servet.
+0204 [1.2s|25] K11 Sil numaramı.
+0205 [1.9s|37] K11 İşi bitirmeden de beni arama.
+0206 [1.0s|20] K12 Esat!
+0207 [2.5s|51] K10>K12 Buyur abi. O beceriksizlere söyle,
+0208 [2.5s|49] K12 ortalıkta gözükmesinler [tamam?] mı?
+0209 [2.6s|51] K12>K10 Oğlum kapıdaki güvenliği de arttırın. Emredersin abi.
+0210 [1.1s|21] K12 Arkadaş.
+0211 [1.8s|35] K12 Berbat bir sektör ya.
+0212 [3.3s|65] K12 Lan [bir?] kere de bir işi adam akıllı yapın be.
+0213 [2.4s|48] K13 Nezarete şişi nasıl soktunuz?
+0214 [1.3s|25] K2 Ben bir şey sokmadım.
+0215 [4.8s|84] K2 Bir şey sokmadım derken. Şişi kendime soktum da içeriye ben sokmadım.
+0216 [1.1s|21] K13 Kim soktu o zaman?
+0217 [1.7s|34] K2 Bilemiyorum Memur Bey.
+0218 [3.4s|68] K2>K13 Ben yerde buldum. Diyelim ki yerde buldunuz.
+0219 [1.6s|32] K13 Neden kendinizi şişlediniz?
+0220 [2.0s|40] K2 Klostrofobim var benim.
+0221 [2.6s|51] K2 Böyle kapalı yere girdim mi tetikleniyorum.
+0222 [3.7s|74] K13 Bu kadar yıl cezaevinde panik atak geçirmediniz, nezarette mi geçirdiniz?
+0223 [1.0s|20] K2 Memur Bey,
+0224 [1.9s|38] K2 bende bir panik yok.
+0225 [1.0s|20] K2 [Ha?]
+0226 [2.2s|44] K2 cezaevine gelecek olursak.
+0227 [2.5s|50] K2 Burası da bir nevi evimiz sayılır.
+0228 [3.6s|72] K2 Havalandırması var, avlusu var, ziyaretçisi var.
+0229 [1.6s|32] K2 Aynı şey değil yani.
+0230 [3.2s|64] K14 Rüzgar tarafından herhangi bir saldırıya maruz kalmadınız yani.
+0231 [1.6s|31] K2 Ne münasebet Memur Bey.
+0232 [2.2s|44] K2 Rüzgar Bey benim eski bir dostumdur.
+0233 [4.0s|80] K2 Aksi takdirde siz niye bizi aynı parmaklıklar arkasına koyasınız?
+0234 [2.3s|46] K2>K3 He Aslı Hanım. Evet,
+0235 [2.8s|56] K3 Bozkurt Bey'in de söylediği gibi bizim Rüzgar Bey ile ilgili herhangi bir
+0236 [1.9s|37] K3 şikayetimiz yok.
+0237 [3.8s|76] K3 Haksız yere gözaltına alındığını düşündüğü için bir tepki vermek istedi Bozkurt Bey.
+0238 [1.0s|19] K3 Hepsi bu.
+0239 [2.9s|57] K3 Ben Savcı Bey'e zaten durumu izah edeceğim.
+0240 [1.5s|30] K3 Kelepçeyi çıkarabilir miyiz?
+0241 [3.4s|67] K14 Avukatınız savcı bey ile bir konuşsun, biz de ifadenizi iletelim.
+0242 [2.5s|49] K14 Zaten depodaki silahlar işlevsizmiş.
+0243 [2.7s|54] K14 Gereken neyse adli makamlar tarafından yapılır.
+0244 [1.5s|30] K3 Teşekkür ederiz.
+0245 [1.2s|24] K3 Ben uğurlayayım sizi.
+0246 [1.0s|20] K2 Aslı Hanım.
+0247 [1.7s|33] K2 Şu benim kolye.
+0248 [1.9s|38] K2 Onu da bir isteyiversen [sana?] zahmet.
+0249 [2.8s|55] K3 Kendinizi boğmayayım diye vermeyebilirler ama sorarım.
+0250 [2.4s|47] K2 Allah Allah, niye kendimi boyayım?
+0251 [1.0s|20] K2 Deli miyim ben?
+0252 [3.6s|72] K15 Amirim, çok kısa bir görüşmem mümkün değil mi? Çok kısa Aslı Hanım.
+0253 [2.4s|47] K15 Bir kısa görüşmem mümkün mü?
+0254 [3.3s|65] K3 Ziyaretçisi çok kısa bir süre görebilir [mi?] hastamızı mümkünse.
+0255 [3.2s|63] K14 Normalde hayır derim ama madem psikolojisi iyi değil.
+0256 [1.0s|20] K14 Beş dakika
+0257 [3.8s|75] K14>K15 moral olsun diye. Tamam. Çok teşekkür ederim amirim. Moral olsun diye.
+0258 [1.4s|28] K15 İyisin da.
+0259 [2.1s|41] K2>K15 Değilim Efraim. Ağrın mı var?
+0260 [1.5s|30] K2 Öfkem var. Öfkem.
+0261 [1.4s|27] K2 Şu camı aç, hava alalım.
+0262 [2.1s|41] K15 Vallahi kusura bakma da Bozo.
+0263 [4.6s|84] K15 Henüz onun bir çaresini bulamadılar. Sen doğduğun günden beri öfkelisin.
+0264 [2.5s|50] K15 Ama bak Allah'a şükür ciddi bir şeyin yok.
+0265 [4.6s|84] K15>K2 Bir laf var ya seni öldürmeyen şey seni güçlendirir. Öldürsün Efraim.
+0266 [1.6s|31] K2 Ama beni öldürsün.
+0267 [1.5s|30] K2 Kardeşlerime sıkmak ne?
+0268 [1.1s|22] K2 Gevezeliği bırak.
+0269 [2.0s|40] K2 Kim olduklarını öğrenebildiniz mi?
+0270 [2.3s|46] K15 Vallahi benim Yavuz'dan anladığım
+0271 [3.6s|72] K15 bu Paşa sıkan adamlardan birini tanıyormuş galiba.
+0272 [2.2s|43] K15 Adamın peşine düşeceğiz illaki de.
+0273 [2.2s|45] K15 Benim asıl merak ettiğim şey başka.
+0274 [5.4s|84] K15 Sen Rüzgar'a nam olmasın diye mi bunu kendi kendine yaptığını söyledin yoksa
+0275 [2.2s|44] K15 harbiden mi şişi kendine dürttün?
+0276 [2.5s|49] K2 Ben ne zaman yalan söyledim Efraim?
+0277 [2.6s|51] K15 Her zaman. Polise niye doğru söyleyesin ki?
+0278 [4.5s|84] K2>K15 Sana ne zaman yalan söyledim Efraim? Allah var, bana yalan söylemezsin.
+0279 [3.2s|64] K15 Ama bu yaptığım doğru bulunuyor. Bu nedir ya?
+0280 [4.7s|84] K15 Adam seni Tefo'ya ihbar ettirecek. Sonra onunla içeriye şiş sokturacak.
+0281 [2.7s|54] K15 Sonra sen o şişi alıp kendine dürteceksin.
+0282 [1.0s|20] K15 Bu ne ya?
+0283 [4.1s|82] K2>K15 Artık şartlar eşit Efraim. Ya nasıl eşit Bozo?
+0284 [2.9s|58] K15 Yani sana burada çok mu narkoz verdiler, ne ettiler ya?
+0285 [1.4s|28] K2 Boş boş konuşma.
+0286 [3.8s|76] K2 Ceylan'la görüştün mü? Korkmuştur. Durumum için iyi deseydin.
+0287 [1.6s|32] K15 Dedim. Dedim.
+0288 [1.1s|23] K15 Hepsini dedim.
+0289 [3.6s|72] K15 Bu kendine dürtme konusu hariç. Onu söylemedim.
+0290 [1.0s|19] K15 Yani
+0291 [4.3s|84] K15 maazallah bunu kendine yapan bana ne yapmaz diye düşünür.
+0292 [4.0s|81] K15>K2 Ceylan'dır neticede. Ürkütüp kaçırmayalım. Kimse benden kaçamaz da.
+0293 [1.0s|20] K2 Haklısın.
+0294 [1.0s|20] K2 Ürkütmeyelim.
+0295 [1.4s|27] K2 Şu camı kapat.
+0296 [1.0s|20] K2 Bağrıma esti.
+0297 [1.9s|38] K16 Size güvenip bir yola girdim ben.
+0298 [3.0s|60] K16 Herifi içeri alıyorlar, şişliyorlar. Korumuyorsun.
+0299 [4.2s|84] K16 Beni çapraza aldılar. Bundan haberin bile yok. Nasıl iş ya bu?
+0300 [3.3s|66] K14 Bak bak gel bak. Şişleniyor dediğin adama bak.
+0301 [2.1s|43] K14 Bu Boz'u elinden kim koruyacak aslan?
+0302 [1.0s|20] K16 Kendim yapmış.
+0303 [2.2s|44] K14 İşte böyle bir adamla yol yürüyorsun.
+0304 [3.1s|62] K14 Kusura bakma beyim, ben bu yolda yanında yürüyemiyorum.
+0305 [2.2s|44] K14 Seni kurşunlardan koruyamam.
+0306 [3.5s|70] K14 Yapabileceğim tek şey arkanı toparlamak. O da bir yere kadar.
+0307 [2.0s|40] K16 Öyle bir yere kadar falan yok.
+0308 [2.7s|54] K16 Biz bir anlaşma yaptık seninle. Sonuna kadar.
+0309 [3.2s|63] K16 Ben işimi yaparım, sonra da sevdiklerimi alır giderim buradan.
+0310 [1.9s|37] K14 Sevdiklerin derken.
+0311 [3.2s|64] K14 Sevdiklerin de seni seviyorsa alır gidersin koçum. Tutan mı var?
+0312 [3.2s|63] K14 Az önce [kendini?] şişleyen adamın elinden sevdiğini nasıl almayı düşünüyorsun
+0313 [2.9s|58] K14 bilmiyorum ama. Hani Boz'a bir şey olmasını istiyorsun ya.
+0314 [2.4s|47] K16 Ben kimseye bir şey olmasını istiyorum,
+0315 [3.2s|64] K16 kimseye bir şey olmasını istiyorum. Bak seninle bir hedef koyduk. Tamam mı?
+0316 [2.9s|58] K16 O hedefe gidene kadar ben elimden gelen her şeyi yapacağım zaten.
+0317 [2.6s|51] K16>K14 Sen yapmıyorsun diyorum sana. Ben senin koruman değilim ulan.
+0318 [1.2s|24] K16 Allah Allah!
+0319 [2.7s|54] K16 Bilmiyordun yani, öyle mi? Bu adamların böyle bir şey yapacağını.
+0320 [3.3s|66] K16 Rüzgar'ı takip etmiyorsun. Görüşmelerini de dinlemiyorsun zaten.
+0321 [1.9s|39] K14 Saldırıyı düzenleyen Rüzgar değildi ki.
+0322 [1.0s|20] K16 Nasıl?
+0323 [1.0s|20] K16 Kimdi?
+0324 [2.2s|44] K14 Toplantıda öldürülen adamın abisi.
+0325 [1.9s|38] K16 İyi de adamı Rüzgar öldürdü.
+0326 [1.2s|23] K16 Gelip niye bize sıkıyor?
+0327 [2.8s|55] K14 İşte onu da bir yönlendiren var belli ki.
+0328 [1.0s|20] K16 Kim?
+0329 [4.6s|84] K14 Haydar Ali şimdi her şeyi sana önden söyleyince işimiz çok da kolay olmuyor.
+0330 [1.8s|36] K14 Açık verme ihtimalin yüksek.
+0331 [3.0s|59] K14 Öfkeli bir adamsın. Bu bilgiyle kalkıp gidip ne yapardın?
+0332 [1.2s|23] K16 Gerekeni.
+0333 [3.6s|71] K14 İşte o gerekeni benden duyduğunu Boz'a nasıl açıklayacaksın?
+0334 [2.1s|42] K16 Ya böyle bir şeyin açığını verecek adam mıyım ben?
+0335 [2.0s|39] K14 Değilsin. Tamam.
+0336 [1.3s|26] K14 Tamam.
+0337 [2.2s|44] K14 Diyelim ki arabada Melek vardı.
+0338 [2.1s|42] K14 Kör kurşun ona isabet etti.
+0339 [1.9s|38] K14 Sen de kimin yaptığını biliyorsun.
+0340 [1.3s|26] K14 Tekrar soruyorum.
+0341 [1.0s|20] K14 Ne yapardın?
+0342 [2.5s|51] K14 Açık verir miydin? Vermez miydin?
+0343 [1.3s|25] K17 Böyle bir şey olmadığına göre.
+0344 [2.0s|40] K17 Böyle bir şey olmadığına göre
+0345 [2.4s|48] K17 bu Altan'ın abisi nerede?
+0346 [1.7s|33] K17 Kim yönlendirdi bu adamları bize?
+0347 [5.7s|84] K14 Rüzgar'ın babası Yıldırım, Servet denen adama "Rüzgar zaten Boz'un işini bitirecek.
+0348 [3.7s|73] K14 Sen de kardeşinin intikamını kardeşlerinden al." dedi.
+0349 [2.0s|39] K14 Bak sen bu bilgiyi bilmiyorsun.
+0350 [2.8s|56] K14 Rüzgar'ın babasına dair de hiçbir şey yapmayacaksın.
+0351 [3.4s|67] K14 Daha önce de söyledim. Rüzgar'la Boz'un arasına girmeyeceksin.
+0352 [2.2s|44] K17 Tamam, Paşa tanıdı zaten adamlardan birini.
+0353 [3.2s|64] K17 İllaki bir adres öğreneceğiz. Ben de gidip gerekeni yapacağım.
+0354 [1.9s|38] K17 Ama bir daha tuzağa düşmemi istemiyorsan,
+0355 [0.9s|18] K17 bu
+0356 [5.5s|84] K17 Servet'in, Servet'in yerini biliyorsan bana söyle. Aslı'yla ilet. Bir şey yap.
+0357 [3.2s|64] K17 Hep arkamı topluyorsun ya biraz önümü aç.
+0358 [1.0s|20] K14 Olur.
+0359 [2.9s|57] K17>K14 Boz'un durumu ne olacak? Bir şey çıkmaz ondan.
+0360 [1.5s|30] K14 Depo boş çıktı.
+0361 [1.8s|36] K14 Birkaç saate salıverirler.
+0362 [3.9s|78] K14 Zaten Rüzgar Boz'un işini içeride bitiririm diye bir plan yaptı.
+0363 [1.6s|31] K17 Arkadaş ben anlamıyorum ki.
+0364 [1.5s|30] K17 Planı Rüzgar yapıyor,
+0365 [1.6s|31] K17 bizimki kendini yaralıyor.
+0366 [2.5s|50] K14 İşte bu yüzden Boz'un yanındasın Haydar Ali.
+0367 [2.2s|44] K14 Bunlar duygusal travmaları olan adamlar.
+0368 [3.8s|76] K14 Bugün çok seviyorum der, yarın öldürmeye kalkar, öbür gün tutar elinden [yer?] altına
+0369 [1.9s|38] K14 götürür. Bu benim veliahtım der.
+0370 [4.2s|83] K14 İşte o gün gelene kadar duygusal hiçbir hareket yapmanı istemiyorum.
+0371 [1.3s|25] K18 Yavuz.
+0372 [1.2s|23] K18 Ne diyor Efraim?
+0373 [3.1s|62] K13 Vallahi dayım az önce bir şeyler anlattı ama ben hiçbir anlam veremedim.
+0374 [2.1s|41] K13 Güya bu işi Rüzgar yapmamış.
+0375 [4.7s|84] K13>K18 Bozo kendi kendini yaralamış. Yok artık. Bozkurt'um gururludur.
+0376 [3.5s|70] K18 Kimsenin ona bir şey yapmasına izin vermez.
+0377 [1.5s|30] K18 Kendi kendine yapar.
+0378 [1.6s|33] K13 Öyle saçma şey mi olur amca?
+0379 [1.5s|29] K13 Bu işte bir yanlışlık yok mu ya?
+0380 [2.1s|42] K13 Rüzgar Boz'u ihbar edecek,
+0381 [1.3s|25] K13 tuzağa düşürecek.
+0382 [2.2s|43] K13 Bir şekilde içeri aleti de sokacak.
+0383 [4.4s|84] K13 [Aman?] mevzu işi bitirmeye gelince dostluğu aklına gelecek de Bozo kendi kendini mi
+0384 [3.9s|77] K13>K18 yaralayacak öyle mi? Belki de o sırada bir arbede olduysa
+0385 [1.6s|31] K18 bozkurt da saplanmıştır.
+0386 [3.8s|75] K18>K13 Aslanım gelse de işin aslını öğrensek ya. Ya Derman.
+0387 [5.0s|84] K13 Şu durumda bile aslın peşindesin ya. İnanamıyorum sana. Vallahi inanamıyorum.
+0388 [1.9s|37] K18 Ben gerçeklerin peşindeyim Ferhat.
+0389 [1.6s|31] K18 İşin kötü tarafı da bu.
+0390 [4.2s|84] K18 Gerçek olan hiçbir şey senin peşinde değil. Buna Aslı da dahil.
+0391 [1.8s|36] K18>K17 Manyak. Ya beyler!
+0392 [3.5s|70] K17 Ben diyorum ki bize sıkan adamlardan biri Altan'ın adamı Nihat'tı.
+0393 [2.1s|42] K17 E Altan öldüğüne göre
+0394 [3.5s|69] K17>K18 yani bu adamları bize başkası yönlendirdi. Ya Paşa.
+0395 [3.9s|78] K18 Madem adamı tanıdın, gider bulur illaki konuştururuz.
+0396 [4.4s|84] K18 Ya yönlendireni de yöneteni de öğreniriz. Ya ama bir Bozo gelsin,
+0397 [4.3s|84] K18>K17 ne diyeceğine bir bakalım, ona göre gereğini yaparız. İşte ben de diyorum ki
+0398 [4.5s|84] K17 abim gelmeden biz gidip adamı bulsak, ya şöyle güzelce bir konuştursak,
+0399 [4.9s|84] K17 abim çıkınca da geçmiş olsun hediyesi olarak ona bilgi versek ya fena mı olur?
+0400 [3.4s|68] K17 He Merdan abi sen söyle. Yani Nihat'ın sırra kadem basmayacağı ne malum?
+0401 [4.1s|81] K17 Adam bize sıkmış bize. Biz oturmuş burada dertleşiyoruz ya.
+0402 [2.3s|46] K18 O konuda da sen haklısın Paşa.
+0403 [1.0s|20] K18 İyi,
+0404 [1.7s|33] K18 al İsmail'i Yavuz'u yanına.
+0405 [1.4s|27] K18 Gidin düşün adamın peşine.
+0406 [0.8s|16] K18 He,
+0407 [2.6s|51] K18 bulursanız adamı yok etmek yok ama.
+0408 [5.3s|84] K18 Çünkü o işin arkasında da Rüzgar var mı yok mu Bozo emin olmak isteyecektir. İsmail,
+0409 [4.1s|82] K18>K17 Paşa Altan'ın adamı diyor. Öyle amca. Ben eminim ya Nihat'tı bize sıkan.
+0410 [1.8s|36] K18 İşte ben de diyorum ki
+0411 [4.3s|84] K18 Altan'ın abisi gelmiş diye duydum. Yoksa üç beş zibidi
+0412 [1.4s|27] K18 kendi başına
+0413 [2.9s|57] K18>K17 böyle bir işe kalkışamaz. Bir dakika. Bir dakika.
+0414 [1.7s|34] K17>K18 Servet mi geldi? Evet.
+0415 [3.0s|59] K17 Ya amca madem böyle bir şey var, sen niye bize sabahtan beri söylemiyorsun?
+0416 [2.3s|46] K18 E Bozo gelince ona söyleyecektim.
+0417 [5.4s|84] K18 Madem adamın peşine düşeceksiniz yanlış yerde aramayın diyorum. Baba.
+0418 [1.1s|22] K18 Ben de gideyim mi?
+0419 [1.3s|26] K18 Ben Servet'i iyi tanırım.
+0420 [3.9s|78] K17 Derman. Servet de seni iyi tanır da ne kadar ciddiye alır ben bilmiyorum.
+0421 [3.8s|76] K17 Sen en iyisi ne yap biliyor musun? Sen burada kal. Şimdi sen yokken Aslı gelir.
+0422 [2.8s|55] K17 Sen burada olmazsın. Allah korusun.
+0423 [2.5s|51] K18>K17 Gelir mi diyorsun? Tövbe tövbe.
+0424 [1.7s|33] K17 Hadi İsmail kalk yürü hadi.
+0425 [1.3s|26] K18 Paşa.
+0426 [1.9s|37] K18>K17 Tamam gidelim de nereye? Servet'e.
+0427 [4.2s|83] K18 Ya o Servet'in mekanını bilen var mı aramızda? İsmail.
+0428 [3.6s|71] K18 Yerini bilsem burada sizinle oturuyor olmazdım.
+0429 [2.1s|42] K18 Gidin Nihat'tan öğrenin işte.
+0430 [1.7s|33] K18 [Ve?] [hadi.?] Hadi.
+0431 [2.6s|51] K18 En sonunda Servet düşmanı da olduk.
+0432 [1.0s|20] K13 Baba.
+0433 [3.2s|64] K13 Yeğenlerin ölümden dönmüş. Senin ettiğin lafa bak.
+0434 [1.9s|38] K18 Bırak beni düzeltmeyi de
+0435 [3.5s|70] K18 sen git aynaya bak, o manyak sıfatını düzelt.
+0436 [1.0s|20] K18 Manyak.
+0437 [1.0s|20] K17 Abi.
+0438 [1.2s|25] K13 Adnan. Durum ne?
+0439 [3.5s|70] K17 Çok şükür sağlığı iyi abi. Efraim abi kısa bir [süre?] [yerine?] görebildi.
+0440 [2.2s|44] K17 Ama odaya herkesi almıyorlarmış.
+0441 [1.8s|35] K15>K16 Kaçıncı katta? Üç abi.
+0442 [2.7s|54] K16>K15 Bu arada size de geçmiş olsun. Eyvallah.
+0443 [1.4s|27] K15 Yanında biri var mı?
+0444 [1.5s|30] K16 Aslı Hanım da burada.
+0445 [2.2s|43] K16 Az önce Bozkurt [abi?] ifadeye aldılar.
+0446 [2.1s|41] K15>K16 Tamam. Sağ ol [Adnan.?] Eyvallah abi.
+0447 [1.9s|38] K19 Geçmiş olsun Haydar Ali.
+0448 [1.0s|20] K16 Sağ ol.
+0449 [1.9s|38] K19 Yılmaz Bey'e gitmişsin.
+0450 [1.0s|20] K16 Gittim
+0451 [2.6s|52] K16 ve bize bunu yapanların adresini istedim.
+0452 [2.5s|49] K16 Sen de bana o adresi ileteceksin Aslı.
+0453 [4.2s|84] K19>K16 Haydar Ali adresi bizden alıp bir şey yapacak olursan- Ben sizden yeterince laf
+0454 [1.2s|23] K16 dinledim Aslı.
+0455 [1.7s|33] K16 Sen bana adresi ilet,
+0456 [1.8s|36] K16 sonra da arkamı topla.
+0457 [2.4s|48] K19>K16 Sen bir tavırlı mısın? Yo,
+0458 [1.6s|31] K16 tavırlı falan değilim.
+0459 [1.8s|36] K16 Aksine sevgi doluyum size karşı.
+0460 [2.2s|43] K19 Haydar Ali seni uyarmaya çalıştım.
+0461 [3.6s|72] K19>K16 Yanındakiler varken telefonda ne diyebilirim başka? Neyse
+0462 [1.1s|21] K16 Aslı. Neyse.
+0463 [1.9s|37] K16 Bozo çıkacak mı bugün?
+0464 [1.1s|22] K19 Çıkacak.
+0465 [1.7s|34] K19 Şimdi savcılığa geçiyorum.
+0466 [2.1s|43] K16 Tamam, haber bekliyorum senden.
+0467 [1.6s|31] K15 Şükür iyisin.
+0468 [1.0s|20] K16 Bozo ne durumda?
+0469 [2.9s|57] K15 Ya ne olduğunu bilsen delirirsin Haydar Ali.
+0470 [1.4s|28] K16 Biliyorum [Necip.?]
+0471 [1.5s|30] K15 Nereden biliyorsun?
+0472 [1.6s|32] K16 Aslı'yla karşılaştık, o söyledi.
+0473 [2.5s|49] K15 Ya insan kendine böyle bir şeyi niye yapar?
+0474 [3.4s|67] K15 Neyse şuradan hayırlısıyla bir çıkalım, o dürümcüye uğrayıp bunun hesabını soracağım
+0475 [1.0s|20] K15 illaki.
+0476 [3.2s|64] K15 Ya biz emniyete her girdiğimizde bu heriften dürüm söylüyoruz.
+0477 [1.9s|38] K15 Bize bunu nasıl yapar ya?
+0478 [2.7s|53] K16 Belli ki Rüzgar da aynı yerden dürüm yiyor.
+0479 [2.1s|41] K15 Ama bu sefer yanlış seçim yaptı.
+0480 [1.3s|26] K16 Konu dürümcü mü peki?
+0481 [4.8s|84] K15 Ya değil tabii de yani ben de bu öfkeyi bir yerden çıkaracağım ama değil mi?
+0482 [1.0s|19] K16 Defo.
+0483 [5.0s|84] K16>K15 Bulursan ondan çıkarırsın. Benim de planım o. Ama çok dillendirmez miyim diyorum.
+0484 [1.0s|20] K16 Bakayım buraya.
+0485 [1.7s|34] K16 Bir dakika müsaade var mı?
+0486 [1.3s|25] K20 Akrabanız mı?
+0487 [2.9s|57] K16 Kız kardeşinin kocası. Birinci derece yani.
+0488 [1.7s|34] K20>K16 Beş dakika. Eyvallah.
+0489 [1.2s|23] K2 Haydarım.
+0490 [1.5s|29] K16 Ben sana ne diye hitap edeyim?
+0491 [1.0s|20] K2 Ne demek?
+0492 [2.0s|39] K16 Ya şu kendine yaptığına bir bak.
+0493 [3.3s|65] K16 Deli mi diyeyim sana, amcan gibi manyak mı diyeyim, ne diyeyim?
+0494 [1.1s|23] K2 Deli olur deli.
+0495 [2.2s|44] K2 Kardeşlerimi taramışlar.
+0496 [1.5s|29] K2 Parmaklıklar ardındayım.
+0497 [1.4s|28] K2 Deli olmayıp ne yapacağım?
+0498 [1.5s|29] K16 Kardeşlerin iyi çok şükür.
+0499 [1.5s|29] K16 İkisinde de bir sıkıntı yok.
+0500 [1.4s|27] K2 Sen kardeşim değil misin?
+0501 [2.5s|50] K2>K16 Niye soyutladın şimdi kendini? Öyleyim.
+0502 [1.2s|24] K16 Sen de iyisin çok şükür.
+0503 [1.1s|21] K2 Buldunuz mu adamı?
+0504 [3.2s|63] K16 Paşa tam da adamlardan birini. Peşine düşmüşlerdir.
+0505 [2.3s|45] K2 Aman diyeyim Haydar [bir?] şey yapmasınlar.
+0506 [1.9s|37] K2 Bana azim ettiren lazım.
+0507 [1.2s|24] K16 Seni tanıyorlar Bozo.
+0508 [1.9s|37] K16 Ne isteyeceğini biliyorlar. Merak etme.
+0509 [2.1s|41] K2 Sen beni tanıdığına pişman mısın Haydar?
+0510 [1.3s|26] K2 Bir soru sordum sana.
+0511 [1.2s|24] K2 Samimi cevap ver.
+0512 [1.0s|20] K16 Çok.
+0513 [1.0s|20] K2 Çok memnunum.
+0514 [1.5s|30] K2 Öyle mi diyecektin?
+0515 [1.8s|36] K16 Başka bir şansım var mı kardeşim?
+0516 [2.2s|43] K2 Ama olsun da istemezsin, hı?
+0517 [1.6s|33] K16 Buna samimi bir cevap vereyim.
+0518 [2.0s|40] K16 Başka bir şansım olsun isterdim Bozo.
+0519 [1.0s|20] K2 Ne demek?
+0520 [2.5s|50] K16 Seni başka şartlar altında tanımayı tercih ederdim.
+0521 [1.0s|20] K2 Eyvallah.
+0522 [1.0s|20] K2 Haklısın da.
+0523 [2.1s|42] K2 Evlendiğin gün şu başına gelenlere bak.
+0524 [1.5s|30] K2 Ama merak etme kardeş,
+0525 [1.2s|25] K2 telafi edeceğim.
+0526 [1.0s|20] K2 Söz.
+0527 [1.3s|26] K16 Olur,
+0528 [1.5s|30] K16 olur. Hepsi hallolur.
+0529 [1.5s|29] K16 Sen bir çık da
+0530 [1.1s|21] K16 gerisine bakarız.
+0531 [5.4s|84] K21 Yani. Peki Bozkurt'un bu konudaki çözümü ne? Yani böyle aynı çatı altında olmaz ki.
+0532 [2.0s|40] K19 Geçici bir süreç diye bakıyoruz Hülya.
+0533 [3.3s|66] K19 Yani ortada sonuçta hayati bir tehlike olduğu için.
+0534 [2.8s|56] K21 Tamam da o zaman gitsinler Sultanlarda kalsınlar yani.
+0535 [1.9s|37] K21 Böyle aynı evin içinde, dip dibe.
+0536 [4.5s|84] K19 Sultanların başına ne geldiğini bilmiyor musun canım? Yine en güvenli yer burası.
+0537 [1.0s|20] K19 Tabii
+0538 [4.9s|84] K19 Ceylan buna ne kadar sabreder onu bilmiyorum. Bence Bozo bir çözüm bulacak.
+0539 [1.3s|26] K19 Oldu da bulamadı.
+0540 [1.5s|30] K19 O zaman ben bir çözüm bulacağım.
+0541 [3.2s|64] K21 Yani Ada burada çok memnun gözüküyor ama
+0542 [2.8s|55] K21 sizi niye bir anda bu kadar sevdi ben onu anlayamadım.
+0543 [4.2s|83] K19 Çiğdem Bence o kaldığı evde çok sevgi veya ilgi görmüş bir çocuk değil, o yüzden
+0544 [0.8s|16] K19 öyle.
+0545 [1.0s|19] K21 Hı.
+0546 [2.8s|56] K19 Benim bildiğim Bozkurt çocuk sevmez.
+0547 [1.1s|21] K19 Yani
+0548 [6.1s|84] K19 kendi çocuğu olsa sever senden hatta tapar. O anlamda söylemedim.
+0549 [4.7s|84] K19 Başkalarının çocuklarına karşı tahammüllü biri değildir Bozkurt.
+0550 [3.5s|70] K19 Bu iş o kadar uzun sürmez [bak?] gör. Yakında yollar onları.
+0551 [4.9s|84] K21 Çocuk sessiz sakin. Bir çocuk sevilmeyecek bir çocuk değil de Derya'nın burada
+0552 [1.6s|32] K21 olması doğru değil.
+0553 [2.4s|48] K21 Yani sonuçta eski sevgili.
+0554 [4.1s|82] K21 Tamam çok güzel. Senin kendine de Bozkurt [da?] güvenin tam.
+0555 [5.7s|84] K21 Ama yani ben küçücük bir yanlış harekete, küçücük bir bakışa bile açıkçası olay
+0556 [1.6s|31] K21 çıkartırdım.
+0557 [1.8s|36] K19 Bize mi anlatıyorsun onu Hülya?
+0558 [3.7s|74] K19 Yani bir kıskançlık olayı yüzünden Merdan abiye kıyıyordun az daha.
+0559 [5.2s|84] K4 Neyse ne. Yani ben şöyle düşünüyorum ortada mağdur bir kadın ve bir kız çocuğu var.
+0560 [2.2s|44] K4 Yani bence ben bana yakışanı yapıyorum.
+0561 [2.1s|42] K4 Evime sığınan insanlara kucak açıyorum.
+0562 [1.0s|20] K4 Ha
+0563 [2.7s|54] K4 olur da iyi niyetimi suistimal edecek olursa da
+0564 [1.6s|31] K4 işte o zaman işler değişir.
+0565 [1.9s|38] K4 Bütün bunlara ben sebep oldum.
+0566 [1.1s|22] K4 Olmayacak böyle.
+0567 [1.8s|36] K4 Bozkurt gelsin konuşacağım.
+0568 [1.6s|31] K8 Ne konuşacaksın Derya?
+0569 [2.4s|48] K8 Yıllar sonra adama çocuğun var demişsin.
+0570 [4.4s|84] K8>K4 Bu saatten sonra ne diyeceksin de ne olacak? Ne diyebilirim Gülsüm Anne?
+0571 [1.7s|33] K4 Bırak beni gideyim diyeceğim.
+0572 [2.4s|48] K8 Kızını bırakıp gidemeyeceğine göre.
+0573 [2.4s|48] K8 Ada'nın durumunu kimse bilmiyor ya hani.
+0574 [1.7s|34] K4 Ne yapayım Sultan?
+0575 [1.1s|22] K4 Yani ne bileyim,
+0576 [1.3s|25] K4 yurt dışına giderim
+0577 [2.5s|49] K4 yani Bozkurt istediği zaman gelir kızını görür.
+0578 [5.1s|84] K22 Derya Allah aşkına, sen Bozkurt abiyi hiç mi tanımıyorsun? Hayatta bırakmaz kızını.
+0579 [3.0s|60] K4 Ne öneriyorsun Yıldız peki? Ne yapayım?
+0580 [1.8s|36] K4 Şu olanlara baksana.
+0581 [2.5s|49] K4 Yarın daha kötü olmayacağını kim söyleyebilir?
+0582 [2.2s|44] K4 Herkesin iyiliği için söylüyorum.
+0583 [1.9s|38] K8 Abime sormadan bir çocuk yaptın.
+0584 [3.5s|69] K8 Bence bu saatten sonra abim bir şey demeden hiçbir şey yapma Derya.
+0585 [1.9s|37] K8 Hepimizin iyiliği için söylüyorum.
+0586 [3.9s|77] K23>K22 Bitirdim Yıldız abla. Aferin güzelim, geç sen, geliyorum ben şimdi.
+0587 [2.9s|58] K22 Bak beş dakikada bitirdi en zor puzzle'ı görüyor musun?
+0588 [2.9s|57] K22 Yavuz abim tam dört gece cebelleşti.
+0589 [2.6s|53] K8 Ben Ada'nın kime çektiğini çok iyi biliyorum da.
+0590 [2.8s|56] K8 Yavuz'un kime çektiğini hiç bilemedim.
+0591 [1.0s|20] K24 Teşekkürler.
+0592 [1.3s|26] K24 Rüzgar.
+0593 [1.4s|28] K24 Nasılsın? İyi misin?
+0594 [1.0s|20] K13 Ben iyiyim.
+0595 [2.6s|52] K13>K24 Arkadaş nasılmış? O arkadaş derken.
+0596 [1.4s|28] K13 O arkadaş işte.
+0597 [2.9s|58] K13>K24 Kendini şişleyen. Durumu iyiymiş.
+0598 [3.7s|74] K24 Buradaki kamera kayıtlarına baktığımızda dediğin gibi kendini şişlemiş.
+0599 [3.6s|72] K24 Rüzgar burada gerçekten ne oldu? Anlatır mısın bana?
+0600 [2.3s|46] K13 Ne olduysa oldu. Boş [ver?] sen.
+0601 [3.2s|64] K13 Ne yapıyoruz şimdi? Savcılığa mı çıkıyoruz, ifade mi veriyoruz? Ne yapacağız?
+0602 [4.0s|79] K24 Bahsi geçen depoda çıkan silahlar işlevsizmiş. Oradan bir şey çıkmaz.
+0603 [2.8s|56] K24 Buradaki kamera görüntülerinde de seninle bir ilgisi yok.
+0604 [1.7s|34] K24 Yıldırım'a bakıp haber vereceğim.
+0605 [1.8s|36] K24 Ne olacağını birazdan öğreneceğiz.
+0606 [1.9s|37] K13 Ben buradan çıkana kadar
+0607 [1.8s|35] K13 o arabayı kim taramış öğrenin.
+0608 [1.4s|27] K24 Hah. Haydar Ali.
+0609 [1.0s|20] K13 Kardeş.
+0610 [2.0s|39] K24>K13 Size de geçmiş olsun. Eyvallah.
+0611 [2.3s|45] K24>K13 İyisiniz değil mi? Nedir bu? İyiyiz, iyiyiz.
+0612 [1.2s|23] K13 Bozo da iyi.
+0613 [3.1s|62] K13 Çıkar birazdan. Aslı savcıyla konuşmuş.
+0614 [2.6s|51] K13>K24 Serbest bırakacaklar. Şükür.
+0615 [2.2s|43] K25>K13 Sen görüştün mü yeğenimle? Görüştüm.
+0616 [2.4s|47] K24>K13 Geçmiş olsun Haydar Ali. Eyvallah.
+0617 [2.9s|57] K13 Ferhat, bir Paşa'yı ara. Adama sakın bir şey yapmasın.
+0618 [2.9s|57] K24 Söyledik, bir şey yapmayacaklar. Hele bir bulsunlar da.
+0619 [1.2s|24] K13>K25 Baba. Ne?
+0620 [4.3s|84] K13 Hani kimseyi görüştürmüyorlardı. Biz yakın akrabasıyız. Soyadımız bile aynı.
+0621 [2.0s|40] K25 Senin için bir tek o aynı.
+0622 [1.5s|30] K25 Tipine bakarak
+0623 [1.2s|23] K25 içeri alıyorlar.
+0624 [3.5s|69] K24>K13 Kesin Aslı Hanım ricacı olmuştur. Yoksa zor yani. Tabii.
+0625 [3.3s|66] K24>K13 Bilseydim ben de giderdim. Bozkurt abiyi görmeye mi?
+0626 [1.3s|25] K13 Aslı'yı görmeye mi [Derdo??]
+0627 [1.8s|36] K24 Neyini anlamıyorsun Ferhat?
+0628 [1.8s|36] K24 Aslı Hanım'ı görmeden
+0629 [4.0s|79] K24>K13 Bozkurt'u görmek zor yani. Bozo birazdan buraya geliyormuş ya.
+0630 [6.0s|84] K13>K25 Neyini uzatıyorsunuz? Çok şükür yeğenim sağ. Tutuklu değil, taburcu da ediliyormuş.
+0631 [1.0s|20] K25 Merdan
+0632 [2.6s|52] K25 Bozkurt'uma söyle. Yıldırım'ı aradım.
+0633 [1.6s|31] K25 Yarın sabah bana gelecek.
+0634 [2.2s|43] K25 Servet'in yerini biliyor mu
+0635 [1.7s|34] K25 ağzını arayacağım.
+0636 [1.9s|38] K13>K25 İletirim amca. Eh
+0637 [1.0s|20] K25 hadi
+0638 [1.1s|21] K25 bize müsaade.
+0639 [1.0s|20] K25 Hadi.
+0640 [1.8s|36] K25 Aşağı duyara gidiyoruz.
+0641 [3.0s|60] K24 Baba bari onları bekleseydik.
+0642 [3.9s|78] K25 Eğer senin umduğunu beklersek bir ömür geçer.
+0643 [2.6s|52] K25 Hadi dediğimi yap manyak.
+0644 [4.2s|84] K24>K13 Sağ olasın Mehmet. Görüşmek üzere. Eyvallah. Geçmiş olsun Rüzgar. Sağ ol.
+0645 [1.2s|24] K13 Sen yapmamışsın.
+0646 [4.1s|82] K13 Bozo kendini şişlemiş diye dedikodu yapıyorlar. Ne oldu tam olarak içeride?
+0647 [4.4s|84] K13 Sen boş ver içeride ne oldu? Esas dışarıda ne oldu? Kim sıkmış Sultan'la Paşa'ya?
+0648 [1.9s|37] K24 Sen arabaya bin evde konuşuruz.
+0649 [1.2s|25] K24 İç biraz karışık.
+0650 [1.6s|31] K13 Abim geçmiş olsun.
+0651 [1.0s|20] K24 Hadi beyler.
+0652 [1.6s|32] K11 Paşalar bulmuş mu adamı?
+0653 [3.1s|62] K15 Mekanı tespit etmişler. Yavuz aradığında yoldalardı.
+0654 [1.0s|20] K11 İyi.
+0655 [2.2s|43] K15 Amcanlar ofiseydi, gitmişler.
+0656 [2.1s|41] K15 Merdan'la Ferhat seni bekliyorlarmış.
+0657 [4.3s|84] K15 Paşaların durumuna göre eğer bir şey yapılacaksa senden habersiz hareket etmeyelim
+0658 [1.8s|36] K15 diye konuşmak için kalmışlar.
+0659 [1.6s|32] K11 Adnan'ı sağa çek.
+0660 [1.0s|20] K15 Hemen abi.
+0661 [1.3s|26] K15 Hayırdır Bozo?
+0662 [2.4s|47] K11 Karıma gül alacağım Efraim. Müsaade et.
+0663 [3.6s|72] K15 Estağfurullah Bozo. Yani söyleseydin biz hallederdik.
+0664 [1.3s|25] K11 Benim karım ya,
+0665 [1.8s|35] K11 ben almak istedim.
+0666 [1.0s|20] K15 Peki.
+0667 [2.1s|42] K11>K5 Hayırlı işler abi. Sağ olun. Hoş geldiniz.
+0668 [1.4s|28] K11 Hoş gördük.
+0669 [1.0s|20] K5 Buyurun.
+0670 [1.2s|25] K11 Kolay gelsin abi.
+0671 [2.0s|39] K8>K11 Teşekkürler. Hayırlı işler ablacığım.
+0672 [1.6s|33] K8 Teşekkürler. Sağ olun.
+0673 [2.0s|40] K11>K5 Şu pembe olandan. Hemen hemen.
+0674 [1.9s|37] K15 Balon Ceylan'a değil herhalde ha.
+0675 [1.1s|21] K11 Gül Ceylan'a.
+0676 [1.2s|24] K11 Balon benim için.
+0677 [1.1s|21] K1 Kahretsin!
+0678 [1.5s|30] K1 Abi pardon ya.
+0679 [2.6s|52] K1 Yani bir anda [irkiledince?] frene basmış bulundum.
+0680 [1.9s|38] K15 Affedersin Bozo.
+0681 [3.3s|65] K15 Yani seni bırakalım, ben hemen gider en güzelini alır gelirim.
+0682 [3.2s|63] K11 En güzeli buydu Efraim. Çünkü ben seçmiştim.
+0683 [4.0s|80] K11 Arkadaki adamlarına söyle. Bir tane daha vardı. Gidip alıp bize yetiştirsinler.
+0684 [1.0s|20] K11 Ver şunu.
+0685 [1.0s|19] K15 Oğlum.
+0686 [1.4s|27] K15 Gidin alın gelin.
+0687 [2.3s|45] K15 Ha aynısından. Pembe alın.
+0688 [1.0s|20] K1 Al.
+0689 [2.9s|58] K26>K15 Hoş geldiniz. Geçmiş olsun efendim. Sağ ol kızım.
+0690 [4.0s|80] K11 Vay vay vay! Rüzgar'ım gelmiş.
+0691 [2.4s|47] K11 Hele bir anlat nasıl yaptın şu işi?
+0692 [2.7s|54] K15 Vallahi benim de kafamda bazı sorular var baba.
+0693 [1.0s|20] K11 Anlamadım.
+0694 [2.0s|40] K15 Sultan'ın olduğu aracı taramışlar.
+0695 [1.6s|33] K15 Kim yaptı? Senin bir bilgin var mı?
+0696 [2.1s|42] K15 Benim yaptırdığımı düşünmedin herhalde.
+0697 [2.2s|43] K11 Ya ben nereden bileyim kim taramış?
+0698 [2.1s|41] K11 Ben sana ne diyorum, sen bana ne diyorsun?
+0699 [2.4s|48] K15 Ya senin bana dediğin şeyi ben yapmadım.
+0700 [1.6s|31] K15 Bozo kendi kendine yaptı.
+0701 [2.7s|53] K15 Yani ortada alkış tutulacak bir şey yok.
+0702 [1.4s|28] K11 Ben hiçbir şey anlamadım.
+0703 [0.9s|17] K15 Tefo.
+0704 [5.4s|84] K15>K11 Şu işi doğru düzgün bir anlat hele. Ya ben senin merakını illaki gideririm de
+0705 [4.3s|84] K11 sen önce bir Rüzgar'ın merakını gider. Ya nereden bileyim ben onlara kim ne yaptı?
+0706 [2.8s|55] K11 Olayları bile Azize buraya geldi de ondan öğrendim ben.
+0707 [4.3s|84] K11 Hem sen niye Hanoğullarına yapılan şeyin peşine düşüyorsun ki? Sana ne?
+0708 [1.4s|27] K11 Hasım mısınız siz oğlum?
+0709 [3.2s|63] K15 Sultan'ın olduğu aracı taramışlar diyorum ya baba.
+0710 [1.5s|30] K11 Ben ne bileyim oğlum.
+0711 [3.6s|71] K11 Bozo'nun düşmanı çok. Gene kim bilir kimlerin canını yaktı.
+0712 [1.7s|34] K11 Ama illaki bulur yapanı.
+0713 [3.4s|68] K15 Neyse ne. Kendine [ne?] der bilmem ama ben bulacağım.
+0714 [1.1s|21] K15 Tefo.
+0715 [1.1s|22] K15 Hakan'ı ara.
+0716 [1.4s|28] K15 Hepsi buraya gelsin.
+0717 [3.0s|59] K15 Eğer içlerinden bir tanesinin parmağı çıkarsa bu işte
+0718 [2.6s|53] K15>K11 bu evden sağ çıkmayacak haberin olsun. Tamam.
+0719 [1.2s|23] K15 Sağ olasın.
+0720 [1.4s|27] K26 Afiyet olsun efendim.
+0721 [3.1s|63] K11 Şu Bozo olayını adam akıllı anlatacak mısın Rüzgar?
+0722 [1.2s|24] K15 Ben bir şey yapmadım.
+0723 [1.4s|27] K15 Yapsam anlatırdım.
+0724 [1.9s|38] K15 İnşallah sen de benim gibi yaparsın.
+0725 [4.7s|84] K8 Canım. Sen nasıl olsa buradasın. Geçmiş olsun dileklerimizi iletirsin.
+0726 [2.6s|52] K26 Bekleseydiniz anne. Nasıl olsa gelir birazdan.
+0727 [4.0s|80] K8 Şimdi yorgundur. Bir de biz yük olmayalım. Biz geliriz illaki.
+0728 [1.5s|29] K26 İyi hadi uğurlayayım ben sizi.
+0729 [1.2s|24] K16 Çıkıyor musunuz?
+0730 [2.9s|58] K8 Çıkalım yavrum çıkalım. Şimdi bile bile bana yüklenir.
+0731 [3.9s|77] K8 Sen niye ona da muska yaptın diye zaten suçlayacak birini arıyor.
+0732 [2.6s|52] K8>K16 En iyisi ben canımı kurtarayım. Tamam.
+0733 [3.6s|71] K22>K8 Sanki daha sonra kızmayacak teyze. Yıldız Bugün o gün değil yavrum.
+0734 [2.0s|40] K8>K22 Hadi görüşürüz çocuğum. Görüşürüz anne.
+0735 [3.0s|60] K8>K4 Görüşürüz. Sen nasılsın hayatım? Her şey yolunda mı?
+0736 [1.1s|21] K16 Yolunda.
+0737 [1.6s|32] K16 Sen nasılsın? Daha iyi misin?
+0738 [1.2s|23] K4 Daha iyiyim
+0739 [1.3s|26] K4 de işte.
+0740 [4.3s|84] K4 Evdekiler de daha iyi olsun diye acaba abim gelmeden önce bir Derya'yla konuşsam mı
+0741 [1.6s|31] K4>K16 diyorum. İyi olur.
+0742 [2.7s|54] K16 Ben de bir Ceylan'la konuşayım. Bozo geliyor diyeyim.
+0743 [1.0s|20] K4 Tamam.
+0744 [1.0s|20] K16 Merhaba.
+0745 [1.5s|29] K16 Bozo yoldaymış, geliyormuş.
+0746 [1.6s|33] K4 O hep bir yolunu bulur, gelir de
+0747 [1.9s|38] K4 sen ne zaman kendine geleceksin Ali?
+0748 [1.0s|20] K16 O ne demek?
+0749 [2.0s|39] K4 Mutlusun yani yaşadığın hayattan.
+0750 [1.7s|34] K16 Yaşıyor gibi mi görünüyorum Ceylan?
+0751 [1.5s|30] K4 Öyle gözüküyorsun.
+0752 [1.5s|30] K4 Ben seni izliyorum.
+0753 [2.2s|43] K4 Buldun kendine tutunacak bir dal.
+0754 [2.1s|41] K4 Bakalım orada ne kadar oyalanacaksın.
+0755 [3.0s|60] K16 Sen daha geçen gün bana ben Bozo öyle yoluma devam edeceğim demedin mi?
+0756 [1.0s|20] K16 Ne oldu?
+0757 [1.9s|38] K16 Yoluna biri çıkınca bana mı sardın yine?
+0758 [1.7s|33] K16 Bak Derya orada.
+0759 [5.3s|84] K16>K4 Git ona sar. Ya benim başıma neler gelmiş? Derya kim ya? Allah Allah.
+0760 [2.1s|41] K16 Maalesef Bozo'nun çocuğunun annesi.
+0761 [2.1s|42] K16 Ortada rekabet edemeyeceğim bir durum var yani.
+0762 [2.9s|57] K4 Pardon, ben tam olarak neyle rekabet edemeyecekmişim?
+0763 [1.5s|29] K4 Mevzu çocuk doğurmak mı?
+0764 [1.0s|20] K4 Yaparım.
+0765 [1.1s|21] K4 Onu da yaparım.
+0766 [1.0s|20] K16 Doğrudur.
+0767 [2.1s|41] K16 Sevmediğin bir adamdan çocuk da yaparsın sen.
+0768 [1.0s|20] K4 Evet.
+0769 [1.9s|37] K4 Eğer benim sevdiğim adam
+0770 [1.9s|38] K4 bana bütün bu olanları yaşatıyorsa
+0771 [1.6s|32] K4 kim bilir daha neler yaparım.
+0772 [1.0s|20] K16 Yap.
+0773 [1.1s|21] K16 Yap Ceylan.
+0774 [2.2s|44] K16 Geri dönüşü olmayan bir hata daha yap sen.
+0775 [1.8s|36] K4 Bir erkek çocuğu her şeyi değiştirir.
+0776 [2.2s|43] K4 Bozo Derya'ya git diyebiliyor mu?
+0777 [1.2s|25] K4 Ona bir şey yapabiliyor mu?
+0778 [1.8s|36] K4 Yani bana hiçbir şey olmaz.
+0779 [1.0s|20] K4 Ama sen,
+0780 [2.1s|42] K4 sen bu saatten sonra kendini düşün Ali.
+0781 [1.0s|20] K4 Derya.
+0782 [1.2s|24] K4 Yani demem o ki
+0783 [2.0s|40] K4 gördüğün gibi burada mutlu bir yuva var.
+0784 [1.7s|33] K4 Maalesef seninkinin aksine.
+0785 [1.6s|33] K4 Ve ben çok iyi biliyorum ki
+0786 [1.9s|37] K4 sen abimi hâlâ seviyorsun.
+0787 [3.4s|68] K4 Ama böyle durumlarda sevgi benim için en değersiz şeydir.
+0788 [2.2s|44] K4 Eğer ki birinin mutluluğunu zedeleyecekse.
+0789 [1.0s|20] K27 Sultan
+0790 [2.9s|57] K27 abim ben evlilik insanı değilim deyip
+0791 [1.8s|35] K27 beni yarı yolda bırakmış biri.
+0792 [3.3s|65] K27 Sırf Bozkurt'un da bir parçasını taşıdığım için
+0793 [2.0s|39] K27 yıllarca bir psikopatı çektim.
+0794 [1.0s|20] K27 Evet doğru.
+0795 [1.0s|20] K27 Çok doğru.
+0796 [1.2s|24] K27 Çok sevdim abini.
+0797 [1.8s|35] K27 Çok önemsedim mutluluğunu.
+0798 [3.3s|65] K27 O yüzden de bunca zaman hiçbirinizi rahatsız etmedim.
+0799 [2.7s|53] K27 Ben buraya kimseyi ayırmaya gelmedim.
+0800 [1.8s|35] K27 Kızımı korumak için buradayım.
+0801 [2.1s|41] K27 Abinle aynı yerdeyiz yani.
+0802 [1.9s|38] K4 Eğer sadece buysa bir sorun yok.
+0803 [2.8s|55] K4 Abim olsa da olmasa da hepimiz buna varız zaten.
+0804 [1.0s|20] K4 Ama
+0805 [2.1s|41] K4 eğer ki bu durumu suistimal edip
+0806 [1.5s|30] K4 abimle yakınlaşmaya
+0807 [2.4s|47] K4 ya da Ceylan'la arasını açmaya kalkarsan
+0808 [1.6s|32] K4 karşında beni bulursun.
+0809 [1.1s|22] K4 Mutlularmış.
+0810 [2.5s|49] K4 Ben mutsuz kadını nerede görsem tanırım.
+0811 [1.5s|30] K4 Ceylan mutlu falan da.
+0812 [1.2s|24] K16 Öm-rüm.
+0813 [2.6s|52] K4 Ömrüm, ömrüm diye ömrümü yedin Bozo.
+0814 [1.0s|20] K16 Aaa!
+0815 [3.5s|69] K16 Gülü seven dikenine katlanır hayatım. He Efo?
+0816 [1.0s|20] K22 Öyle.
+0817 [3.1s|62] K4 Her seferinde gönlümü almanın bir yolunu buluyorsun.
+0818 [2.6s|52] K4 Ama bunu getirerek değil, geri gelerek.
+0819 [2.9s|58] K16 Beni senden ne kadar uzaklaştırabilirler Ceylan'ım?
+0820 [1.5s|29] K16 Mümkün mü bu?
+0821 [1.3s|26] K16 Sen tam burandasın.
+0822 [4.4s|84] K23>K5 Hoş geldin Bozkurt baba. Hoş gördük güzeller güzeli. Nasılsın?
+0823 [1.3s|26] K23 İyiyim, teşekkür ederim.
+0824 [0.9s|18] K5 Buyursunlar.
+0825 [1.4s|28] K23>K5 O benim mi? Hııı.
+0826 [2.7s|54] K23 Anne, sen mi söyledin pembeyi çok sevdiğimi?
+0827 [2.9s|57] K27 Hayır tabii ki. Tahmin etmiş.
+0828 [1.5s|29] K23 Teşekkür ederim.
+0829 [1.0s|20] K5 Rica ederim.
+0830 [2.2s|43] K27>K5 Geçmiş olsun Bozkurt. Sağ ol.
+0831 [2.6s|52] K27 Gören de hiçbir şey olmamış zanneder.
+0832 [3.7s|73] K5 Beni boş ver. Siz iyisiniz ya, önemli olan o.
+0833 [2.2s|45] K27 İyiyiz abiciğim, iyiyiz. Merak etme.
+0834 [1.0s|20] K5 Haydarım.
+0835 [2.2s|43] K28>K5 Evine hoş geldin Bozo. Hoş bulduk Haydar.
+0836 [0.9s|18] K5 Ferhat.
+0837 [1.0s|20] K17 Hoş geldin abi.
+0838 [1.2s|24] K17 Korkuttun bizi.
+0839 [3.4s|67] K5 Korkacak bir şey yok. Düşmanlarımız korksun.
+0840 [1.0s|20] K5 Buyurun.
+0841 [2.2s|43] K28 Öbür arkadaşı da serbest mi bırakmışlar diye duyduk.
+0842 [3.5s|69] K27 bacım. Biz odamıza gidelim anneciğim.
+0843 [2.4s|48] K27>K23 Herkese iyi akşamlar. İyi akşamlar.
+0844 [1.3s|26] K27 Tekrar geçmiş olsun.
+0845 [1.8s|35] K5 Doğrusunu yapmışlar.
+0846 [2.7s|54] K5 Aksi takdirde bir daha nasıl karşılaşacağız?
+0847 [2.6s|52] K5 Onunla görülecek bir hesabımız var.
+0848 [2.8s|55] K28 Paşalar gelsin, şu hesap konusunu bir konuşalım Bozo.
+0849 [1.0s|20] K5 Hımm.
+0850 [1.8s|36] K18 Ev burası beyler.
+0851 [1.5s|29] K17 İsmail sen arabada kal.
+0852 [1.9s|38] K17>K18 Biz Yavuz'u alıp gelelim. Paşa bak.
+0853 [3.7s|74] K18 Beş kere Efraim aradı, iki kere Haydar Ali. Merdan'la Ferhat'ı demiyorum bile.
+0854 [3.0s|61] K18 Sakın adama bir şey yapayım deme. Abisi istiyor adamı.
+0855 [1.5s|30] K18 Anladın mı Yavuz?
+0856 [4.4s|84] K17 He, seni arayan bizi aramadı mı İsmail? Biz yanında yok muyduk?
+0857 [1.7s|33] K17 Ne diye bizi tembihliyorsun?
+0858 [3.2s|64] K17 E iki tokat atıp sürükleyip getireceğiz işte. Amma uzattın ya.
+0859 [1.0s|20] K17 Yürü Yavuz.
+0860 [1.5s|29] K17>K28 Yavuz. Tamam tamam.
+0861 [1.8s|36] K17 Paşa [ne?] oluyor lan?
+0862 [1.7s|34] K17 İsmail bir bak şuna. Yaşıyor mu bu?
+0863 [3.4s|68] K18 Lan elli defa sıkmayın dedim. Ne diye sıkıyorsunuz adama?
+0864 [1.1s|22] K17 Yavuz.
+0865 [2.5s|51] K17 Adam ölmemiş lan, inliyor. Koş koş.
+0866 [2.3s|45] K5 Dua et de bu çantaya takmışsın.
+0867 [1.7s|34] K5 Yoksa gebermiştin Nihat.
+0868 [1.8s|35] K9>K5 Ben bir şey yapmadım. Ya sus.
+0869 [2.7s|54] K17 Vallahi ben bacağına nişan aldım. Atlayınca sırtına denk geldi.
+0870 [3.0s|60] K17>K28 Dua etsin beynine denk gelmedi. Vallahi Paşa,
+0871 [2.5s|49] K28 Allah bizi korudu. Bu hıyara [asıl?] [değil.?]
+0872 [4.1s|82] K28>K17 İsmail arabayı getir de atalım şunun içine. Ne arabası? Ne arabaya atması ya?
+0873 [2.0s|40] K17 Adamın kan [havası?] var. Arabayı berbat eder.
+0874 [3.9s|78] K17>K28 Milyonluk araba. Başlatma arabandan Yavuz. Adamı yanımızda oturtacak halimiz yok ya.
+0875 [1.3s|25] K28 Bagaja atacağız zaten.
+0876 [1.1s|21] K5 Kalk.
+0877 [1.2s|25] K5 Yaran ağır. Kalk.
+0878 [2.4s|47] K9 Beni bırakın. Vallahi bir şey yapmadım ya.
+0879 [2.1s|41] K9 Ya bir suçum yok diyorum benim.
+0880 [1.0s|20] K9 Ya yapmayın.
+0881 [2.7s|54] K28 Ulan bize sıktın hâlâ konuşuyorsun ya.
+0882 [3.9s|77] K5>K28 Ne yapıyorsun? Öldüreceksin adamı. Sakin. Bize sıkmış. Hâlâ suçum yok diyor ya.
+0883 [1.8s|35] K5 Silah sesine polis gelir. Hadi.
+0884 [2.6s|52] K28 Paşa yemin ediyorum tanıdığım
+0885 [3.8s|76] K28>K17 en berbat nişancı sensin. Yavuz [Dedim?] ya bacağına nişan aldım.
+0886 [3.9s|78] K17>K28 Atlayınca sırtına denk geldi. Ne yapayım. Onu mu diyorum ben de.
+0887 [2.0s|39] K28 Dolar destesini vermişsin.
+0888 [3.6s|72] K28 Beş bin dolar gitti. Beş bin dolar. Beş bin dolar. Beş bin dolar.
+0889 [2.5s|50] K17 Başlayacağım şimdi [dolardan.?] Sür İsmail sür.
+0890 [1.3s|25] K5 Evet arkadaşlar.
+0891 [2.6s|51] K5 Bugüne kadar hep sizi destekledim.
+0892 [3.2s|65] K5 Yani bugünlere gelmenizde vesile oldum diyelim.
+0893 [1.9s|38] K5 Benim size itimadım tam.
+0894 [1.4s|29] K5 Ama görüyorsunuz işte,
+0895 [4.6s|84] K5 her şey doğru düzgün devam etsin, işlerimiz güzel güzel gitsin diye biz elimizden
+0896 [1.2s|24] K5 geleni yaparken
+0897 [2.1s|42] K5 Bozkurt Efendi kardeşime kıydı
+0898 [3.5s|69] K5 ve bizim bu arkadaşla artık yollarımız ayrıldı.
+0899 [1.3s|25] K5 Bu savaş
+0900 [1.6s|31] K5 benimle onun arasında.
+0901 [4.2s|84] K5 Benden habersiz bir iş yapan bana yanlış yapmış olur.
+0902 [1.0s|20] K5 Rüzgar.
+0903 [1.9s|37] K5 Biz bu yolda seninle beraber yürüdük.
+0904 [2.5s|51] K5 Sen olmasaydın Bozo bize ne destek olurdu
+0905 [1.8s|35] K5 ne de bu işlerin içine sokardı.
+0906 [2.3s|46] K20 Sen madem Boz'a karşı bir savaş açtın,
+0907 [1.3s|25] K20 benim safım belli.
+0908 [1.1s|21] K20 Ben seninleyim.
+0909 [1.1s|22] K5 Ben de seninleyim.
+0910 [1.0s|20] K20 Aynen.
+0911 [1.0s|20] K5 Eyvallah.
+0912 [1.6s|31] K5 Ben bir şeyler duydum.
+0913 [3.3s|65] K5 Tefo söyledi. Bu Altan'ın abisi. Neydi adı?
+0914 [1.3s|26] K20>K5 Servet. He
+0915 [1.1s|23] K5 Servet gelmiş.
+0916 [2.6s|51] K5 Sizin hanginizin onunla alakalı bağlantısı var?
+0917 [1.6s|31] K20 Biz ona taziyeye gittik.
+0918 [1.1s|22] K20 Altan'dan ötürü.
+0919 [5.0s|84] K5 İşte yani benim ceza kestiğim adamın taziyesine gitmeniz de bir tuhaf.
+0920 [5.2s|84] K20 Aslında biz Servet intikam peşine düşmesin diye Altan büyük bir hata yaptı demeye
+0921 [0.9s|17] K20 gittik.
+0922 [3.6s|72] K20 Böyle düşüneceğini bilseydik gitmezdik.
+0923 [2.0s|40] K5 Ben Servet'in kardeşine kıydım.
+0924 [2.3s|46] K5 Servet'in kime sıkması lazımdı bana?
+0925 [2.3s|46] K5 E ben bugün gözaltındayken kime sıktılar?
+0926 [1.4s|29] K20 Paşalara diye duyduk.
+0927 [1.2s|24] K5 Bu iş ne sizce?
+0928 [2.6s|51] K20 Servet zaten değişik bir adam.
+0929 [2.4s|48] K20 Ne zaman kime ne yapacağı belli olmaz.
+0930 [1.4s|27] K16 Siz neyi biliyorsunuz?
+0931 [2.1s|41] K16 Biz onu biliyoruz da
+0932 [1.0s|19] K16 siz
+0933 [3.1s|62] K16 başka bir şey biliyor musunuz diye soruyor Rüzgar.
+0934 [1.0s|20] K20 Rüzgar.
+0935 [1.0s|20] K20 Dediğim gibi
+0936 [2.7s|53] K20 biz bu yola seninle beraber çıktık.
+0937 [1.8s|35] K20 Sonuna kadar senin yanındayız.
+0938 [2.7s|54] K20 Eğer bu konuda Servet'ten şüpheleniyorsan
+0939 [3.2s|65] K20 bir görüşme ayarlarım, sorularını bizzat ona sorarsın.
+0940 [1.0s|20] K5 Sorarım.
+0941 [1.4s|27] K5 İyi madem
+0942 [1.4s|27] K5 benimle birliktesiniz,
+0943 [1.5s|30] K5 bu savaş sırasında
+0944 [2.8s|56] K5 benden habersiz iş yapmaya kalkan
+0945 [1.5s|29] K5 son işini yapmış olur.
+0946 [1.8s|36] K5 Bu konuda size güvenebilirim, değil mi?
+0947 [1.0s|20] K20 Güzel.
+0948 [1.0s|20] K20>K16 Güzel. Geldiler.
+0949 [1.0s|20] K20 Abi.
+0950 [1.0s|20] K5 Yavaş.
+0951 [2.8s|55] K20>K16 İyi misin? Senin söyleyeceklerine bağlı oğlum.
+0952 [1.0s|20] K5 Nihat nerede?
+0953 [1.0s|20] K16 Arabada.
+0954 [1.6s|31] K5 Niye burada değil?
+0955 [1.0s|20] K20 Yaralı.
+0956 [1.6s|31] K16 Nasıl yaralı?
+0957 [3.1s|61] K20 Yani hafif de diyemeyiz, ağır da diyemeyiz.
+0958 [5.1s|84] K20 Bagajda biraz daha durmaya devam ederse kan kaybından yaralı olmayacak artık.
+0959 [3.4s|68] K16>K20 Ben size ne söyledim oğlum? Abi biz adamdan öğreneceğimizi öğrendik.
+0960 [2.1s|42] K20 Bize yapılan saldırının emrini Servet vermiş.
+0961 [3.2s|63] K16 Peki bu yaralı arkadaştan Servet'in mekanını öğrenebildik mi?
+0962 [1.1s|22] K5 Evet öğrendik.
+0963 [3.9s|78] K5 Ama siz bekliyorsunuz diye teyit etmeden hemen aldık getirdik yani.
+0964 [2.6s|51] K20 Adam ölmek üzereyken yalan söyleyecek değil ya.
+0965 [4.3s|84] K20 Eğer abi senin müsaaden varsa biz gidip mekanı basalım, bu konuyu da bitirelim yani.
+0966 [1.9s|37] K16 Bozo bu işi çözmek bana düşer.
+0967 [3.0s|59] K16 Siz bana adresi verin, ben gidip gerekeni yaparım.
+0968 [1.0s|20] K20 Kardeş
+0969 [2.3s|46] K20 o adam [illa?] ki almıştır tedbirini.
+0970 [3.8s|76] K20 Hem tek başına gitmek ne ya? Biz sabahtan beri burada neyi bekliyoruz.
+0971 [3.6s|73] K20>K16 Gidelim, ne yapacaksak beraber yapalım. Aynen abi.
+0972 [1.7s|34] K16 Sonuçta ailemize sıktılar.
+0973 [1.0s|20] K16 Biz de gidelim.
+0974 [3.3s|65] K20 İsmail, Yavuz. Gidin bagajınızdakinden kurtulun.
+0975 [2.5s|49] K20 Haydar'ım sen nasıl istiyorsan öyle yap.
+0976 [2.9s|58] K20 Ama dediği doğru. Yalnız gitmesen daha iyi.
+0977 [1.0s|20] K5 [Ee?]
+0978 [1.3s|26] K5 ne yapıyoruz abi?
+0979 [2.1s|42] K16 Sen Sultan'ı alıp eve git Paşa.
+0980 [1.8s|36] K16 Melek evde yalnız, arayıp duruyor.
+0981 [1.2s|23] K5 Tamam öyle olsun.
+0982 [1.2s|24] K20 Haydar'ım.
+0983 [1.2s|23] K20 Ona bir sor bakalım
+0984 [2.5s|50] K20 size sıkmasını kim söylemiş.
+0985 [3.5s|69] K20>K16 Ondan sonra ne istiyorsan yaparsın. Tamam merak etme.
+0986 [1.9s|37] K16 Evet Paşam,
+0987 [3.3s|65] K16 bu Servet'in mekanı neredeymiş? Nasıl bir yer bir anlat bakalım.
+0988 [1.0s|20] K20 Ee
+0989 [1.7s|33] K20 ne diyor Hakanlar?
+0990 [2.6s|52] K5 Onlar bir şey demiyor baba. Ben dedim.
+0991 [1.5s|29] K20 Sen ne dedin?
+0992 [3.7s|74] K5 Bu savaş Boz'uyla benim savaşım. Araya kimse girmesin dedim.
+0993 [1.9s|37] K20 Onlar sana sadık.
+0994 [2.1s|41] K20 Yıllarca sen onları destekledin.
+0995 [1.7s|33] K20 Sana bir yanlış yapmazlar.
+0996 [1.8s|35] K20 Ölümlü dünya be Yıldırım.
+0997 [3.0s|59] K20 Kimin kime ne zaman yanlış yapacağını nereden bileceğiz?
+0998 [3.6s|72] K20 Kim derdi ki gün gelecek de Boz'uyla kanlı bıçaklı olacağız.
+0999 [1.5s|29] K5 Boz'unun kıydığı can
+1000 [4.1s|82] K5>K20 bizim canımız değilmiş gibi konuşuyorsun Tefo. Ya ben de onu diyorum işte.
+1001 [3.9s|78] K20 Olmaz dediğimiz şey sonunda geldi oldu.
+1002 [1.8s|36] K20 Yani savaşın kazananı yok.
+1003 [2.2s|45] K5 Ben girdiğim hiçbir savaşı kaybetmedim.
+1004 [1.0s|20] K20 Öyle de.
+1005 [2.4s|47] K20 Boz'uyla da hiç savaşmadın Rüzgar'ım.
+1006 [3.2s|63] K5 Tefo'yu arayıp ben de sizin tarafa geçmek istiyorum de istersen.
+1007 [2.5s|49] K20 Ya ben onu mu diyorum Allah Allah?
+1008 [1.4s|28] K20 Sen nereye ben oraya.
+1009 [3.7s|74] K20 Sonunda ölüm de olsa anca beraber, anca beraber.
+1010 [2.3s|45] K5 Ya bırakın şimdi ölümü falan da.
+1011 [1.4s|28] K5 Ben torunumu özledim.
+1012 [1.9s|39] K18 Bu konu ne olacak peki Rüzgar?
+1013 [1.8s|36] K18 İki paralık oldu.
+1014 [2.9s|57] K18 Taziyeye gelen herkes Bozo,
+1015 [2.0s|40] K18 Derya'yla torununa
+1016 [2.0s|40] K18 el koymuş diyor neredeyse.
+1017 [2.1s|43] K12 Valla kimin ne düşündüğü umurumda değil de.
+1018 [2.1s|41] K12 Ben yarın çözeceğim o işi.
+1019 [2.9s|57] K18 Nasıl çözecekmişsin? Bir delilik yapıp da
+1020 [3.7s|73] K18>K12 mekanını basmaya kalkma sakın. Mekanı basacağım demedim.
+1021 [2.3s|45] K12 Zaten yeğenimin olduğu yeri basacak değilim.
+1022 [1.3s|25] K12 İşi çözeceğim dedim.
+1023 [2.5s|50] K12 Sen yeter ki müdahil olma baba. Ben halledeceğim.
+1024 [1.0s|20] K18 İyi, tamam,
+1025 [1.6s|31] K18 ben yatmaya gidiyorum.
+1026 [2.0s|40] K12>K18 Allah rahatlık versin. İyi geceler.
+1027 [2.9s|57] K13 Yav neyle çözeceksin? Nasıl çözecek?
+1028 [1.7s|34] K13 Konu olmuş kördüğü.
+1029 [1.4s|28] K13 Hele anlat ben de bileyim.
+1030 [1.1s|21] K12 Sultan'la.
+1031 [1.4s|27] K13 Sultan'la?
+1032 [1.1s|22] K12 He.
+1033 [1.2s|24] K13 Nasıl olacak o iş?
+1034 [2.0s|39] K13 Daha bugün sıktın o Sultan'a.
+1035 [1.5s|30] K13 Neredeyse bizden biliyorlar.
+1036 [4.2s|83] K13 [Yav?] nerede göreceksin, ne diyeceksin de çözeceksin?
+1037 [1.5s|29] K13 Bak peşin peşin söylüyorum,
+1038 [2.5s|49] K13 o kızın elinin ayarı yok. Çeker vurur seni.
+1039 [1.1s|22] K13 Ben de bir şey yapamam.
+1040 [1.9s|37] K12 Beni vuran Sultan olsun be.
+1041 [1.3s|26] K13 Hâlâ mı Sultan?
+1042 [1.9s|38] K12 Adam olan bir kere sever Tefo.
+1043 [3.9s|78] K22>K26 Hoş geldiniz efendim, çok geçmiş olsun. Sağ ol Sema.
+1044 [2.5s|50] K29 Nerede kaldınız ya? Öldüm meraktan.
+1045 [1.8s|36] K26 Kusura bakma Melekciğim,
+1046 [3.8s|75] K26 çok zor bir gündü. [Telefonla?] da konuşamadık. Ne desen haklısın.
+1047 [1.0s|20] K17 Melek.
+1048 [1.7s|34] K29 Abim nasıl? İyi mi?
+1049 [3.2s|64] K17 Merak edilecek bir şey yok Melek. Senin abin de iyi, benim abim de.
+1050 [1.3s|26] K29 E o niye gelmedi?
+1051 [2.9s|57] K17 Sabah bizi çapraza alan arkadaşı paket etmeye gitti.
+1052 [1.7s|33] K17 Gerçi ben niye gitmiyorsam.
+1053 [2.7s|54] K17 Adam yeni evli barklı. Bırak karısıyla vakit geçirsin değil mi?
+1054 [2.6s|51] K17>K26 Zaten balayına da gidemediler. Paşa.
+1055 [2.3s|45] K29 Sultan. Bu hep böyle mi olacak?
+1056 [3.9s|77] K29 Sabah ölümden kurtulacaksınız, akşam da birilerinin peşine düşülecek.
+1057 [3.5s|69] K26 E [tabi?] baştan abimle böyle anlaşmamıştık
+1058 [1.0s|20] K26 da.
+1059 [2.5s|49] K26 Olanlardan sonra bir şey de diyemedim açıkçası.
+1060 [3.8s|76] K17 Melek, abinin boş kurşunu yok maşallah. Kimse ona bir şey yapamaz.
+1061 [4.1s|81] K17>K26 Hem de için rahat olsun, tek başına gitmedi yani. Şu konuyu kapatsak mı artık?
+1062 [2.0s|40] K17 Tamam tamam kapattım.
+1063 [4.4s|84] K29 Bir daha beni evde bırakıp giderseniz ben de Bozkurt abinin evine taşınırım.
+1064 [2.1s|42] K17 Boş yer bulursan gider kalırsın Melek.
+1065 [4.9s|84] K29 Evde sıkıntıdan yemek yaptım. Gelin de yiyelim. Belli ki abim geç gelecek.
+1066 [2.3s|45] K17 Valla ben çok açım. Yerim Melek.
+1067 [2.0s|40] K26 Ben de üstümü değiştirip geliyorum.
+1068 [1.0s|20] K30 Servet Abi.
+1069 [3.4s|68] K30>K12 Nihat'ı evinden almış Paşalar. Evinden almışlar ne demek lan?
+1070 [3.6s|71] K12>K30 Ben demedim mi kimse ortada gözükmeyecek diye. İlettim abi.
+1071 [2.9s|57] K12 [He?] şimdi Nihat da yerimizi iletmiştir onlara.
+1072 [3.0s|59] K12 Lan yüzüme bön bön bakma. Git çocuklara söyle arabayı çalıştırsınlar.
+1073 [1.7s|34] K12>K30 Hadi gidiyoruz. Hadi. Tamamdır abi.
+1074 [1.6s|31] K12 Ulan arkadaş
+1075 [1.9s|37] K12 berbat bir sektör be.
+1076 [2.2s|43] K12 Bir tane de laftan anlayan adam yok ya.
+1077 [0.8s|16] K13 Ee
+1078 [1.0s|20] K13 İsmail.
+1079 [1.9s|37] K13 Yine klasik yöntem mi?
+1080 [2.2s|44] K18 Her zaman yaptığımız gibi işte Yavuz.
+1081 [2.8s|55] K18 Kaybolduk deyip adres soruyoruz.
+1082 [1.6s|31] K13 Hâlâ aynı taktik mi ya?
+1083 [2.1s|41] K13 Başka bir şey mi bulsan artık İsmail?
+1084 [2.7s|53] K18 Ben bugüne kadar bir zararını görmedim Merdan.
+1085 [2.3s|45] K18 Pencereyi açınca adamlar yanaşıyor.
+1086 [3.8s|75] K18 Adres sorarken kartvizitini uzatıyorsun, o arada da sıkıyorsun.
+1087 [1.8s|36] K13 Ya İsmail bir şey söyleyeceğim.
+1088 [3.2s|64] K13 Yanlış hatırlamıyorsam sen bir keresinde kartı düşürdüğün için içeri girmemiş
+1089 [5.4s|84] K13>K18 miydin? O ta acemilik dönemindeydi Ferhat. Şimdi kendi kartımı vermiyorum herhalde.
+1090 [1.1s|21] K13 Ne yapıyorsun?
+1091 [2.9s|58] K13>K30 Rakip galerin kartını mı veriyorsun? Beyler
+1092 [3.6s|72] K30 hadi artık gidelim de kime ne soracaksak soralım. Haydar Ali'den mesaj geldi.
+1093 [2.5s|50] K31>K10 Merhaba arkadaşım. Buyurun, keme baktınız?
+1094 [1.6s|31] K31 Bir adres soracaktım da.
+1095 [1.5s|29] K10 Servet abi.
+1096 [1.4s|27] K10 Abi baskına geldik.
+1097 [4.4s|84] K10>K31 Bodrum kattan çıkamadık. Direkt dalarız ormana. Ulan olmaz olsun lan böyle sektör.
+1098 [1.4s|27] K31 Yürü, yürü, yürü, yürü.
+1099 [1.0s|20] K10 At silahını.
+1100 [1.7s|34] K10 Sana çok kolay bir soru soracağım.
+1101 [1.8s|36] K10 Eğer cevabını verirsen
+1102 [1.3s|26] K10 ölümün de kolay olur.
+1103 [1.0s|20] K31 Bak
+1104 [1.4s|28] K31 bu çantanın içi para dolu.
+1105 [0.9s|18] K31 Al bunu.
+1106 [1.1s|22] K31 Bırak beni gideyim.
+1107 [1.5s|30] K10 Yerinde olsam
+1108 [1.3s|26] K10 zoru tercih etmezdim.
+1109 [1.0s|20] K10 Şimdi
+1110 [2.4s|48] K10 sana bize sıkmanı kim emretti?
+1111 [1.5s|30] K31 Öldürmeyeceğine söz ver.
+1112 [1.0s|20] K31 İsmi vereyim.
+1113 [1.0s|20] K10 Söz.
+1114 [1.2s|24] K31 Yıldırım.
+1115 [1.1s|23] K31 Yıldırım söyledi.
+1116 [1.1s|21] K31 Rüzgar
+1117 [1.3s|25] K31 Boz'u halledecek.
+1118 [5.3s|84] K31 Sen de kardeşine karşılık kardeşlerine sık dedi. Yoksa benim seninle bir derdim yok.
+1119 [1.0s|20] K31 Vallahi.
+1120 [1.0s|20] K31 Kardeş.
+1121 [1.0s|20] K31 Ne yaptın?
+1122 [1.8s|35] K10 Bir şey yapmayacağım diye söz verdim.
+1123 [1.0s|20] K10 Sen gerekeni yap.
+1124 [1.1s|22] K31 İsmi öğrendin.
+1125 [1.7s|34] K10 Onun için söz verdim.
+1126 [1.8s|35] K10 Senin bir şey sormana gerek yok.
+1127 [1.6s|33] K31 Merdan. Merdan bozulur.
+1128 [2.0s|40] K31 Dile benden ne dilersen. Merdan.
+1129 [3.8s|76] K31 Bende olmayan ne var da senden isteyecekmişim,
+1130 [1.0s|20] K31 ha?
+1131 [1.0s|20] K10 Ferhat.
+1132 [2.5s|50] K10>K15 Güvenlik kameralarını halledersin. Hallederim Haydar Ali.
+1133 [1.0s|20] K31 Haydar Ali.
+1134 [3.0s|60] K31 Buraları biz temizleriz kardeş. Sen eve git.
+1135 [3.4s|67] K31 Sen daha yeni evlisin. Gecenin bu saatinde dışarılarda olmaz. Sıkıntı olur.
+1136 [1.0s|20] K10 Eyvallah.
+1137 [0.9s|18] K31 Hadi.
+1138 [2.6s|52] K31>K10 Hadi git. Yavuz Ben de gidiyorum o zaman. Yeni evliyim ya.
+1139 [4.2s|84] K31 Sen nereye yeni evlisin? Sizinkisi kaç yıllık ilişki. Tut şunun ucundan.
+1140 [1.8s|36] K15 Halledersiniz. Hadi kolay gelsin.
+1141 [2.1s|43] K31>K15 Merdan. Karın bekliyor kardeş. Hadi.
+1142 [3.6s|72] K31 İsmail sen bacayı. Ferhat [şu?] adamları sen al.
+1143 [2.6s|51] K31>K15 Hadi şuraları toparlayalım. Ben kameraları halledeyim Yavuz.
+1144 [4.0s|80] K31 Arkadaş ilgili değiliz diye kabahatli olduk. Her şeyi biz yapıyoruz ya.
+1145 [3.9s|77] K15 Ne yaparsak yapalım evli olmaktan iyidir Yavuz. [Vuruldur?] etme. Hadi.
+1146 [2.0s|39] K4>K2 Al bakalım. Sağ ol hayatım.
+1147 [1.0s|20] K4 Bozo.
+1148 [1.0s|20] K2 Söyle bir tanem.
+1149 [2.9s|57] K4 Ada'nın kızın olduğunu daha ne kadar saklayabilirsin ki?
+1150 [3.0s|61] K2 Ona zarar verecek herkesi ortadan kaldırana kadar.
+1151 [2.7s|53] K4 İyi de hayatım böyle bir şey yapamazsın biliyorsun değil mi?
+1152 [2.5s|49] K2 Ortadan kaldırma işinde iyiyimdir hayatım.
+1153 [3.2s|64] K4 Ya ben diyorum ki bu kadar çok insanın bildiği bir şeyi daha uzun süre
+1154 [5.8s|84] K4>K2 saklayamazsın. Ben saklarım da hangi boş boğaz ağzından kaçıracak onu bilemiyorum.
+1155 [4.7s|84] K4 Bak hayatım sen o boş boğazı paşa sanıyorsun ama yani bence sen açık vereceksin
+1156 [1.9s|37] K4>K2 gibime geliyor. Ne demek?
+1157 [3.0s|60] K4 Böyle bir şeyi ilk defa yaşıyorsun demek.
+1158 [2.3s|46] K4 Ve bence bu yüzden çığlık atmak istiyorsun.
+1159 [3.5s|70] K4 Bak bir yere kadar duygularını bastırabilirsin ama bir noktadan sonra patlayacak
+1160 [0.9s|18] K4 Ozo.
+1161 [3.3s|65] K4 Gerçekten bugün balon aldın. Yarın ne yapacağın belli değil
+1162 [1.0s|20] K4 hayatım.
+1163 [1.9s|38] K4 Bak, ben seni tanıyorum.
+1164 [4.0s|80] K4 Sen herhangi bir duygusunu dışa vurmadan yaşayabilen bir adam değilsin.
+1165 [1.7s|34] K4 Buna sevgi de dahil,
+1166 [1.8s|36] K4 öfke de dahil.
+1167 [2.2s|44] K2 Benim asıl sorunum ne biliyor musun hayatım?
+1168 [1.0s|20] K4 Ne?
+1169 [2.4s|48] K2 Ben sevdiğim kimseyi paylaşamıyorum.
+1170 [1.9s|37] K2 Ve ne halt edeceğim bilmiyorum.
+1171 [2.1s|43] K2 Bilmediğim şeylerden de nefret ederim.
+1172 [3.2s|64] K4 İyi de hayat bilmediğimiz şeyleri öğrenmek için değil mi?
+1173 [3.0s|59] K4>K2 Bu yüzden de sürprizlerle dolu. Evet.
+1174 [1.0s|20] K4 Efo geliyor.
+1175 [1.2s|23] K2 Müsait miydiniz?
+1176 [3.7s|73] K4 Müsaidiz. Ben kalkayım. Sizin konuşacaklarınız vardır. Dikkat et omurgana.
+1177 [1.2s|23] K2>K4 Geliyorum hayatım. Tamam.
+1178 [1.2s|24] K15 Haydar Ali aradı.
+1179 [1.2s|24] K15 Servet işi tamam.
+1180 [1.9s|38] K2>K15 Konuşmuş mu? Konuşmuş.
+1181 [3.2s|64] K15 Şimdi telefonda anlatmayayım, yarın gelince anlatırım dedi.
+1182 [2.8s|56] K2 Bu Haydar benim geceleri uykumu kaçırıyor Efraim.
+1183 [2.1s|41] K15 Şimdi niye uykun kaçtı senin Bozo?
+1184 [5.1s|84] K15 Konuyu çözmüş, halletmiş, isim de almış. Yarın gelip anlatacak işte.
+1185 [2.5s|49] K2 Sen merak etmiyor musun mesela adam kimmiş diye?
+1186 [4.8s|84] K15 Ya çok uzun yaşamayacağını bildiğim bir adamı niye sabaha kadar uzun uzun düşüneyim
+1187 [5.4s|84] K15>K2 ki yani. Sen kalk git yat Efraim. Düşünme. Ben hepinizin yerine düşünürüm.
+1188 [3.6s|73] K2 Öbürü de düşünmesin, rahat rahat uyusun. Nasıl olsa biliyorum.
+1189 [3.1s|61] K15 Allah aşkına bize sarma Bozo ne olur.
+1190 [1.8s|36] K15 Bak yaralısın.
+1191 [3.8s|76] K15 Git yat, dinlen, istirahat et, güzelce uyu.
+1192 [2.2s|43] K15 Yarın yeni bir gün. Yarın güzel bir gün.
+1193 [2.7s|54] K2>K15 Öyle mi hissediyorsun? Ben öyle hissediyorum.
+1194 [1.5s|30] K2 Eyvah eyvah!
+1195 [2.0s|40] K2 Bu gece bana uyku yok.
+1196 [2.1s|41] K2 Kim bilir yarın başımıza neler gelecek.
+1197 [2.8s|56] K29 Bundan sonra bensiz bir adım daha atmak yok abicim.
+1198 [4.2s|84] K29 Sen nereye ben oraya. Vallahi bütün gün evde sıkıntıdan öldüm ya.
+1199 [2.8s|56] K16 Sıkıntıdan ölmek başka türlü ölmekten iyidir canım.
+1200 [3.2s|63] K29 Bir daha aynı şeyi yaparsan gidip Ceylan'ın yanında kalırım vallahi.
+1201 [1.1s|22] K16 O ne demek ya?
+1202 [3.9s|78] K29 Sen beni aksiyona götürmüyorsun, en azından orada bir aksiyon var demek.
+1203 [2.1s|42] K16 Abicim teşekkür ederim. İyi ki gelme dedin.
+1204 [4.4s|84] K16 Yoksa ben de o arabada olacaktım diyeceğine şu ettiğin laflara bak.
+1205 [3.9s|77] K29 Ben seni anlıyorum abicim. Beni korumaya çalışıyorsun da hayatta öyle her şeye engel
+1206 [2.6s|52] K29 olamazsın yani. Kader diye bir şey var.
+1207 [2.4s|47] K16 Kendi başını belaya sokmak diye bir şey de var ama.
+1208 [1.8s|35] K29 O daha çok senin tarzın abicim.
+1209 [3.4s|68] K29 Yani sürekli başı belada olan sensin ya o anlamda.
+1210 [1.1s|21] K16 Allah Allah ya!
+1211 [2.0s|41] K16 Yemek mi yedik fırça mı yedik belli değil.
+1212 [1.6s|32] K16 Doydum ben. Eline sağlık.
+1213 [1.2s|23] K16 Çok güzel olmuş ayrıca.
+1214 [1.0s|20] K29 Afiyet olsun.
+1215 [5.2s|84] K29 Bozkurt abi eve giderken balon almış. Paşa söyledi. İnanamadım yani.
+1216 [2.2s|43] K29 Ceylan'ın tepkisi ne oldu çok merak ettim.
+1217 [1.8s|36] K16 Derya'ya inat çocuk yapacakmış.
+1218 [1.2s|24] K29 Sana inat olmasın.
+1219 [1.0s|20] K16 Yapar.
+1220 [1.1s|21] K16 Onu da yapar.
+1221 [1.4s|29] K29 Abi ben şunu anlamadım.
+1222 [3.7s|74] K29 Sen sanki sadece o bir şeyler yapıyormuş gibi konuşuyorsun ama
+1223 [3.7s|73] K29 sen de az önce evlendin ya. Bu bir şey yapmak değil mi yani?
+1224 [2.4s|48] K16 Bebekten bahsediyoruz Melek.
+1225 [1.3s|25] K16 Bebek diyorum sana.
+1226 [1.8s|36] K16 Dönüşü olmayan bir yol bu.
+1227 [1.5s|30] K29 Sana ne abi?
+1228 [2.3s|45] K29 Sen artık kendi geleceğine mi baksan diyorum.
+1229 [2.7s|53] K29 Hani evlendin, bir yuva kurdun ya artık.
+1230 [1.1s|22] K16 Kopamıyorum Melek.
+1231 [1.5s|30] K16 Geçmişimden kopamıyorum.
+1232 [3.5s|70] K29 Sevdiğin öldü. Bitti gitti. Artık öyle biri yok.
+1233 [1.9s|37] K29 Sen bunun nesini anlamıyorsun?
+1234 [1.8s|36] K16 Anlıyorum ya anlıyorum.
+1235 [2.1s|42] K16 Ama kabul edip yoluma devam edemiyorum işte.
+1236 [1.2s|23] K16 Ben odaya çıkıyorum.
+1237 [1.0s|20] K17 Sultan.
+1238 [1.1s|22] K17 Sultan uyudun mu?
+1239 [1.0s|20] K17 Günaydın.
+1240 [1.0s|20] K19 Günaydın.
+1241 [1.7s|34] K17 Hani Yıldırım gelecekti amca
+1242 [1.3s|25] K17 nerede?
+1243 [1.9s|37] K25 Aradım, nerede kaldın dedim.
+1244 [2.0s|40] K25 Hastayım, gelemiyorum dedi.
+1245 [3.6s|71] K19 Hastalık bahane. Onun dışarı çıkacak yüzü yok.
+1246 [4.7s|84] K19 Geliniyle torunu Bozkurt'un yanında olduğu sürece de kimsenin yüzüne bakamaz zaten.
+1247 [4.6s|84] K32>K19 Geliniyle torununa çok mu düşkündü Yıldırım abi? O Rüzgar'a bile düşkün değil kızım.
+1248 [4.6s|84] K19>K25 Oldum olası sevgisiz bir adamdı. Öyle diyorsun da Şadiye anne
+1249 [3.2s|64] K25 Boran'a çok düşkündü diye biliyorum ben.
+1250 [1.9s|37] K17 En az amcamın sana olduğu kadar Derman.
+1251 [1.1s|21] K25 Az mı Ferhat?
+1252 [2.0s|40] K25 Babamın bana düşkünlüğünü bir düşün.
+1253 [2.7s|54] K17 Düşünüyorum düşünüyorum da bir yere varamıyorum Derman.
+1254 [1.4s|28] K25 Manyak işte.
+1255 [2.7s|54] K25 Ne yapıp edip kendini ille ortaya atacak.
+1256 [3.2s|64] K32 Baba sen de bir sevgi mi göstersen Derman abime?
+1257 [3.9s|78] K32 Yoksa aynı şeyi senin için de söylerler. Yani oğlunu hiç sevmedi derler.
+1258 [1.3s|26] K25 Bak kızım,
+1259 [1.6s|32] K25 ben oğlumu çok sevdim.
+1260 [1.4s|27] K25 O kadar sevdim ki
+1261 [1.8s|35] K25 en sonunda bıktım.
+1262 [5.5s|84] K25 Baktım benden sonra [bir?] seveni çıkar mı diye. Yıllardır gelen giden çok ama
+1263 [1.0s|20] K25 seveni yok.
+1264 [3.0s|59] K17 Önemli olan benim istediğimin beni sevmesi baba.
+1265 [1.3s|25] K17 Mesela Aslı.
+1266 [1.0s|20] K25 Ferhat.
+1267 [2.3s|46] K25 Şunun kafasına sert bir şeyle vur.
+1268 [1.0s|20] K25 Belki
+1269 [1.7s|34] K25 aklını yitirir de
+1270 [3.6s|72] K25 dakikada bir Aslı Aslı diye sayıklamaz.
+1271 [1.4s|28] K25 Manyak oğlu manyak.
+1272 [1.0s|20] K32 Paşam
+1273 [4.3s|84] K32 şimdi benim doğum günüm yaklaşıyor ya, bana hediye olarak ne almayı düşünüyorsun?
+1274 [1.9s|38] K16 Ne istiyorsan söyle alayım Melek.
+1275 [2.8s|55] K32 Ama tamam da ben söyledikten sonra sürpriz olmaz ki.
+1276 [2.1s|42] K17 Şimdi abimden araba istedin.
+1277 [1.8s|35] K17 Yani benden de bir şey iste onu alayım.
+1278 [1.8s|35] K32 Bence sen biraz düşün Paşa.
+1279 [1.2s|23] K17 Ya Melek.
+1280 [1.7s|33] K17 Ben bu işleri hiç beceremem ki.
+1281 [2.7s|53] K17 Hah bak Sultan geliyor, o anlar.
+1282 [1.2s|24] K17 Sultan
+1283 [1.7s|33] K17 gel sana bir şey soracağım.
+1284 [1.6s|33] K19 Bana hiçbir şey sorma Paşa.
+1285 [2.3s|45] K19>K32 Günaydın canım. Günaydın.
+1286 [1.0s|19] K16 Günaydın.
+1287 [2.0s|40] K16 Hayırdır Sultan? Solundan mı kalktın?
+1288 [2.0s|41] K19 Yatağın sol tarafında yatıyorum ya.
+1289 [1.4s|27] K17 O zaman yer değiştirin.
+1290 [2.5s|51] K17 Çünkü her gün bu suratı çekecek [tek?] kişimiz var yani.
+1291 [2.4s|48] K16 Ben dün gece biraz geç geldim ya Paşam
+1292 [1.4s|28] K16 herhalde ona kırıldı Sultan.
+1293 [3.1s|63] K17 İşin vardı canım herhalde. Barda pavyonda gezmiyordun ya.
+1294 [1.1s|21] K17 Neyse
+1295 [1.0s|20] K17 Sultan
+1296 [3.5s|69] K17 Melek'in doğum günü yaklaşıyormuş. Benden ne de istedi. Ne alayım sence?
+1297 [3.4s|68] K19 Bunu Melek yokken sorman daha doğru olmaz mıydı?
+1298 [3.8s|76] K17 Ya biz biziz şimdi yani niye birbirimizin arkasından iş çeviriyoruz ki yani değil
+1299 [0.8s|16] K17 mi?
+1300 [3.0s|59] K16 Helal olsun sana Paşa. Bak bu oyuna bayılıyorum kardeşim senin.
+1301 [1.3s|25] K16 Çok net adamsın.
+1302 [3.0s|60] K17 Sen de benim kadar net adamsın Haydar Ali. İçin dışın bir yani.
+1303 [1.4s|28] K16>K19 Eyvallah. Yok,
+1304 [1.8s|35] K19 kimsenin senin kadar
+1305 [1.6s|32] K19 içi dışı bir olamaz Paşa.
+1306 [1.3s|26] K19 Ben bir kahvaltıya bakayım.
+1307 [1.2s|23] K32 Ben de yardıma gideyim.
+1308 [3.4s|68] K17 Ben diyorum ki Melek'e bir altı otuz beş tabanca [mı?] alsam ne diyorsun?
+1309 [2.6s|51] K16 Saçmalama oğlum, ne tabancası? Olur mu öyle şey?
+1310 [2.9s|57] K17 Ya ben şimdi Melek neye mutlu olur nereden bileyim?
+1311 [3.5s|70] K17 Sen abisisin, onu en iyi sen tanıyorsun. Sen söyleyeceksin bize.
+1312 [1.0s|20] K16 Ya işte
+1313 [2.0s|40] K16 küçük bir tabanca alacağına
+1314 [1.9s|38] K16 git böyle küçük bir takı falan al.
+1315 [3.3s|65] K16>K17 Böyle manevi değeri olan bir şey olsun yani. Hee.
+1316 [2.8s|56] K17>K16 Saat nasıl olur ha ne diyorsun? Saat iyi.
+1317 [4.3s|84] K16 Saat iyi fikir ama böyle karşı tarafın da sana alabileceği uygunlukta bir şey olsun.
+1318 [3.6s|71] K17 O zaman ben Yavuz'a sorayım. Çünkü en uygun şeyler nerede bulunur o bilir yani.
+1319 [1.0s|20] K16 Evet.
+1320 [1.0s|20] K5 Yavuz İyi fikir.
+1321 [2.0s|39] K23 Çok güzel oldu anneciğim. Teşekkür ederim.
+1322 [3.0s|60] K27 Ah benim bir tanem. Sen zaten çok güzelsin.
+1323 [1.0s|20] K23 Anne.
+1324 [1.7s|33] K23 Babam artık gelmeyecek mi?
+1325 [1.2s|24] K27 Yok kızım,
+1326 [2.0s|40] K27 amcan yurt dışına göndermiş.
+1327 [1.6s|31] K27 Uzun bir süre gelmeyecek.
+1328 [1.7s|34] K27 Papatya yüzlüm benim.
+1329 [1.8s|36] K23 Ben amcamı çok özledim.
+1330 [5.0s|84] K23>K27 Ne zaman gelir sence? Ay güzel kızım, o da seni çok özlemiştir.
+1331 [4.7s|84] K27 İşleri var, biraz yoğunmuş ama müsait olunca gelir. Tamam sen merak etme.
+1332 [1.1s|21] K27 Kokulum.
+1333 [2.9s|57] K27 Hadi sen git herkese günaydın de. Ben bir kahve içip geliyorum.
+1334 [0.9s|18] K23>K27 Tamam. Olur mu?
+1335 [1.0s|20] K23 Alacağım.
+1336 [1.0s|20] K5 Efendim Derya.
+1337 [1.0s|20] K23 Amca.
+1338 [2.9s|58] K5 Amcasının gülüsu.
+1339 [1.9s|38] K23 Seni çok özledim amca.
+1340 [1.7s|33] K23 Sen beni özlemedin.
+1341 [3.1s|62] K5 Ya ben seni hiç özlemez miyim? Kurban olduğum.
+1342 [1.9s|37] K23 Özleseydin gelirdin.
+1343 [1.4s|28] K5 Geleceğim bir tanem,
+1344 [4.3s|84] K5>K23 geleceğim. En kısa zamanda geleceğim. O zaman bu akşam gel
+1345 [1.3s|26] K23 beraber yemek yeriz.
+1346 [1.4s|27] K5 Tamam gülüm.
+1347 [5.1s|84] K5>K23 Eğer işlerimi halledersem bu akşam gelirim. Bak gel ama küserim sonra.
+1348 [3.6s|72] K5 Kurban olayım senin eline. Sen bana küsme tamam.
+1349 [2.4s|48] K5 Ben ne yapıp edip bu akşam gelirim.
+1350 [1.0s|20] K23 Tamam.
+1351 [1.0s|20] K5 Ooo.
+1352 [2.8s|55] K20>K5 Yav kıza [bir?] ümit veriyorsun tamam da. He.
+1353 [2.7s|53] K20 Nasıl gideceğimiz konusunu henüz ben bile bilmiyorum.
+1354 [2.7s|54] K5>K20 Yani sonra öğrenirsin. Tamam.
+1355 [2.0s|39] K20 Hakan gelince konuşuruz.
+1356 [3.1s|62] K5>K20 Hakan niye gelmiş sabah sabah? Sana bir şey söyleyecekmiş.
+1357 [1.0s|20] K5 İyi al içeri.
+1358 [1.2s|24] K5 Hoş geldin Hakan.
+1359 [1.2s|24] K5 Hayırdır sabah sabah.
+1360 [1.0s|20] K20 Hoş bulduk.
+1361 [4.0s|79] K20 Vallahi hayır mı şer mi bilmiyorum ama ilk benden [bu?] istedim.
+1362 [2.8s|55] K20 Dün gece Servet'in mekanı basmışlar.
+1363 [1.5s|29] K20 Anladığımız
+1364 [1.8s|36] K20 herkesi ortadan kaldırmışlar.
+1365 [3.3s|65] K5 Bu bir varsayım mı, bilgi mi Hakan?
+1366 [2.3s|45] K5 Herkesi kaldırmışlar diyorsun.
+1367 [1.7s|33] K5 Belki kaçıp gitmişlerdir.
+1368 [3.7s|74] K20 Bunun adamı Nihat vardı ya, dün gece evden almışlar,
+1369 [1.9s|37] K20 vurup bir kenara atmışlar.
+1370 [2.7s|54] K20 Sabah çocukların öğrendiğine göre gelip bana söylediler.
+1371 [3.5s|69] K20 Gece boyunca Servet'in mekanından silah sesleri gelmiş.
+1372 [2.4s|47] K20 Ama ortada ne bir ceset var
+1373 [1.0s|20] K20 ne de Servet.
+1374 [1.9s|37] K5 Bu işi bizim yapmamız gerekiyordu.
+1375 [2.1s|42] K5 Belli ki Bozo bizden önce davranmış.
+1376 [2.8s|55] K20 Bizim yapmamız gerekiyordu. Doğru diyorsun.
+1377 [2.9s|58] K20 En azından [bu?] olayla bir ilgimiz olmadığı netleşir.
+1378 [2.9s|57] K5 Bu işin arkasında benim olmadığımı Bozo biliyor zaten.
+1379 [2.5s|49] K5 Eğer öyle olmuş olsaydı o dedi, buraya gelirlerdi.
+1380 [1.4s|28] K5 Tamam Hakan, sağ olasın.
+1381 [1.0s|20] K20 Eyvallah.
+1382 [2.3s|45] K20>K5 Bana müsaade. Müsaade senin kardeşim.
+1383 [2.9s|58] K5 Hadi sen de arabayı ayarla da çıkalım biz de.
+1384 [3.1s|62] K20 Ya. Hani konuşacaktık. Ne yapacağız? Nereye gidiyoruz?
+1385 [2.3s|46] K5 Kahvaltı etmeye gidiyoruz Tefo.
+1386 [3.0s|59] K5 Ya soru sorma. Yap işte ne diyorsam.
+1387 [2.2s|44] K20 İyi arabada konuşuruz.
+1388 [1.4s|28] (?) K5 [Allah?] Allah.
+1389 [1.0s|20] K9 Merdan.
+1390 [1.8s|36] K9 Hiç sormuyor musunuz Bozo'ya?
+1391 [4.6s|84] K9 El alemin karısını kızını alıkoymak nedir hiç yakışıyor mu bize diye.
+1392 [1.3s|25] K5 Azize Hanım.
+1393 [1.1s|21] K5 Soruyoruz tabii.
+1394 [4.0s|79] K5>K9 O da kendince haklı sebeplerini söylüyor bize. Neymiş haklı sebepleri?
+1395 [2.8s|56] K5 Bora'nın ölümünün sebebi bir şekilde Derya oldu.
+1396 [2.5s|50] K5 Her ne kadar kızın amacı bu olmasa da
+1397 [5.0s|84] K5 yine de Yıldırım bu durumdan dolayı mutlaka Derya'yı suçlar dedi Bozo.
+1398 [1.9s|38] K5 Öfkeler biraz dinsin dedi.
+1399 [3.5s|70] K5 Hani insanlar haksız yere birbirlerini suçlamasınlar,
+1400 [4.1s|82] K5 ortalık durulduğunda nasıl olsa herkes kendi evine döner düşüncesinde.
+1401 [3.1s|62] K21 Vallahi bence Bozo gayet doğru düşünmüş de
+1402 [3.7s|73] K21 bu süreç bana pek kısa sürecek gibi gelmedi.
+1403 [4.1s|81] K21 Daha dün bir dolap kıyafet gitmiş Bozoların evine Derya ile kızı için.
+1404 [1.6s|32] K5 Sana kim diyor Hülya?
+1405 [3.3s|65] K21 Tatlım, biz aynı yerlerden alışveriş yapıyoruz ya hani.
+1406 [2.5s|49] K21 Sence çok mu tuhaf bunun benim kulağıma gelmesi?
+1407 [2.8s|56] K9 Bu işin içinde kesin başka bir şey var.
+1408 [2.9s|58] K9 Sizin anlattığınız kadar basit bir olay değil bu.
+1409 [2.2s|43] K9 Ceylan'ı az da olsa tanıdım yani.
+1410 [4.8s|84] K9 Bozo eski sevgilisini ve kızını evine yerleştirecek.
+1411 [2.0s|40] K9 Ceylan da tepki vermeyecek.
+1412 [2.1s|42] K33 Ablacığım, ben Ceylan'la konuştum.
+1413 [1.6s|31] K33 Bu geçici bir süreç.
+1414 [3.4s|67] K33 Şimdilik güvende olsunlar diye sesimi çıkartmıyorum.
+1415 [5.6s|84] K33 Ama zamanı geldiğinde Bozkurt bir şey yapmazsa ben gerekeni yapacağım dedi.
+1416 [1.8s|35] K9 Evleri mi yok, yurtları mı yok?
+1417 [2.9s|58] K9 Bozo senden bile rica etse
+1418 [3.3s|65] K9 bir süre sizde kalsınlar diye yok mu dersin?
+1419 [5.4s|84] K2>K9 Demem tabii de. Yıldırım benim olduğum yere destursuz giremeyeceğine,
+1420 [2.2s|43] K9 kimseye zarar veremeyeceğine göre.
+1421 [3.8s|75] K9 Ya Rüzgar'la savaşı yüzünden bunları esir tutuyor
+1422 [1.6s|32] K9 ya da bu işin içinde
+1423 [1.5s|30] K9 başka bir iş var.
+1424 [1.8s|36] K2>K33 Sağ olasın. Afiyet olsun.
+1425 [1.0s|20] K9 Sağ ol Mert.
+1426 [1.0s|20] K4 Bozkurt
+1427 [1.8s|35] K4 bir baş başa konuşabilir miyiz?
+1428 [1.3s|26] K33 Baş başa derken?
+1429 [2.8s|55] K33 Ben neyi konuşmana engel oluyor olabilirim ki Derya?
+1430 [2.1s|42] K33 Benden gizli ne söyleyebilirsin?
+1431 [4.7s|84] K4 Senin de canın sıkılmasın, konu Bozkurt'u ilgilendiriyor diye öyle söyledim.
+1432 [2.5s|50] K2 Benim karımdan gizlim saklım yok Derya.
+1433 [2.0s|40] K2 Buyur otur. Seni dinliyoruz.
+1434 [1.6s|33] K4 Ada amcasına çok düşkün.
+1435 [2.7s|53] K4 Bana da amcamı özledim deyip duruyordu.
+1436 [2.7s|53] K4 Ben terastayken Rüzgar'ı aradığını fark ettim.
+1437 [5.2s|84] K4 Sordum ne konuştunuz diye. Amca seni özledim. Akşam mutlaka yemeğe gel demiş.
+1438 [1.7s|33] K2 O ne cevap vermiş?
+1439 [2.4s|47] K4 İşte bu yüzden seninle konuşmak istedim.
+1440 [2.3s|45] K4 Mutlaka gelirim demiş.
+1441 [2.4s|48] K4 Rüzgar Ada'ya yapamayacağı bir şey söylemez.
+1442 [3.3s|66] K4 İyi de Rüzgar'ın kafasına göre gelebileceği bir yer değil burası.
+1443 [2.0s|39] K4 İçeriye alın demeden kimseyi almıyoruz biz.
+1444 [2.9s|57] K4 Belli ki Ada'yı avutmak için öyle bir şey söylemiş.
+1445 [2.1s|41] K4 Rüzgar buraya gelebilecek bir durumda değil.
+1446 [1.5s|30] K2 Derya doğru söylüyor.
+1447 [3.3s|66] K2 Rüzgar yapamayacağı bir şeyi söylemez.
+1448 [1.0s|20] K2 Söylemez de...
+1449 [1.2s|24] K2 Nasıl yapacakmış?
+1450 [1.8s|36] K2 Bak şimdi ben de merak ettim.
+1451 [1.1s|21] K15 Yavuz.
+1452 [3.3s|65] K15 Oğlum kahvaltın bittiyse gidelim. Geç kalıyoruz.
+1453 [2.8s|55] K6 Sen benim dün gece kaç kilo taşıdığımı biliyor musun dayı?
+1454 [1.0s|20] K22 A-a.
+1455 [4.4s|84] K22 Hayırdır Yavuz abi? İnşaatta işe mi başladın? Ne taşıdın ki?
+1456 [2.5s|50] K9 Para taşımıştır. Başka ne taşıyacak Yavuz?
+1457 [2.8s|55] K6 Siz benim para taşıyıp [beş?] [lira?] ettiğimi gördünüz mü daha önce?
+1458 [1.0s|20] K15 Anlat oğlum,
+1459 [3.5s|69] K15 anlat Yavuzcuğum, anlat. Dök içini hadi.
+1460 [1.5s|29] K6>K9 Anne. He oğlum.
+1461 [2.0s|39] K6 Ben bir karar verdim, evleneceğim ben.
+1462 [1.9s|38] K9>K22 Bismillah. A-a.
+1463 [3.0s|59] K22 Yavuz abi hayırdır? Senin hayatında biri mi var?
+1464 [1.9s|37] K6 Biri miri yok, herhangi biri olur.
+1465 [2.4s|48] K15 Oğlum Yavuz hasta falan mısın?
+1466 [4.6s|84] K15 Bak hasta falansan sen evde kal, ben yalnız da giderim. Sen iyi değilsin.
+1467 [2.7s|54] K6 İyi değilim dayı. Hiç iyi değilim.
+1468 [3.9s|77] K6 Ya bu evliler sıkıyorlar, kesiyorlar, biçiyorlar.
+1469 [2.9s|57] K6 Bunların çöplerini toplamak biz bekarlara kalıyor ya.
+1470 [2.9s|58] K6 Vallahi belimin ağrısından gece gözüme uyku girmedi ya.
+1471 [1.0s|20] K15 Oğlum
+1472 [4.1s|82] K15 bel ağrısı baş ağrısından iyidir. Sen sussan mı artık?
+1473 [2.7s|53] K9 A, hazır oğlum evlenmeye karar vermiş,
+1474 [3.5s|70] K9 ben bugün bu konuyu şöyle etraflıca bir düşüneceğim.
+1475 [3.8s|75] K6 Vallahi düşün anne ya düşün bugün etraflıca düşün.
+1476 [4.3s|84] K6 Benim kriterlerim belli. E, o kriterlere uysun yeter bu.
+1477 [2.8s|56] K22 Abi hepimiz biliyoruz senin bir tane kriterin var,
+1478 [2.1s|41] K22 o da kadının hiç para harcamaması.
+1479 [3.5s|70] K22 Şimdi hiç para harcamayan bir kadın olamayacağına göre teyzem sana birini nasıl
+1480 [1.1s|21] K22 bulsun yani?
+1481 [3.4s|68] K15 Hadi kızım, hadi oğlum boş yapmayın hadi. Geç kaldık zaten.
+1482 [1.5s|30] K9 Ben de geçireyim sizi.
+1483 [1.9s|38] K9>K22 Yeter oğlum. Teyze.
+1484 [2.5s|49] K22>K9 İki tane kahve yaptım bize. Tamam canım.
+1485 [5.2s|84] K6 Yap yap. Keyifle siz kahvenizi için. Ben burada acımdan gebereyim, siz kahve için.
+1486 [3.6s|71] K9 Şöyle bir ağaçta sallat kendini. Bir şeyciğin kalmaz.
+1487 [1.8s|35] K6 Tek çözümün bu mu anne?
+1488 [1.6s|31] K6 Beni ağaçta sallatmak mı?
+1489 [2.3s|46] K6 Boyum da dar ağacın [uygun?] görüyorsun.
+1490 [2.7s|54] K9 Ağzından yel alsın. O ne biçim laf oğlum.
+1491 [3.6s|72] K9 Akşam geldiğinde beline [kopaca?] girip bir şeyciğin kalmaz.
+1492 [1.9s|37] K6 Ben ne diyorum sen ne diyorsun?
+1493 [1.5s|30] K15 Hadi oyalanma hadi.
+1494 [1.3s|25] K22>K9 Teyze. Hı?
+1495 [4.4s|84] K22 Hazır Yavuz abim evlenmeye karar vermişken benim aklımda birkaç isim var biliyor
+1496 [3.6s|71] K22>K9 musun? Sen o fındık kadar aklını kendine sakla.
+1497 [2.3s|46] K9 Yavuz'la kim gün geçirsin?
+1498 [1.5s|29] K9 Yakmayalım kimseyi.
+1499 [1.0s|20] K22 İyi.
+1500 [0.8s|16] K22 Hah.
+1501 [1.3s|26] K22 Kesin bir şey unuttular.
+1502 [1.1s|21] K22 Geldim.
+1503 [0.8s|16] K22 A-a!
+1504 [2.3s|45] K22>K33 Rüzgar abi. Yıldızım Merhaba.
+1505 [3.1s|63] K22>K9 Hoş geldin abi. Buyur. Rüzgar. Oğlum.
+1506 [1.3s|25] K17 Anacığım
+1507 [1.4s|28] K17 müsaade var mı?
+1508 [4.0s|80] K8 Ana deyip geldiğin evden müsaade istenir mi oğlum? Gir içeri.
+1509 [1.1s|21] K29 Buyur abi.
+1510 [1.4s|28] K8>K17 Yıldız. Sağ olasın.
+1511 [1.8s|35] K8 İki kahve daha yap kızım.
+1512 [1.6s|31] K8 Seyfi'nki orta olsun.
+1513 [2.6s|51] K17 Sağ ol Gülsüm. Ya bir şey de hatırlama.
+1514 [4.4s|84] K8 Hatırlamak istemediğim çok şey var da bu onlardan biri değil.
+1515 [1.1s|22] K8 Buyur oğlum. Buyurun.
+1516 [1.0s|20] K8 Hıh.
+1517 [4.0s|80] K17>K8 Yav seni de rahatsız ettik, kusura bakma valla. Oğlum ne rahatsızlığı? Aç mısınız?
+1518 [3.5s|71] K8>K17 Börek var, pişi var. Hazırlayalım hemen. Yok yok biz hallettik. Sağ olasın.
+1519 [3.1s|62] K17 Şimdi nereden çıktı böyle habersiz diyeceksin.
+1520 [2.0s|40] K8 Az önce de söyledim oğlum.
+1521 [2.9s|57] K8 Ana dediğinin evine habersiz gelinir de
+1522 [3.4s|68] K8>K17 sebebi hayırdır inşallah. Hayır, hayır
+1523 [1.0s|20] K17 yani
+1524 [2.1s|42] K17 şer kısmını saymazsak
+1525 [2.4s|47] K17 Bozo'yla olanları kastediyor.
+1526 [1.6s|31] K8 Sana hâlâ kızgınım.
+1527 [2.4s|48] K8 O aleti içeri sokman hiç olmamış.
+1528 [3.9s|77] K8>K17 Efraim yapmazdı böyle bir şey. Bozo bir şey diyecek.
+1529 [1.3s|26] K17 Efo yapmayacak.
+1530 [4.7s|84] K17 Ya biz kırk kişiyiz. Kırkımız da birbirimizi biliriz. Tamam Tefo neyse.
+1531 [1.9s|38] K17 Anacığım, sen de iyi bilirsin.
+1532 [2.4s|48] K17 Ben sözünün arkasında olan biriyimdir.
+1533 [1.8s|35] K17 Ama kimseyi arkasından vurmam.
+1534 [3.3s|66] K17 Benim bu Sultan'ın başına gelen olayla hiçbir alakam yok.
+1535 [3.1s|63] K8 Onu demeye geldiysen senden şüphe eden yok.
+1536 [1.7s|33] K8 Onu yapana
+1537 [1.9s|38] K8 gereken yapıldı zaten.
+1538 [2.0s|40] K17 Onu biz halledecektik de
+1539 [2.6s|52] K17 neyse yapanın ellerine sağlık diyelim.
+1540 [2.2s|43] K17 Benim buraya geliş sebebim
+1541 [1.1s|22] K17 Derya'yla yeğenim.
+1542 [1.4s|27] K17 Ben gidip onları alacağım.
+1543 [2.1s|42] K8 Bu konuda ben ne yapabilirim?
+1544 [1.7s|34] K17 Ya sen şimdi
+1545 [2.1s|41] K17 gidersen arada kalırsın da.
+1546 [1.6s|31] K17 Bu işi yapacak biri var.
+1547 [1.0s|20] K29 Buyurun.
+1548 [2.3s|45] K17>K29 Sağ olasın. Afiyet olsun.
+1549 [2.5s|49] K29>K17 Buyur abi. Sağ olasın Yıldız.
+1550 [1.0s|20] K14 Gel.
+1551 [3.0s|60] K14>K3 Oo teşekkür ederim Aslıcığım. Afiyet olsun.
+1552 [2.1s|41] K3 Bu Servet denilen arkadaşı
+1553 [4.8s|84] K3>K14 dün ortadan kaldırmış Haydar Aliler. Bilmediğim bir şey söyleyecek misin Aslı?
+1554 [1.0s|19] K3 Ne gibi?
+1555 [1.6s|32] K14 Ne gibisin nereden bileyim ben?
+1556 [3.9s|78] K14 Haydar Ali'nin yanında olsan şu ofiste en azından bir sonraki adımlarından haberimiz
+1557 [1.0s|20] K14 olur.
+1558 [3.5s|70] K3 Ben orada olunca da bir şeyi bana önceden söyleyen yok ama
+1559 [3.2s|63] K3>K14 gideceğim birazdan. Haydar Ali'den bir şey öğrenemiyorsan
+1560 [2.4s|47] K14 orada daha kilit noktada biri daha var ya.
+1561 [1.1s|21] K14 Ceylan.
+1562 [4.6s|84] K14 Zaten canı burnundadır şimdi. Biraz üzerine gitsen neler dökülür?
+1563 [1.4s|29] K14 Haydar Ali evlendi,
+1564 [4.9s|84] K14 eski sevgili eve taşındı. Bir dokun bakalım neler işiteceksin.
+1565 [1.9s|37] K3 O da bize karşı bir tavırlı yani.
+1566 [3.6s|71] K3>K14 Nasıl olacak? Ben nereden bileyim Aslı ya? İkiniz de kadınsınız.
+1567 [5.2s|84] K14 Kadın kadının derdini anlar hesabı işte. Yakınlık kur, arkadaş olmaya çalış.
+1568 [4.0s|81] K14 Sonuçta sırlarını bilen tek kişisin. İllaki bir yerde dayanamaz, sana dökülür.
+1569 [3.5s|70] K29 Sence Sultan konuştuklarımızın ne kadarını duymuştur abi?
+1570 [3.9s|77] K17 Tamamını duymuş olsaydı gece o yatakta yatıyor olmazdım herhalde.
+1571 [1.5s|30] K17 Belli ki son kısmını duydu.
+1572 [1.2s|24] K29 E ne yapacağız peki?
+1573 [4.6s|84] K29 Yani bana açılacağını bilsem ben gidip konuşacağım ama ikinizin konuştuğunu duyduğu
+1574 [3.1s|62] K29 için benimle yüzleşmek istemeyecektir yani.
+1575 [1.3s|26] K17 Bilmiyorum abiciğim.
+1576 [1.0s|20] K17 Bilmiyorum.
+1577 [1.0s|20] K17 Bir ara
+1578 [3.8s|75] K17 bir şekilde her şey üst üste geldi falan diye açıklamaya çalışacağım. Ne yapacağım?
+1579 [5.0s|84] K14 Gördünüz tabii omletin içindeki yumurta kabuklarını. Kalktığın zaman olan bana oldu.
+1580 [1.1s|23] K14 Alacağınız olsun.
+1581 [3.6s|72] K14 Sultan'ın nesi var öyle Haydar Ali? Sana niye öyle tavırlı?
+1582 [1.4s|28] K17 E normal değil mi Paşa?
+1583 [3.6s|71] K17 Düğün ertesi başına gelmeyen kalmadı. Bütün planları iptal oldu.
+1584 [3.5s|70] K14 Ben konuşurum Sultan'la. Bu olanlarla Haydar Ali'nin bir alakası yok.
+1585 [2.2s|43] K14 Sen niye adama tavır alıyorsun diye. Sen rahat ol.
+1586 [2.2s|44] K29 Bence karı koca arasına girme Paşa.
+1587 [3.6s|71] K17 Girmeyelim de Melekciğim biz de bu evde yaşıyoruz ya.
+1588 [3.1s|62] K17 Sonra yumurtanın kabuğu benim dişimin arasına giriyor ama.
+1589 [1.9s|38] K29 Böyle durumlarda biraz diyet yapmak iyidir.
+1590 [2.3s|46] K29>K17 En azından bir süreliğine. İnşallah kısa bir süredir.
+1591 [1.8s|36] K17 Yoksa ben diyet miyet yapamam yani.
+1592 [1.8s|36] K3 Gülsüm anne aradı.
+1593 [2.7s|53] K3>K17 Birazdan geliyoruz dedi. Allah Allah.
+1594 [1.9s|38] K17 Yavuz bana bir şey söylemedi. Bir şey mi olmuş?
+1595 [3.0s|60] K3 Bilmem, geliyorlar. Nasılsa öğreniriz şimdi.
+1596 [1.7s|34] K17 Aha bak Sultan. Bu arada
+1597 [1.7s|34] K17 Melek sana ne hediye alacağımı buldum.
+1598 [1.0s|20] K29 Hımm.
+1599 [1.3s|26] K29 Silah mı, saat mi?
+1600 [1.2s|23] K17 Vay arkadaş ya.
+1601 [2.9s|57] K17>K3 İki ihtimali birden bildi. Paşa.
+1602 [2.2s|44] K3 Silah falan duymamış olayım.
+1603 [5.0s|84] K17 Yok, o zaten benim öyle bir aklıma geldi. Sonra böyle uygun olmadığını düşündüm.
+1604 [3.8s|76] K17 Sonra saatte karar kıldım. Öyle uygun bir saat ama tabii.
+1605 [2.3s|45] K29 Aaa, ben limited edition isterim.
+1606 [1.0s|20] K17 Melek.
+1607 [1.6s|32] K29 Şaka yapıyorum ya.
+1608 [2.2s|43] K17>K29 Bak bakalım gülen var mı? Ben gülüyorum.
+1609 [1.0s|20] K17 Alo.
+1610 [1.1s|23] K17 Rüzgar ne alaka?
+1611 [1.0s|20] K17 Tamam.
+1612 [3.6s|71] K17>K8 Gülsüm [Ana?] Rüzgar'la birlikte gelmiş. Rüzgar ne alaka ya?
+1613 [1.3s|25] K17 Sorun çıkmasın Paşa.
+1614 [1.4s|27] K5 Herkese merhaba.
+1615 [3.3s|66] K5 Ya böyle Gülsüm Ana'yı bahane edip gelmiş olduk ama
+1616 [1.9s|38] K5 müsaitseniz konuşacaklarım vardı.
+1617 [1.1s|23] K17 Hoş geldin Rüzgar.
+1618 [1.0s|20] K5 Eyvallah.
+1619 [2.0s|40] K17>K15 Sen de hoş geldin Tefo. Eyvallah.
+1620 [1.1s|21] K17 Gelin buyurun oturun.
+1621 [4.0s|80] K5>K26 Sağ olasın. Melekçiğim. Misafirlerimize bir kahve söyle güzelim.
+1622 [4.0s|80] K15>K23 Kahveleri Gülsüm'de içtik. Çay çok makbule geçer. Tamam ben söyleyeyim.
+1623 [1.3s|26] K26 Gülsüm Anne,
+1624 [2.2s|44] K26 hoş geldiniz, sefalar getirdiniz de
+1625 [2.6s|51] K26 abim bu durumu pek hoş karşılamaz.
+1626 [1.1s|22] K26 Biliyorsun.
+1627 [1.6s|32] K8 Biliyorum kızım,
+1628 [1.0s|20] K8 biliyorum da
+1629 [1.8s|36] K8 Rüzgar da benim bir evladım.
+1630 [1.7s|33] K8 Ricada bulundu,
+1631 [1.0s|20] K8 kıramazdım.
+1632 [2.7s|54] K5 Öncelikle geçmiş gitmiş olsun
+1633 [1.5s|30] K5 hepinize.
+1634 [3.2s|63] K5 Ya böyle bir saldırının arkasında benim olmayacağımı biliyorsunuzdur.
+1635 [1.9s|38] K5 Siz zaten gereğini yapmışsınız.
+1636 [1.8s|35] K5 Duyduğum kadarıyla
+1637 [2.8s|56] K5 siz yapmasanız zaten ben yapacaktım bu sabah.
+1638 [1.0s|20] K17 Eyvallah.
+1639 [2.1s|41] K17 Aynen dediğin gibi oldu.
+1640 [1.8s|35] K17 Olanları kimse senden bilmedi.
+1641 [1.0s|20] K17 Gereği yapıldı.
+1642 [1.4s|29] K5 Buraya geliş sebebimi
+1643 [2.1s|41] K5 Sultan'la baş başa konuşmak isterim.
+1644 [1.2s|24] K5 Tabii
+1645 [1.7s|33] K5 sizin de müsaadeniz olursa.
+1646 [1.0s|20] K26 Tabii.
+1647 [1.1s|22] K26 Tabii konuşalım.
+1648 [2.7s|54] K26 Hatta gel bahçeye çıkalım Rüzgar.
+1649 [1.3s|25] K26 Evet,
+1650 [1.6s|32] K26 seni dinliyorum.
+1651 [1.8s|35] K5 Bu Haydar Ali seni mutlu ediyor mu?
+1652 [1.2s|24] K26 Neden sordun?
+1653 [1.4s|27] K5 Etmezse haberim olsun.
+1654 [1.5s|29] K5 Ben senden bir şey rica edeceğim.
+1655 [2.3s|46] K5 Bu konu benim için çok hassas.
+1656 [1.0s|20] K5 Malum
+1657 [3.1s|62] K5 yeğenimle anası bir süredir abinin misafiri
+1658 [2.3s|46] K5 ve bu durumun bitmesi gerek artık Sultan.
+1659 [2.5s|50] K5 Ya ben bir sıkıntı çıksın da istemiyorum.
+1660 [2.9s|57] K5 Ama abinle olan husumetimiz başka,
+1661 [2.4s|48] K5 benim aile bireylerimle olan durum başka.
+1662 [2.3s|46] K26 Benden tam olarak ne istiyorsun peki?
+1663 [3.9s|78] K5 Ya Ada aradı beni sabah. Amca seni çok özledim gel diye.
+1664 [4.2s|83] K5 Ben de kurban olduğumun geleceğim demiş bulundum bu akşam için.
+1665 [1.8s|35] K26 Nasıl olacak bu?
+1666 [2.7s|53] K5 Vallahi nasılı bilmem. Bir şekilde olacak.
+1667 [1.0s|20] K5 Beni bilirsin.
+1668 [1.1s|21] K5 Dediğimi yaparım.
+1669 [3.6s|72] K5 Ya ben sıkıntı da yaşansın istemiyorum şimdi çocuğun gözünün önünde.
+1670 [2.8s|56] K5 O yüzden senden ricam abine bu durumu ilet.
+1671 [1.7s|33] K5 Ben güzel güzel gideyim,
+1672 [2.1s|41] K5 yeğenim ve anasını alayım döneyim. Bu.
+1673 [1.0s|20] K26 Rüzgar.
+1674 [2.6s|51] K26 Böyle yaklaşırsan abimden hiçbir şey alamazsın.
+1675 [1.6s|32] K26 Ki onu en iyi sen tanırsın.
+1676 [1.6s|31] K26 Ama sen bana müsaade et.
+1677 [3.1s|62] K26 Ben gideyim, durumu uygun bir dille izah edeyim.
+1678 [2.0s|40] K26 En azından bir araya gelin konuşun.
+1679 [3.5s|70] K26 Sonuçta abimin de kendine göre bazı endişeleri var tabii.
+1680 [1.2s|23] K26 Yani demem o ki
+1681 [2.0s|39] K26 bu akşam alıp götüremezsin ama
+1682 [2.7s|53] K26 en azından orta nokta bulunur diye düşünüyorum.
+1683 [1.6s|33] K5 Bu işin ortası yok Sultan.
+1684 [1.9s|39] K26 Şimdi sen benden bir şey rica ettin.
+1685 [2.2s|43] K26 Ben de senden bir şey rica edeceğim Rüzgar.
+1686 [1.8s|35] K5 Sen emret Sultanım.
+1687 [1.8s|36] K5 Senin rican benim için emirdir.
+1688 [2.5s|49] K26 Ben bu gece ne yapacağım ne edeceğim,
+1689 [2.0s|39] K26 sizi bir araya getireceğim.
+1690 [1.0s|20] K26 Söz.
+1691 [1.0s|20] K26 Ama
+1692 [1.6s|32] K26 abimin de dediği olmayacak,
+1693 [1.6s|31] K26 senin de dediğin olmayacak.
+1694 [2.2s|43] K26 Derya ve Ada ne derlerse o olacak.
+1695 [2.4s|48] K15>K8 Merhaba. Merhaba. Hoş geldin.
+1696 [2.8s|56] K15>K23 Merhaba Adacığım. Nasılsın? İyiyim, teşekkür ederim.
+1697 [1.0s|20] K15 İyi, iyi.
+1698 [2.7s|53] K15 Akşam amcasını göreceği için çok heyecanlı.
+1699 [1.3s|26] K15 Nasıl olacak o iş?
+1700 [1.0s|19] K15 Yani
+1701 [4.5s|84] K15>K23 nasıl görüşecekler anlamında sordum. Amcamı buraya davet ettim.
+1702 [1.3s|26] K23 Akşam yemeğine.
+1703 [2.3s|45] K15 Buraya davet ettin yemeğe.
+1704 [2.5s|50] K15 E amcan ne dedi peki?
+1705 [1.8s|36] K23 Geleceğim tabii söz dedi.
+1706 [4.1s|82] K15 Söz dediyse bir hazırlık yapmamız gerekir değil mi Bozo?
+1707 [1.0s|20] K15 yani
+1708 [1.1s|21] K15 yemek olarak.
+1709 [2.8s|55] K15 Kendisi çöp şiş sever biliyorsun.
+1710 [1.6s|32] K15 Hazırlığı burada mı yapalım
+1711 [4.4s|84] K15>K2 yoksa dışarıdan mı söyleyelim? Dur bakalım Efraim.
+1712 [3.5s|69] K2 Yeğenine sözünü tutacak mı tutmayacak mı bir görelim.
+1713 [2.7s|53] K2>K4 Ona göre hazırlık yaparız. Bozo.
+1714 [1.0s|20] K4 Hayatım,
+1715 [2.1s|42] K4 bir hazırlık yapmaya gerek yok,
+1716 [4.7s|84] K4 değil mi? Bizim misafirlerimiz için yerimiz de var yemeğimiz de var, değil mi?
+1717 [1.9s|38] K2 Şişe gerek yok Efraim.
+1718 [1.0s|20] K2 Ceylan haklı.
+1719 [2.3s|45] K2 Misafir umduğunu değil bulduğunu yer.
+1720 [3.3s|65] K23 Amcam bir söz verdiyse sözünde durur değil mi anne?
+1721 [1.0s|20] K4 Anneciğim,
+1722 [3.5s|69] K4 amcan işlerini halledebilirse geleceğim demiş.
+1723 [1.8s|36] K4 Bu tam bir söz sayılmaz.
+1724 [1.4s|28] K4 İşi bitmeyebilir.
+1725 [1.6s|31] K23 Bence tam bir söz.
+1726 [1.3s|25] K23 Geç de olsa gelir.
+1727 [1.2s|24] K23 Değil mi Bozkurt baba?
+1728 [2.0s|39] K2 Geç de olsa gelir Ada'cığım.
+1729 [1.8s|36] K2 Ben de seninle aynı düşünüyorum.
+1730 [1.8s|35] K2 Gel Haydar'ım gel.
+1731 [3.2s|64] K2>K15 Neredesin sen? Gözümüz yollarda kaldı. Buyurun, buyurun.
+1732 [1.7s|34] K15 Geceden beri bekleniyorsun da.
+1733 [1.0s|20] K16 Gel canım.
+1734 [3.6s|72] K16 Bir misafirimiz vardı Bozo. O yüzden biraz geç kaldık.
+1735 [1.0s|20] K2 Hayrolsun.
+1736 [1.3s|26] K2 Kimmiş bu misafiriniz?
+1737 [1.4s|27] K4 Abiciğim,
+1738 [3.4s|67] K4 bu gelen misafirle alakalı bir baş başa konuşalım mı?
+1739 [3.5s|69] K4 Baş başa kelimesi geldiyse bizim başımıza kesin bir şey gelecek.
+1740 [1.6s|32] K4 Hayırdır inşallah Sultan.
+1741 [3.4s|67] K4 Senden sakladığımızdan değil Ceylan. Yanlış anlama.
+1742 [2.9s|57] K4 Hadi tabii. Konuşun siz abinle baş başa.
+1743 [1.1s|22] K2 Gel kızım,
+1744 [1.1s|21] K2 biz bir hava alalım.
+1745 [1.5s|29] K15 Paşa nerede?
+1746 [1.0s|20] K16 Aşağıda.
+1747 [2.3s|45] K15 Ben gidip Paşa'ya şu
+1748 [3.0s|60] K15 misafirlerle ilgili izahat vereyim.
+1749 [0.8s|16] K15 Hah.
+1750 [5.6s|84] K15 Ada'cığım, bak Yıldız ablan sana bir puzzle gönderdi ama çok zor bir puzzle'mış.
+1751 [4.0s|80] K15 Bence birlikte yapın Melek ablası. Sen de ona yardımcı ol.
+1752 [4.3s|84] K15 Yavuz abim bunu bir haftada çözmüş. Bakalım siz kaç dakikada çözeceksiniz.
+1753 [4.0s|80] K23>K15 Yıldız ablama teşekkür ederim Efraim abi. İletirim güzelim, iletirim.
+1754 [2.0s|41] K23 Hadi gel birlikte yapalım. Ben de [söyleyeceğim.?]
+1755 [1.5s|29] K4 Haydar Ali.
+1756 [2.7s|54] K4 Kimmiş misafiriniz? Yani söylemek istersen tabii ki.
+1757 [1.3s|26] K16 Rüzgar.
+1758 [1.1s|21] K4 Size mi geldi?
+1759 [1.0s|20] K16 Evet.
+1760 [3.5s|70] K4>K16 Ne dedi? Bize geçmiş olsun dedi. Sağ olsun.
+1761 [3.6s|73] K16 Devamında Sultan'la baş başa konuşmak istediğini söyledi.
+1762 [1.8s|35] K4 E sen sormadın mı karına
+1763 [1.3s|26] K4 ne konuştunuz diye?
+1764 [1.0s|20] K16 Sordum.
+1765 [2.8s|55] K16 "Abimle özel olarak konuşmak istiyorum" dedi.
+1766 [1.0s|20] K4 Allah Allah.
+1767 [2.7s|53] K4 Neymiş ki abisiyle konuşup sana söyleyemeyeceği şey?
+1768 [1.9s|38] K16 Melek yanımızdaydı.
+1769 [2.7s|53] K16 Herhalde o yüzden bir şey söylemek istemedi.
+1770 [0.8s|16] K4 Hııı
+1771 [1.0s|20] K4 olabilir.
+1772 [1.0s|20] K4 Yani
+1773 [3.0s|61] K4 Rüzgar buraya gelirse bir tatsızlık çıkabilir Haydar Ali.
+1774 [2.8s|56] K4 Yani Ada'ya da mutlaka geleceğim demiş.
+1775 [3.2s|65] K16 Bozo da buradayken bir sıkıntı çıkmasına izin vermez, merak etme.
+1776 [1.7s|34] K4 Abim seni çağırıyor.
+1777 [1.8s|35] K4 Söyleyeceği şeyler varmış.
+1778 [1.2s|24] K4 Artık neyse.
+1779 [1.0s|20] K16 Var.
+1780 [1.2s|23] K4 Her şey yolunda mı?
+1781 [1.0s|20] K2 Hı hı.
+1782 [1.4s|28] K4 Ben bir kızlara bakayım.
+1783 [2.2s|43] K4 Haydar Ali ile bir problem mi var aranızda?
+1784 [1.3s|25] K4 Çok mu belli oluyor?
+1785 [1.0s|20] K2 Yani.
+1786 [3.2s|64] K2 E şimdi o senden bir şeyler saklıyor. Sen ondan bir şeyler saklıyorsun.
+1787 [3.3s|66] K2 Dolayısıyla aranızda bir problem var gibi duruyor evet.
+1788 [2.3s|46] K4 Ben ne diyeceğimi bilemiyorum Ceylan.
+1789 [1.2s|25] K2 Ne oldu? Anlat bana.
+1790 [1.7s|34] K4 Dün Melek'le konuşurlarken
+1791 [1.2s|24] K4 bir şeyler duydum.
+1792 [1.9s|37] K4 Eski sevdiğini unutamadığını,
+1793 [1.9s|37] K4 geçmişinden kopamadığını
+1794 [1.8s|36] K4 falan yakınıyordu kardeşine.
+1795 [3.1s|61] K4 Melek de "Kızcağız artık öldü bitti
+1796 [1.8s|35] K4 gitti. Unut artık onu" dedi.
+1797 [1.3s|26] K4 Ali de "Bırakamıyorum"
+1798 [2.8s|56] K4 dedikten sonra bir de geldi yanıma yattı.
+1799 [3.1s|63] K4 Ben kendimi böyle bir duruma nasıl düşürdüm Ceylan ya?
+1800 [2.4s|48] K4 Beni sevdiğinden emin olamadığım
+1801 [2.1s|41] K4 bir adamla ben nasıl yol yürüyeceğim?
+1802 [1.0s|20] K2 Bakma.
+1803 [1.0s|20] K16 Tamam.
+1804 [1.7s|33] K16 Peki nasıl gireyim içeri?
+1805 [2.6s|52] K2 Deniz tarafında gizli bir geçit var.
+1806 [1.1s|21] K2 Oradan girersin.
+1807 [1.0s|20] K16 İyi.
+1808 [1.0s|20] K16 O zaman ben çıkayım,
+1809 [4.7s|84] K16>K2 hava kararmadan bir etrafa bakayım. Haberleşiriz. Tamam kardeş, haberleşiriz.
+1810 [1.3s|25] K13 Siz ciddi misiniz ya?
+1811 [1.9s|37] K13 Rüzgar buraya geliyor da ne demek?
+1812 [3.2s|63] K17 Bugün kapı kapı dolaşıp kendini öldürtmeye çalışıyor.
+1813 [1.5s|29] K17 Sen bunun neyini anlamadın abi?
+1814 [2.7s|53] K17 O dua etsin bugün Gülsüm ananın yanındaydı.
+1815 [1.6s|31] K17 Yoksa ben ona yapacağımı biliyorum.
+1816 [2.7s|53] K1 Dayı senin haberin var mıydı annemin böyle bir şey yapacağından?
+1817 [1.9s|37] K15 Bana niye hesap soruyorsun oğlum?
+1818 [2.5s|50] K15 Böyle bir şey olacağını bilsem mani olmaz mıyım?
+1819 [3.2s|64] K15 Birlikte çıkmadık mı evden? Ne olduysa bizden sonra olmuş demek ki.
+1820 [1.7s|33] K17 Bozkurt abi burada bir şey yapmaz.
+1821 [2.4s|48] K17 Ya girişte ya çıkışta bitirin der.
+1822 [2.5s|50] K13 Sonu [masa?] [ayıp?] kimi bitiriyorsunuz ya?
+1823 [1.0s|20] K13 Nihat mı bu?
+1824 [3.5s|70] K13 Öyle korkup pencereden atlayıp kaçacak adam değil yani Rüzgar.
+1825 [1.8s|36] K17 Ölümsüz de değil abi.
+1826 [2.1s|41] K13 Biz de değiliz Paşa.
+1827 [2.1s|42] K13 Hani tek başına gelmeyecektir ya o da.
+1828 [2.8s|56] K13 Yok gelirken vururuz, yok giderken vururuz.
+1829 [1.3s|26] K13 Keklik mi vuruyorsunuz oğlum?
+1830 [1.3s|25] K1 Abini çarpmışsınız.
+1831 [1.3s|26] K15 Adnan.
+1832 [2.2s|43] K15 Akşam yemeğe misafirlerimiz var.
+1833 [4.3s|84] K15 Bu sefer gelenlerin cebinden bir kürdan bile çıkarsa
+1834 [3.5s|70] K15 sakın beni yorma. Git kendini vur oğlum, tamam mı?
+1835 [2.4s|47] K1>K17 Kim gelecek ki abi? Ne fark eder Adnan?
+1836 [1.6s|32] K17 Kürdan dahi çıkmayacak işte.
+1837 [2.1s|42] K17 Adamlarına da söyle gözünü dört açsınlar.
+1838 [2.2s|44] K17 Binanın etrafını da kontrol altına alsınlar.
+1839 [3.9s|78] K1 Tamam abi de en azından kimi beklediğimizi bilirsek daha kolay olmaz mı?
+1840 [1.9s|38] K13 Rüzgar. Rüzgar.
+1841 [1.3s|26] K1>K13 Yok artık. He.
+1842 [3.6s|71] K17 Adnan Yürü, yürü. Aşağı in biraz da orada şaşırısın. Hadi.
+1843 [1.0s|20] K1 Eyvallah abi.
+1844 [3.2s|64] K13>K1 Hayırlı akşamlar beyler. İyi akşamlar.
+1845 [1.7s|34] K1 Ben bir yukarıdaki haber vereyim.
+1846 [1.2s|24] K1 Abi geldiler.
+1847 [2.1s|42] K17 Haberleri vardı ama neyse.
+1848 [1.5s|29] K1 Tevfik Abi malum
+1849 [1.9s|37] K1 olan olaylardan ötürü
+1850 [1.6s|31] K1 [bir?] gösteri yapmak durumundayım.
+1851 [2.3s|45] K13 Biz oraya vuruşmaya gelmedik Adnan.
+1852 [1.5s|30] K13 Konuşmaya geldik.
+1853 [1.7s|33] K1 İllaki öyledir de
+1854 [3.0s|59] K1 bazen konuşmaların nereye varacağı belli olmuyor Rüzgar abi.
+1855 [4.5s|84] K17>K1 Arkadaşlar yukarı çıkmayacak zaten. Burada misafir edersiniz. Eyvallah abi.
+1856 [1.5s|29] K13>K4 Merhaba. Merhaba.
+1857 [1.8s|35] K15 Ara ara. Gel gel.
+1858 [1.6s|31] K23 Amcam.
+1859 [5.6s|84] K23>K15 Çok özlemişim seni. Amcasının gülü. Ben de seni çok özledim.
+1860 [0.8s|16] K15 Oh.
+1861 [3.1s|63] K23>K15 Hadi gel sofraya [herkes?] seni bekliyor. İyi hadi bakalım.
+1862 [1.1s|23] K15 Yavaş kız dur.
+1863 [1.0s|20] K4 Bozo.
+1864 [3.6s|71] K4 Bak geçen seferki gibi bir hadise yaşansın istemiyorum. Lütfen.
+1865 [3.5s|69] K2 İnsanlar bana saldırmadıkça ben kimseye bir şey yapmıyorum hayatım.
+1866 [1.0s|20] K4 Rüzgar.
+1867 [1.2s|24] K4 Hoş geldin.
+1868 [1.0s|20] K13 Nasılsın?
+1869 [1.3s|25] K4 İyi sen?
+1870 [1.0s|20] K13 İyiyim.
+1871 [1.6s|32] K15 Harun Nazmi.
+1872 [2.9s|58] K2 Ada birden aşağı inince Rüzgar'a bakamadık.
+1873 [3.1s|61] K15 Aferin Efo. Niye indin aşağıya yolu göstermeye mi?
+1874 [1.4s|28] K4 Hoş geldin Rüzgar.
+1875 [1.6s|31] K13 Hoş buldum.
+1876 [1.2s|23] K13 Hoş buldum yenge hanım.
+1877 [1.9s|37] K13 Davetiniz için teşekkür ederiz.
+1878 [1.7s|33] K2 Seni biz davet etmedik.
+1879 [2.2s|43] K2 Bu akşam Ada'nın davetlisisin.
+1880 [1.8s|35] K4 Buyurun sofraya geçelim.
+1881 [3.0s|60] K13>K4 Zahmet verdik yenge hanım. Estağfurullah olur mu öyle şey?
+1882 [1.0s|20] K17 Rüzgar.
+1883 [1.6s|31] K17 Sen abimin karşısına otur.
+1884 [1.0s|20] K13 Olur Paşa.
+1885 [4.9s|84] K13 Bu zamana kadar yanında oturduk, artık karşısında oturmak daha doğru.
+1886 [1.0s|20] K13 Eyvallah.
+1887 [4.3s|84] K17>K2 Menüde şiş yok Tefo rahat ol. Biz iyiyiz Efo, sen merak etme.
+1888 [2.5s|49] K4 Evet Mihal servise başlayabiliriz.
+1889 [3.8s|76] K5 On dört bin yıl gezdim [pervazelerde.?]
+1890 [3.9s|77] K5 Sıtkı ismin duydum divanelikte.
+1891 [3.8s|76] K5 İçtim şarabını mestanelerde.
+1892 [3.9s|77] K5 Hırkan [cebinde?] dara [düşoldum.?]
+1893 [2.2s|44] K5 Gülümün acıya
+1894 [1.5s|30] K5 özgürlük [kattın.?]
+1895 [3.8s|76] K5 İnsan sıfatında çok geldin, gittin.
+1896 [4.5s|84] (?) K5 [Öldün?] oldun Firdevs bağında öttün.
+1897 [3.8s|76] K5 Bir [zamankı?] [için?] sana düş oldum.
+1898 [1.5s|29] K23 İyi ki geldin amca.
+1899 [1.9s|38] K23 Çok özlemiştim seni.
+1900 [2.3s|46] K5 Amcasının gülü. Ben de seni çok özledim.
+1901 [1.9s|37] K5 Seninle yemek yemeyi çok özlemişim.
+1902 [2.7s|53] K23 Senin için herkes işi vardır, gelemez dedi.
+1903 [1.0s|20] K23 Bir tek ben,
+1904 [2.4s|48] K23 bir de Bozkurt baba gelir dedik.
+1905 [1.5s|29] K5 Bozkurt baba derken.
+1906 [2.4s|48] K23 Buradaki herkesin babası olduğu için.
+1907 [2.9s|58] K23 Ben de senden başkasına amca demediğim için
+1908 [1.2s|24] K23 ona öyle hitap ediyorum.
+1909 [1.0s|20] K5 Doğru,
+1910 [1.0s|20] K5 bilirim.
+1911 [2.2s|44] K5 Sen benim yerime kimseyi koyamazsın.
+1912 [2.2s|44] K5 Ben de senin yerine kimseyi koyamam.
+1913 [2.2s|44] K5>K4 Öyle değil mi Derya? Öyle.
+1914 [1.4s|27] K4 Öyle Allah için.
+1915 [4.4s|84] K4 O evde kimseden görmediğimiz iyiliği de sevgiyi de senden gördük.
+1916 [1.0s|20] K23 Amca.
+1917 [3.5s|69] K23 Dedem kızgın mı bize? Yani evden kaçtık diye.
+1918 [3.3s|66] K5 Yok canım. Aaa! Kim diyor bunu ya?
+1919 [2.1s|43] K5 Kimse sana kızamaz, merak etme sen.
+1920 [2.4s|48] K5 Bak bundan sonra her şey eskisi gibi olacak.
+1921 [1.0s|20] K5 Böyle aynı.
+1922 [2.4s|47] K5 [Oğlum?] belki çok uzaklara gitmiş olabilir ama
+1923 [1.0s|20] K5 ben buradayım.
+1924 [1.3s|25] K5 Ada'nın amcasıyım,
+1925 [1.1s|21] K5 senin de abinim.
+1926 [3.4s|67] K5 Kurban olayım artık evimize gidelim diyorum.
+1927 [2.9s|58] K2 O ev Derya için de
+1928 [2.5s|50] K2 Ada için de güvenli değil Rüzgar.
+1929 [1.6s|33] K5 Kime göre? Neye göre?
+1930 [1.9s|37] K4 Ee acaba siz
+1931 [4.1s|82] K4 bu mevzuları yemeğinizden sonra kahvenizi içerken mi konuşsanız Rüzgar?
+1932 [6.3s|84] K5 Yenge hanım sağ olasın. Bize sofranı açtın. Aileme evini açmışsın. Baş tacısın
+1933 [2.3s|46] K5 ama [biz?] sana daha fazla külfet olmayalım.
+1934 [1.6s|32] K5 Biz yemeğimizi yiyelim,
+1935 [1.5s|29] K5 evimize gidelim.
+1936 [1.3s|25] K2 Yemeğimizi yiyelim,
+1937 [1.4s|27] K2 siz gidersiniz.
+1938 [3.1s|61] K5 Ben Ada [ile?] Derya'yı almadan buradan gitmeyeceğim.
+1939 [1.4s|28] K4 Bu soruyu
+1940 [3.4s|67] K4 Derya ve Ada'ya da sorsak mesela nasıl olur?
+1941 [2.5s|49] K2 Ben kimseyi burada zorla tutmuyorum.
+1942 [1.9s|39] K2 O ev güvenli değil diyorum.
+1943 [1.7s|34] K2 Bir şey biliyorum da diyorum.
+1944 [2.7s|53] K5 Sen ne biliyon da ne söylüyon acaba?
+1945 [0.8s|16] K5 Ne?
+1946 [1.2s|24] K18 Baban arıyor.
+1947 [1.4s|27] K5 Yav sarılsın mı şimdi bu?
+1948 [1.0s|20] K2 Bak, bak.
+1949 [2.1s|41] K2 Belli ki önemli bir şey söyleyecek.
+1950 [1.0s|20] K5 Efendim baba.
+1951 [1.0s|20] K18 Rüzgar.
+1952 [1.7s|34] K18 Ensemde bir silah var.
+1953 [1.4s|28] K5 Tutana ver telefonu.
+1954 [1.0s|20] K2 Rüzgar.
+1955 [1.7s|34] K2 Baban diyor ki
+1956 [2.3s|46] K2 Servet'e size sıkmasını ben söyledim.
+1957 [1.1s|21] K5 Baba doğru mu bu?
+1958 [1.1s|22] K11 Doğru Rüzgar.
+1959 [1.1s|21] K2 Dedim sana.
+1960 [1.5s|29] K2 Bu ev güvenli değil.
+1961 [1.0s|20] K2 Şimdi
+1962 [1.3s|25] K2 bu sorunu
+1963 [1.3s|25] K2 sen mi çözersin
+1964 [1.5s|29] K2 yoksa biz mi çözelim?
+1965 [1.0s|20] K2 Karar ver.
